@@ -150,6 +150,16 @@ html.mac .dbar{height:50px;padding-top:0}
 .ap button:last-child{border-bottom:0}
 .ap b{font:500 17px/1.25 var(--serif)}
 .ap svg{color:var(--mute)}
+.hi{border-top:1px solid var(--ink);margin-top:18px;padding-top:12px}
+.hi h2{margin:0 0 4px;font:italic 500 18px var(--serif)}
+.hi button{display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 14px;width:100%;padding:12px 0;text-align:left;border-bottom:1px solid var(--rule)}
+.hi button:last-child{border-bottom:0;padding-bottom:0}
+.hi .an{font:500 25px/1.05 var(--serif);color:var(--acc);font-variant-numeric:lining-nums tabular-nums}
+.hi b{display:block;font:500 18px/1.22 var(--serif)}
+.hi small{display:block;margin-top:3px;font-size:12px;color:var(--mute)}
+.pq{display:flex;flex-direction:column;gap:10px;background:var(--card);border-radius:6px;padding:14px;font-size:15px;line-height:1.5}
+.pq p{margin:0}.pq b{display:block;font-size:13px;font-weight:600}
+.pq .mia{margin:0;padding:12px 0 0;border:0;border-top:1px solid var(--rule)}
 .ls{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;margin:0 0 18px;padding:8px 0;border-bottom:1px solid var(--rule);text-align:left}
 .ls .pb{flex:none;width:40px;height:40px;border-radius:50%;background:var(--acc);color:var(--bg);display:grid;place-items:center}
 .ls b{display:block;font:500 17px/1.2 var(--serif)}
@@ -390,7 +400,8 @@ let ed = null, tab = 'hoy', cat = 'Todas', region = null, openId = null;
 
 const longDate = (s) => { const [y, m, d] = String(s).split('-').map(Number); if (!y) return ''; return new Date(y, m - 1, d).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }); };
 const timeOf = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }); };
-const story = (id) => id ? [...(ed?.noticias || []), ...(ed?.ia?.noticias || [])].find((n) => n.id === id) : undefined;
+const story = (id) => id ? [...(ed?.noticias || []), ...(ed?.ia?.noticias || []), ...(ed?.historia || [])].find((n) => n.id === id) : undefined;
+const histo = (id) => (ed?.historia || []).find((h) => h.id === id);
 const isIA = (id) => (ed?.ia?.noticias || []).some((n) => n.id === id);
 const CHEV = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 5 16 12 9 19"/></svg>';
 
@@ -400,6 +411,23 @@ function apHTML() {
   if (ed.leccion) rows.push(`<button class="tap" type="button" data-go="finanzas" data-to="leccion"><span class="k">Finanzas</span><b>${esc(ed.leccion.titulo)}</b>${CHEV}</button>`);
   if (ed.ia?.concepto) rows.push(`<button class="tap" type="button" data-go="ia" data-to="iaconcepto"><span class="k">IA</span><b>${esc(ed.ia.concepto.titulo)}</b>${CHEV}</button>`);
   return rows.length > 1 ? `<section class="ap"><h2>Hoy aprendes</h2>${rows.join('')}</section>` : '';
+}
+
+// historia: hechos del pasado que ayudan a entender las noticias de hoy
+function hiHTML() {
+  const l = (ed.historia || []).filter((h) => h.id && h.titulo);
+  return l.length ? `<section class="hi" id="historia"><h2>Historia</h2>${l.map((h) => `<button class="tap" type="button" data-open="${esc(h.id)}"><span class="an">${esc(h.ano)}</span><span><b>${esc(h.titulo)}</b><small>${esc(h.lazo)}</small></span></button>`).join('')}</section>` : '';
+}
+const antesHTML = (s) => (ed.historia || []).filter((h) => h.noticia === s.id).map((h) => `<button class="mia tap" type="button" data-open="${esc(h.id)}" style="border-top:1px solid var(--rule);margin:0"><span class="k" style="flex:none">En ${esc(h.ano)}</span><span>${esc(h.titulo)}</span></button>`).join('');
+function renderHisto(h) {
+  const s = story(h.noticia), i = h.idea;
+  $('#art').innerHTML = `<span class="k">${esc(h.cuando)}</span><h1>${esc(h.titulo)}</h1><p class="dek">${esc(h.entradilla)}</p>
+  <div class="by"><span>Historia</span><span>·</span><span>${esc(h.min)} min de lectura</span></div>
+  ${(h.cuerpo || []).map((p) => `<p class="body">${esc(p)}</p>`).join('')}
+  ${h.parecido || h.diferencia || s ? `<h2 class="sh">${s ? 'Y hoy' : 'Por qué importa hoy'}</h2><section class="pq">${h.parecido ? `<p>${s ? '<b>En qué se parece</b>' : ''}${esc(h.parecido)}</p>` : ''}${h.diferencia ? `<p><b>En qué no</b>${esc(h.diferencia)}</p>` : ''}${s ? `<button class="mia tap" type="button" data-open="${esc(s.id)}"><span class="k" style="flex:none">La noticia</span><span>${esc(s.titulo)}</span></button>` : ''}</section>` : ''}
+  ${i ? `<section class="learn" aria-label="Aprende"><span class="k" style="color:var(--mute)">Aprende · Concepto</span><h3>${esc(i.titulo)}</h3><p>${esc(i.texto)}</p></section>` : ''}
+  ${h.mas ? `<h2 class="sh">Para seguir</h2><p class="body">${esc(h.mas)}</p>` : ''}
+  ${fsHTML(h)}`;
 }
 
 // gráficos de teoría: líneas (curvas) o barras, descritos en la propia edición
@@ -519,6 +547,7 @@ function renderHoy() {
   <div class="strip">${(ed.tira || []).slice(0, 3).map((m) => `<div><small>${esc(m.nombre)}</small><b>${esc(m.valor)}</b><i class="${cls(m.cambio)}">${esc(m.cambio)}</i></div>`).join('')}</div>
   ${miaHTML()}
   <div class="briefs">${(ed.breves || []).slice(0, 2).map((b) => `<button class="tap" type="button" data-open="${esc(b.noticia || '')}"><span class="k">${esc(b.kicker)}</span><h3>${esc(b.titulo)}</h3>${story(b.noticia) ? '<small>Con lectura financiera</small>' : ''}</button>`).join('')}</div>
+  ${hiHTML()}
   ${apHTML()}
   ${(ed.sobremesa || []).length ? `<section class="sob"><h2>Para la sobremesa</h2><ol>${ed.sobremesa.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></section>` : ''}
   ${paisHTML()}
@@ -762,6 +791,7 @@ document.addEventListener('click', (e) => {
 });
 
 function renderDetail(s) {
+  if (histo(s.id)) { renderHisto(s); return; }
   const b = { Alcista: 'up', Bajista: 'down' }[s.sesgo] || 'mix';
   $('#art').innerHTML = `
     <span class="k">${esc(s.kicker)}</span>
@@ -774,6 +804,7 @@ function renderDetail(s) {
     ${s.contexto ? `<h2 class="sh">El contexto</h2><p class="body">${esc(s.contexto)}</p>` : ''}
     ${s.importa ? `<h2 class="sh">Por qué importa</h2><p class="body">${esc(s.importa)}</p>` : ''}
     ${tlHTML(s.hilo)}
+    ${antesHTML(s)}
     ${s.lectura ? `<section class="fin" aria-label="Lectura financiera"><div class="top"><h2>Lectura financiera</h2>${s.sesgo ? `<span class="pill ${b}">${esc(s.sesgo)}</span>` : ''}</div><p style="margin:0;font-size:15px;line-height:1.5">${esc(s.lectura)}</p><dl>${s.activos ? `<dt>Expuestos</dt><dd>${esc(s.activos)}</dd>` : ''}${s.horizonte ? `<dt>Horizonte</dt><dd>${esc(s.horizonte)}</dd>` : ''}${s.riesgo ? `<dt>Qué lo invalida</dt><dd>${esc(s.riesgo)}</dd>` : ''}</dl>${rvHTML(s)}<p class="disc" style="margin:0">Escenario para el análisis, no una recomendación de inversión.</p></section>` : ''}
     ${s.concepto ? `<section class="learn" aria-label="Aprende"><span class="k" style="color:var(--mute)">Aprende · Concepto</span><h3>${esc(s.concepto)}</h3><p>${esc(s.aprende)}</p>${graf(s.grafico)}${s.formula ? `<div style="font-size:13px;font-weight:500;border-top:1px solid var(--rule);padding-top:8px">${esc(s.formula)}</div>` : ''}</section>` : ''}
     ${sigHTML(s)}
@@ -808,11 +839,12 @@ function lleva(q, ms, curva, fin) {
 function pinta(id) {
   const f = id.startsWith('v:') ? val(id.slice(2)) : null;
   f ? renderFicha(f) : renderDetail(story(id));
-  const a = pila[pila.length - 1]?.id; $('#backt').textContent = a ? (a.startsWith('v:') ? val(a.slice(2)).nombre : 'Noticia') : f ? 'Finanzas' : isIA(id) ? 'IA' : 'Noticias';
+  const a = pila[pila.length - 1]?.id; $('#backt').textContent = a ? (a.startsWith('v:') ? val(a.slice(2)).nombre : histo(a) ? 'Historia' : 'Noticia') : histo(id) ? 'Hoy' : f ? 'Finanzas' : isIA(id) ? 'IA' : 'Noticias';
 }
 function openStory(id) {
   if (!(id.startsWith('v:') ? val(id.slice(2)) : story(id))) { setTab('noticias'); return; }
   acaba(); if (openId === id) return;
+  if (pila[pila.length - 1]?.id === id) { closeStory(); return; } // de la historia a su noticia y vuelta: se regresa, no se apila
   if (openId) { // de una ficha a otra: la actual se queda debajo, tal como estaba
     const c = det.cloneNode(true), y = $('#art').scrollTop, tx = [...det.querySelectorAll('textarea,input')].map((e) => e.value);
     c.classList.add('sombra'); c.setAttribute('aria-hidden', 'true'); c.style.transform = 'none'; c.querySelectorAll('textarea,input').forEach((e, i) => { e.value = tx[i]; });
@@ -1038,7 +1070,7 @@ function drawIcon() {
   return c.toDataURL('image/png');
 }
 const names = { hoy: 'Hoy', noticias: 'Noticias', finanzas: 'Finanzas', ia: 'IA' };
-const tbt = () => { const t = $('#tbt'); if (t) t.textContent = openId ? (isIA(openId) ? 'IA' : 'Noticias') : names[tab]; };
+const tbt = () => { const t = $('#tbt'); if (t) t.textContent = openId ? (histo(openId) ? 'Historia' : isIA(openId) ? 'IA' : 'Noticias') : names[tab]; };
 document.addEventListener('click', () => requestAnimationFrame(tbt));
 (async () => {
   let desktop = null;
