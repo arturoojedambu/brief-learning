@@ -93,9 +93,12 @@ a{color:var(--acc)}
 
 <style>
 #app{position:fixed;inset:0;max-width:600px;margin:0 auto;overflow:hidden;background:var(--bg)}
-.view{position:absolute;inset:0 0 var(--tabh) 0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .38s var(--ease),transform .5s var(--ease),visibility 0s .38s,filter .45s var(--ease)}
-.view.on{opacity:1;visibility:visible;transform:none;transition:opacity .38s var(--ease),transform .5s var(--ease),visibility 0s,filter .45s var(--ease)}
-#app.pushed .view.on{transform:translateX(-26%);filter:brightness(.9)}
+.view{position:absolute;inset:0 0 var(--tabh) 0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;background:var(--bg)}
+.view.on{opacity:1;visibility:visible;transition:opacity .22s linear}
+/* al pasar de una pantalla a otra solo se mueven transform y opacity: lo hace la gráfica del móvil, sin repintar */
+#velo{position:absolute;inset:0 0 var(--tabh) 0;z-index:9;background:#000;opacity:0;pointer-events:none}
+#app.mueve .view.on,#app.mueve #detail,#app.mueve #velo{will-change:transform,opacity}
+#app.mueve .bar.solid{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}
 .bar{position:sticky;top:0;z-index:5;height:calc(44px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top);display:flex;align-items:center;justify-content:center;transition:background-color .3s var(--ease),border-color .3s var(--ease);border-bottom:1px solid transparent}
 .bar span{font:600 15px var(--sans);opacity:0;transform:translateY(6px);transition:opacity .3s var(--ease),transform .3s var(--ease)}
 .bar.solid{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border-color:var(--rule)}
@@ -184,7 +187,7 @@ html.mac .dbar{height:50px;padding-top:0}
 .chip{flex:none;min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--rule);font-size:13px;transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease),transform .22s var(--ease)}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chip:active{transform:scale(.95)}
-.item{display:flex;flex-direction:column;gap:6px;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--rule);animation:fadeUp .45s var(--ease) both}
+.item{display:flex;flex-direction:column;gap:6px;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--rule)}
 .item h3{margin:0;font:500 21px/1.18 var(--serif)}
 .item p{margin:0;font:15px/1.4 var(--serif);color:var(--mute)}
 .meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--mute)}
@@ -205,7 +208,7 @@ html.mac .dbar{height:50px;padding-top:0}
 .seg .ind{position:absolute;top:3px;bottom:3px;left:3px;width:calc((100% - 6px)/3);border-radius:8px;background:var(--bg);box-shadow:0 1px 3px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.06);transition:transform .45s var(--ease)}
 .seg button{position:relative;z-index:1;min-height:36px;font-size:13px;font-weight:500;transition:opacity .2s}
 .seg button[aria-selected=false]{opacity:.62}
-.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule);animation:fadeUp .4s var(--ease) both}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule)}
 .row>div{display:flex;flex-direction:column;gap:1px}
 .row>div:last-child{align-items:flex-end}
 .row b{font-weight:500}
@@ -231,7 +234,7 @@ html.mac .dbar{height:50px;padding-top:0}
 .modo{display:flex;gap:22px;border-bottom:1px solid var(--rule);margin:0 0 16px}
 .modo button{min-height:44px;font:500 18px var(--serif);color:var(--mute);border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .3s var(--ease),border-color .3s var(--ease)}
 .modo button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
-.va{display:grid;grid-template-columns:minmax(0,1fr) 64px 78px;gap:2px 12px;align-items:center;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--rule);animation:fadeUp .4s var(--ease) both}
+.va{display:grid;grid-template-columns:minmax(0,1fr) 64px 78px;gap:2px 12px;align-items:center;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--rule)}
 .va b{font:500 21px/1.15 var(--serif)}
 .va .pr0{text-align:right;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
 .va p{grid-column:1/-1;margin:3px 0 0;font:15px/1.4 var(--serif);color:var(--mute)}
@@ -282,10 +285,9 @@ html.mac .dbar{height:50px;padding-top:0}
 </section>
 
 <style>
-#detail{position:absolute;inset:0 0 var(--tabh) 0;z-index:10;background:var(--bg);transform:translateX(100%);transition:transform .5s var(--ease),box-shadow .5s var(--ease);display:flex;flex-direction:column;visibility:hidden}
-#detail.on{transform:none;visibility:visible;box-shadow:-12px 0 32px rgba(0,0,0,.14)}
-#detail.drag{transition:none}
-.dbar{flex:none;height:calc(50px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 12px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+#detail{position:absolute;inset:0 0 var(--tabh) 0;z-index:10;background:var(--bg);transform:translate3d(100%,0,0);display:flex;flex-direction:column;visibility:hidden;box-shadow:-8px 0 28px rgba(0,0,0,.13)}
+#detail.sombra{z-index:8;pointer-events:none;box-shadow:none}
+.dbar{flex:none;height:calc(50px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 12px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);background:var(--bg)}
 .back{min-height:44px;padding:0 8px;display:flex;align-items:center;gap:4px;font-size:15px;font-weight:500;color:var(--acc)}
 .dbar .serif{font-weight:500;font-size:17px;padding-right:8px}
 #art{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:20px 22px 88px;display:flex;flex-direction:column;gap:16px}
@@ -321,6 +323,7 @@ html.mac .dbar{height:50px;padding-top:0}
 .fin dt{color:var(--mute)}.fin dd{margin:0}
 .src{min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:500}
 </style>
+<div id="velo" aria-hidden="true"></div>
 <aside id="detail" aria-hidden="true" aria-label="Noticia">
   <div class="dbar"><button class="back tap" id="back" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 5 8 12 15 19"/></svg><span id="backt">Noticias</span></button><span class="serif">Brief learning</span></div>
   <article id="art"></article>
@@ -530,7 +533,7 @@ function renderNoticias() {
   $('#list').innerHTML = !ed ? emptyHTML() : vis.map(itemHTML).join('');
 }
 function itemHTML(s, i) { return `
-    <button class="item tap" type="button" data-open="${esc(s.id)}" style="animation-delay:${Math.min(i, 8) * 35}ms">
+    <button class="item tap" type="button" data-open="${esc(s.id)}">
       <span class="k">${esc(s.kicker)}</span>
       <h3>${esc(s.titulo)}</h3>
       <p>${esc(s.entradilla)}</p>
@@ -617,7 +620,7 @@ function renderFicha(v) {
   <button class="quitar" type="button" data-seguir="${esc(v.id)}">${sigo(v.id) ? 'Dejar de seguir' : 'Seguir'}</button><p class="disc" style="margin:0">Cierre del ${corto(v.cierre || v.serie[v.serie.length - 1][0])}${v.fuente ? `, según ${esc(v.fuente)}` : ''}. Para aprender, no es una recomendación de inversión.</p>`;
 }
 document.addEventListener('click', (e) => {
-  const m = e.target.closest?.('[data-modo]'); if (m) { modo = m.dataset.modo; buscando = false; renderFin(); return; }
+  const m = e.target.closest?.('[data-modo]'); if (m) { modo = m.dataset.modo; buscando = false; renderFin(); document.querySelectorAll('#v-finanzas .modo ~ *').forEach((x) => suave(x)); return; }
   const pie = e.target.closest?.('[data-pie]'); if (pie) { mios.tesis[pie.dataset.pie].d = ed.fecha; guarda(); renderFin(); renderFicha(val(pie.dataset.pie)); return; }
   if (e.target.closest?.('#vadd')) { buscando = true; renderFin(); $('#vq')?.focus(); return; }
   const s = e.target.closest?.('[data-seguir]'); if (!s) return;
@@ -648,7 +651,7 @@ function renderFin() {
 }
 
 function rowsHTML() {
-  return ((ed.mercados || {})[region] || []).map((r, i) => `<div class="row" style="animation-delay:${i * 30}ms"><div><b>${esc(r.nombre)}</b><small>${esc(r.sub)}</small></div><div><span class="v">${esc(r.valor)}</span><small class="${cls(r.cambio)}" style="font-weight:500">${esc(r.cambio)}</small></div></div>`).join('');
+  return ((ed.mercados || {})[region] || []).map((r, i) => `<div class="row"><div><b>${esc(r.nombre)}</b><small>${esc(r.sub)}</small></div><div><span class="v">${esc(r.valor)}</span><small class="${cls(r.cambio)}" style="font-weight:500">${esc(r.cambio)}</small></div></div>`).join('');
 }
 
 function drawChart() {
@@ -757,32 +760,101 @@ function renderDetail(s) {
     ${fsHTML(s)}`;
 }
 
+// ---- movimiento: una sola pieza lleva la pantalla de encima (0 abierta, 1 fuera), la de debajo y la sombra
+const det = $('#detail'), velo = $('#velo'), marco = $('#app');
+const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const CURVA = 'cubic-bezier(.32,.72,0,1)', FRENA = 'cubic-bezier(.2,.8,.3,1)';
+let pila = [], pos = 1, fondo = null, vivas = [], pend = null, vez = 0, meta = 1, teclado = false;
+addEventListener('keydown', () => { teclado = true; }, true); addEventListener('pointerdown', () => { teclado = false; }, true);
+const T = { d: (q) => `translate3d(${q * 100}%,0,0)`, f: (q) => `translate3d(${-24 * (1 - q)}%,0,0)`, v: (q) => String(.12 * (1 - q)) };
+const vista = () => document.querySelector('.view.on'), debajo = () => (pila.length ? pila[pila.length - 1].capa : vista());
+const suave = (el, ms = 200) => el?.animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: ms, easing: 'linear' });
+function pon(q) { pos = q; det.style.transform = T.d(q); if (fondo) fondo.style.transform = T.f(q); velo.style.opacity = T.v(q); }
+function donde() { if (!vivas.length) return pos; try { return new DOMMatrixReadOnly(getComputedStyle(det).transform).m41 / det.clientWidth; } catch (e) { return pos; } }
+function para() { vivas.forEach((a) => { a.onfinish = null; a.cancel(); }); vivas = []; }
+function acaba() { const f = pend; vez++; para(); pend = null; if (f) f(); } // termina ya lo que estuviera a medias
+function lleva(q, ms, curva, fin) {
+  const de = donde(), n = ++vez; para(); meta = q; pend = fin || null; marco.classList.add('mueve');
+  const ya = () => { if (n !== vez) return; vivas = []; const f = pend; pend = null; marco.classList.remove('mueve'); if (f) f(); };
+  if (!det.animate || !ms) { pon(q); ya(); return; }
+  if (reduce.matches) { // con «Reducir movimiento», un fundido en vez de deslizar
+    if (q === 0) pon(0); const a = det.animate([{ opacity: q ? 1 : 0 }, { opacity: q ? 0 : 1 }], { duration: 160, easing: 'linear', fill: 'forwards' }); vivas = [a]; a.onfinish = () => { pon(q); a.cancel(); ya(); }; return;
+  }
+  pon(q); const o = { duration: ms, easing: curva };
+  vivas = [det.animate([{ transform: T.d(de) }, { transform: T.d(q) }], o), velo.animate([{ opacity: T.v(de) }, { opacity: T.v(q) }], o)];
+  if (fondo) vivas.push(fondo.animate([{ transform: T.f(de) }, { transform: T.f(q) }], o));
+  vivas[0].onfinish = ya;
+}
+function pinta(id) {
+  const f = id.startsWith('v:') ? val(id.slice(2)) : null;
+  f ? renderFicha(f) : renderDetail(story(id));
+  const a = pila[pila.length - 1]?.id; $('#backt').textContent = a ? (a.startsWith('v:') ? val(a.slice(2)).nombre : 'Noticia') : f ? 'Finanzas' : isIA(id) ? 'IA' : 'Noticias';
+}
 function openStory(id) {
-  const f = id.startsWith('v:') ? val(id.slice(2)) : null, s = f || story(id); if (!s) { setTab('noticias'); return; }
-  openId = id; f ? renderFicha(f) : renderDetail(s); $('#backt').textContent = f ? 'Finanzas' : isIA(id) ? 'IA' : 'Noticias';
-  $('#art').scrollTop = 0;
-  const d = $('#detail');
-  d.style.visibility = 'visible';
-  requestAnimationFrame(() => { d.classList.add('on'); $('#app').classList.add('pushed'); });
-  d.setAttribute('aria-hidden', 'false');
-  setTimeout(() => $('#back').focus({ preventScroll: true }), 420);
+  if (!(id.startsWith('v:') ? val(id.slice(2)) : story(id))) { setTab('noticias'); return; }
+  acaba(); if (openId === id) return;
+  if (openId) { // de una ficha a otra: la actual se queda debajo, tal como estaba
+    const c = det.cloneNode(true), y = $('#art').scrollTop, tx = [...det.querySelectorAll('textarea,input')].map((e) => e.value);
+    c.classList.add('sombra'); c.setAttribute('aria-hidden', 'true'); c.style.transform = 'none'; c.querySelectorAll('textarea,input').forEach((e, i) => { e.value = tx[i]; });
+    (pila.length ? pila[pila.length - 1].capa : det).after(c); c.querySelector('#art').scrollTop = y; pila.push({ id: openId, y, capa: c });
+  }
+  openId = id; fondo = debajo(); pinta(id); $('#art').scrollTop = 0;
+  det.style.visibility = 'visible'; det.setAttribute('aria-hidden', 'false'); pon(1); marco.classList.add('mueve'); det.getBoundingClientRect();
+  const n = vez; historia();
+  // primero se dibuja la pantalla fuera de la vista; cuando ya está lista, se mueve
+  requestAnimationFrame(() => requestAnimationFrame(() => { if (n === vez) lleva(0, 480, CURVA, () => { if (teclado) $('#back').focus({ preventScroll: true }); }); }));
 }
-function closeStory() {
+function closeStory(ms = 420, curva = CURVA) {
   if (!openId) return;
-  const d = $('#detail'); openId = null;
-  d.style.transform = ''; d.classList.remove('on', 'drag'); $('#app').classList.remove('pushed');
-  d.setAttribute('aria-hidden', 'true');
-  setTimeout(() => { if (!openId) d.style.visibility = ''; }, 520);
+  if (pend && meta === 1) { acaba(); if (!openId) return; } // otro «atrás» antes de acabar el anterior
+  const a = pila.pop(); if (pend || !vivas.length) { const q = donde(); vez++; para(); pend = null; pon(q); }
+  openId = a ? a.id : null; historia();
+  lleva(1, ms, curva, () => {
+    if (a) { pinta(a.id); $('#art').scrollTop = a.y; fondo = debajo(); pon(0); a.capa.remove(); } else { det.style.visibility = 'hidden'; det.setAttribute('aria-hidden', 'true'); if (fondo) fondo.style.transform = ''; fondo = null; }
+  });
 }
+const vacia = () => { pila.forEach((x) => x.capa.remove()); pila = []; };
+
+// ---- botón o gesto «atrás» del móvil y del navegador: cierra la pantalla de encima en vez de salir de la app
+let paso = 0, volviendo = 0, mudo = false;
+const hondo = () => pila.length + (openId ? 1 : 0);
+function historia() {
+  if (volviendo || mudo) return; const h = hondo();
+  try {
+    if (h > paso) { paso = h; history.pushState({ n: h, id: openId }, ''); }
+    else if (h < paso) { const k = paso - h; paso = h; volviendo = setTimeout(() => { volviendo = 0; ruta(); }, 700); history.go(-k); }
+  } catch (e) { volviendo = 0; }
+}
+function ruta() { if (!volviendo && !paso && location.hash.slice(1) !== tab) try { history.replaceState(null, '', '#' + tab); } catch (e) {} }
+addEventListener('popstate', (e) => {
+  const n = e.state?.n || 0;
+  if (volviendo) { clearTimeout(volviendo); volviendo = 0; paso = n; ruta(); historia(); return; }
+  if (n < paso) { const yaMovido = e.hasUAVisualTransition === true || (IOS && e.hasUAVisualTransition === undefined); paso = n; mudo = true; while (hondo() > n + 1) closeStory(0); closeStory(yaMovido ? 0 : 420); mudo = false; }
+  else if (n > paso && e.state?.id) { paso = n; openStory(e.state.id); }
+});
+try { if (history.state?.n) history.replaceState(null, ''); } catch (e) {}
 
 function setTab(t) {
-  if (openId) closeStory();
+  if (openId) {
+    acaba(); vacia(); fondo = vista();
+    if (t === tab) { pon(0); closeStory(); return; }
+    openId = null; det.setAttribute('aria-hidden', 'true'); if (fondo) fondo.style.transform = ''; fondo = null; velo.style.opacity = 0; pos = 1;
+    const fuera = () => { if (!openId) { det.style.transform = T.d(1); det.style.visibility = 'hidden'; } };
+    const a = det.animate?.([{ opacity: 1 }, { opacity: 0 }], { duration: 160, easing: 'linear' }); if (a) { pend = fuera; vivas = [a]; const n = ++vez; a.onfinish = () => { if (n === vez) acaba(); }; } else fuera();
+    historia();
+  } else if (pend) acaba();
   if (t === tab) { document.querySelector(`#v-${t}`).scrollTo({ top: 0, behavior: reduce.matches ? 'auto' : 'smooth' }); return; }
   tab = t;
   document.querySelectorAll('.view').forEach((v) => v.classList.toggle('on', v.id === 'v-' + t));
   document.querySelectorAll('#tabs button').forEach((b) => { if (b.dataset.tab === t) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
-  if (location.hash.slice(1) !== t) history.replaceState(null, '', '#' + t);
+  ruta();
   if (t === 'finanzas') requestAnimationFrame(drawChart);
+}
+// de «Hoy aprendes» a su sitio: la sección aparece ya colocada, sin salto posterior
+function irA(t, id) {
+  if (t === 'finanzas' && modo !== 'mercado') { modo = 'mercado'; renderFin(); } if (t === 'finanzas') drawChart();
+  const v = document.getElementById('v-' + t), el = document.getElementById(id); setTab(t);
+  if (v && el) v.scrollTop += el.getBoundingClientRect().top - v.getBoundingClientRect().top - (v.querySelector('.bar')?.offsetHeight || 44) - 12;
 }
 
 async function copyText(b) {
@@ -800,22 +872,48 @@ function renderAll() { renderHoy(); renderNoticias(); renderFin(); renderIA(); i
 
 document.addEventListener('click', (e) => {
   const o = e.target.closest('[data-open]'); if (o) { o.dataset.open ? openStory(o.dataset.open) : setTab('noticias'); return; }
-  const c = e.target.closest('[data-cat]'); if (c) { cat = c.dataset.cat; renderNoticias(); c.scrollIntoView?.({ inline: 'nearest', block: 'nearest' }); return; }
-  const r = e.target.closest('[data-reg]'); if (r) { region = r.dataset.reg; const regs = Object.keys(ed.mercados || {}); const i = regs.indexOf(region); $('.seg .ind').style.transform = `translateX(${i * 100}%)`; document.querySelectorAll('[data-reg]').forEach((b) => b.setAttribute('aria-selected', b.dataset.reg === region)); $('#rows').innerHTML = rowsHTML(); return; }
+  const c = e.target.closest('[data-cat]'); if (c) { const x = c.parentElement.scrollLeft; cat = c.dataset.cat; renderNoticias(); const k = document.querySelector(`[data-cat="${CSS.escape(cat)}"]`), z = k?.parentElement; if (z) { z.scrollLeft = x; const l = k.offsetLeft - (z.clientWidth - k.offsetWidth) / 2; z.scrollTo({ left: l, behavior: reduce.matches ? 'auto' : 'smooth' }); } suave($('#list')); return; }
+  const r = e.target.closest('[data-reg]'); if (r) { region = r.dataset.reg; const regs = Object.keys(ed.mercados || {}); const i = regs.indexOf(region); $('.seg .ind').style.transform = `translateX(${i * 100}%)`; document.querySelectorAll('[data-reg]').forEach((b) => b.setAttribute('aria-selected', b.dataset.reg === region)); $('#rows').innerHTML = rowsHTML(); suave($('#rows')); return; }
   const t = e.target.closest('[data-tab]'); if (t) { setTab(t.dataset.tab); return; }
-  const g = e.target.closest('[data-go]'); if (g) { setTab(g.dataset.go); setTimeout(() => document.getElementById(g.dataset.to)?.scrollIntoView({ behavior: reduce.matches ? 'auto' : 'smooth', block: 'start' }), 380); return; }
+  const g = e.target.closest('[data-go]'); if (g) { irA(g.dataset.go, g.dataset.to); return; }
   const cp = e.target.closest('#copy'); if (cp) { copyText(cp); return; }
   if (e.target.closest('#back')) closeStory();
   if (e.target.closest('#retry')) { failed = false; renderAll(); load(); }
 });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && openId) { e.preventDefault(); closeStory(); } });
 
-{ // deslizar desde el borde para volver
-  const d = $('#detail'); let x0 = null, dx = 0;
-  d.addEventListener('pointerdown', (e) => { if (e.clientX - d.getBoundingClientRect().left < 28) { x0 = e.clientX; dx = 0; d.classList.add('drag'); d.setPointerCapture(e.pointerId); } });
-  d.addEventListener('pointermove', (e) => { if (x0 === null) return; dx = Math.max(0, e.clientX - x0); d.style.transform = `translateX(${dx}px)`; });
-  const end = () => { if (x0 === null) return; x0 = null; d.classList.remove('drag'); if (dx > d.clientWidth * 0.28) closeStory(); else d.style.transform = ''; };
-  d.addEventListener('pointerup', end); d.addEventListener('pointercancel', end);
+{ // deslizar desde la izquierda para volver: la pantalla sigue al dedo y termina con su misma velocidad
+  let x0 = null, y0 = 0, modoG = '', dx = 0, reg = [], cuadro = 0, quieto = null;
+  const BORDE = 44, NATIVO = 26; // en iPhone, los primeros píxeles los reclama Safari: se los pedimos
+  const suelta = () => { cancelAnimationFrame(cuadro); cuadro = 0; x0 = null; modoG = ''; };
+  det.addEventListener('touchstart', (e) => {
+    if (!openId || e.touches.length > 1) { if (modoG === 'x') { suelta(); lleva(0, 220, FRENA); } else suelta(); return; }
+    const t = e.touches[0], x = t.clientX - marco.getBoundingClientRect().left;
+    if (x > BORDE || e.target.closest('input,textarea')) return;
+    x0 = t.clientX; y0 = t.clientY; dx = 0; modoG = ''; reg = [[e.timeStamp, x0]]; quieto = e.target;
+    if (IOS && x < NATIVO && e.cancelable) { e.preventDefault(); } else quieto = null;
+  }, { passive: false });
+  det.addEventListener('touchmove', (e) => {
+    if (x0 === null) return; const t = e.touches[0], ax = t.clientX - x0, ay = t.clientY - y0;
+    if (!modoG) {
+      if (Math.abs(ax) < 6 && Math.abs(ay) < 6) return;
+      if (ax > Math.abs(ay)) { if (pend && meta === 1) { suelta(); return; } const q = donde(); vez++; para(); pend = null; pon(q); marco.classList.add('mueve'); modoG = 'x'; x0 = t.clientX - q * det.clientWidth; } else if (quieto) { modoG = 'y'; } else { suelta(); return; }
+    }
+    if (modoG === 'y') { $('#art').scrollTop -= t.clientY - (reg.y ?? y0); reg.y = t.clientY; return; }
+    if (e.cancelable) e.preventDefault();
+    dx = Math.max(0, t.clientX - x0); reg.push([e.timeStamp, t.clientX]); while (reg.length > 2 && e.timeStamp - reg[0][0] > 90) reg.shift();
+    if (!cuadro) cuadro = requestAnimationFrame(() => { cuadro = 0; if (modoG === 'x') pon(Math.min(1, dx / det.clientWidth)); });
+  }, { passive: false });
+  const fin = (e) => {
+    if (x0 === null) return; const g = modoG, w = det.clientWidth, q = quieto; suelta();
+    if (g !== 'x') { if (!g && q && e.type === 'touchend') q.closest('button,a')?.click(); return; }
+    const a = reg[0], b = reg[reg.length - 1], v = e.timeStamp - b[0] > 80 ? 0 : (b[1] - a[1]) / Math.max(1, b[0] - a[0]); // píxeles por milisegundo
+    pon(Math.min(1, dx / w));
+    const cierra = e.type === 'touchend' && (v > .35 || (dx > w * .38 && v > -.2)), falta = cierra ? w - dx : dx;
+    const ms = Math.round(Math.min(340, Math.max(150, Math.abs(v) > .35 ? 2.2 * falta / Math.abs(v) : 300)));
+    cierra ? closeStory(ms, FRENA) : lleva(0, ms, FRENA);
+  };
+  det.addEventListener('touchend', fin); det.addEventListener('touchcancel', fin);
 }
 
 document.querySelectorAll('.view').forEach((v) => {
@@ -833,7 +931,7 @@ let splashGone = splash.hidden;
 const hideSplash = () => { if (splashGone) return; splashGone = true; const wait = Math.max(0, 1300 - (performance.now() - splashAt)); setTimeout(() => { splash.classList.add('out'); setTimeout(() => { splash.hidden = true; }, 700); }, wait); };
 setTimeout(hideSplash, 9000); // red de seguridad: nunca más de 9 s
 const start = location.hash.slice(1); if (['hoy', 'noticias', 'finanzas', 'ia'].includes(start)) setTab(start);
-addEventListener('hashchange', () => { const h = location.hash.slice(1); if (['hoy', 'noticias', 'finanzas', 'ia'].includes(h)) setTab(h); });
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (['hoy', 'noticias', 'finanzas', 'ia'].includes(h) && h !== tab) setTab(h); });
 renderAll();
 
 let unsub = null;
