@@ -1,8 +1,8 @@
 // Guarda la app y la última edición para leerlas sin conexión. Con red, siempre gana lo más nuevo.
-const C = 'brief-v1';
+const P = 'brief-', C = P + 'v1'; // prefijo propio: otras apps comparten el mismo dominio
 const BASE = ['./', 'index.html', 'edition.json', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(C).then((c) => c.addAll(BASE)).then(() => self.skipWaiting())));
-self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== C).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
+self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x.startsWith(P) && x !== C).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
