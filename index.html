@@ -228,6 +228,36 @@ html.mac .dbar{height:50px;padding-top:0}
 .learn .nums div{display:flex;flex-direction:column}
 .cal{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.4}
 .cal span:first-child{font-weight:500;font-variant-numeric:tabular-nums}
+.modo{display:flex;gap:22px;border-bottom:1px solid var(--rule);margin:0 0 16px}
+.modo button{min-height:44px;font:500 18px var(--serif);color:var(--mute);border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .3s var(--ease),border-color .3s var(--ease)}
+.modo button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+.va{display:grid;grid-template-columns:minmax(0,1fr) 64px 78px;gap:2px 12px;align-items:center;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--rule);animation:fadeUp .4s var(--ease) both}
+.va b{font:500 21px/1.15 var(--serif)}
+.va .pr0{text-align:right;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.va p{grid-column:1/-1;margin:3px 0 0;font:15px/1.4 var(--serif);color:var(--mute)}
+.va svg{width:64px;height:24px;overflow:visible}
+.va.q{padding:9px 0}.va.q b{font-size:18px}.va.q p{display:none}
+.sub{margin:20px 0 0;font-size:12px;color:var(--mute)}
+.addv{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;margin-top:12px;font-weight:500;color:var(--acc);text-align:left}
+.addv small{color:var(--mute);font-weight:400}
+.busca{display:flex;flex-direction:column;margin-top:4px}
+.busca input{width:100%;min-height:46px;padding:0 14px;border:1px solid var(--rule);border-radius:12px;background:var(--card);color:var(--ink);font:16px var(--sans)}
+.busca input::-webkit-search-cancel-button{-webkit-appearance:none}
+.busca button{width:100%;display:flex;justify-content:space-between;align-items:center;min-height:52px;border-bottom:1px solid var(--rule);text-align:left}
+.busca small{display:block;color:var(--mute);font-size:12px}
+.mia{display:flex;gap:12px;align-items:baseline;width:100%;padding:12px 0;border-bottom:1px solid var(--rule);text-align:left;margin:-6px 0 14px}
+.mia span:last-child{font:15px/1.35 var(--serif)}
+.sig{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.sig button{min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--rule);color:var(--ink);font-weight:500;transition:background-color .3s var(--ease),color .3s var(--ease)}
+.sig button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.vp{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.vp b{font:500 38px/1 var(--serif);font-variant-numeric:tabular-nums}
+.vp span{font-size:14px;font-weight:500}
+.te{border-top:1px solid var(--ink);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.te h2{margin:0;font:500 21px/1.2 var(--serif)}
+.te small{color:var(--mute);line-height:1.4}
+.te textarea{width:100%;min-height:84px;resize:vertical;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink);font:17px/1.45 var(--serif)}
+.quitar{align-self:flex-start;min-height:44px;font-size:14px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
 .disc{margin:10px 0 0;font-size:11px;color:var(--mute)}
 </style>
 <section class="view" id="v-finanzas" aria-label="Finanzas">
@@ -478,6 +508,7 @@ function renderHoy() {
     <p>${esc(p.entradilla)}</p>
   </button>
   <div class="strip">${(ed.tira || []).slice(0, 3).map((m) => `<div><small>${esc(m.nombre)}</small><b>${esc(m.valor)}</b><i class="${cls(m.cambio)}">${esc(m.cambio)}</i></div>`).join('')}</div>
+  ${miaHTML()}
   <div class="briefs">${(ed.breves || []).slice(0, 2).map((b) => `<button class="tap" type="button" data-open="${esc(b.noticia || '')}"><span class="k">${esc(b.kicker)}</span><h3>${esc(b.titulo)}</h3>${story(b.noticia) ? '<small>Con lectura financiera</small>' : ''}</button>`).join('')}</div>
   ${apHTML()}
   ${(ed.sobremesa || []).length ? `<section class="sob"><h2>Para la sobremesa</h2><ol>${ed.sobremesa.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></section>` : ''}
@@ -515,6 +546,66 @@ function renderIA() {
   ${c ? `<section class="sec learn" id="iaconcepto"><span class="k" style="color:var(--mute)">Aprende · IA</span><h3>${esc(c.titulo)}</h3><p>${esc(c.texto)}</p>${c.ejemplo ? `<p>${esc(c.ejemplo)}</p>` : ''}${graf(c.grafico)}</section>` : ''}`;
 }
 
+// ---- mis valores: la lista vive solo en este dispositivo
+const VK = 'brief-valores', VMAX = 50; let mios = { ids: [], tesis: {} }, modo = 'mercado', buscando = false;
+try { const q = JSON.parse(localStorage.getItem(VK) || 'null'); if (q && Array.isArray(q.ids)) mios = { ids: q.ids.slice(0, VMAX), tesis: q.tesis || {} }; } catch (e) {}
+const guarda = () => { try { localStorage.setItem(VK, JSON.stringify(mios)); } catch (e) {} };
+// catálogo del buscador: clave|nombre|a qué se dedica. x: = sin cotización seguida
+const CATALOGO = "NVDA|Nvidia|Chips para inteligencia artificial;TSM|TSMC|Fabrica los chips de casi todos;ASML|ASML|Máquinas para fabricar chips;AMD|AMD|Chips;INTC|Intel|Chips;AVGO|Broadcom|Chips y redes;MU|Micron|Memorias;QCOM|Qualcomm|Chips para móviles;ARM|Arm|Diseño de chips;SMCI|Supermicro|Servidores;AAPL|Apple|Móviles y servicios;MSFT|Microsoft|Software y nube;GOOGL|Alphabet (Google)|Buscador, YouTube y nube;AMZN|Amazon|Comercio y nube;META|Meta|Instagram y WhatsApp;ORCL|Oracle|Bases de datos y nube;CRM|Salesforce|Software de empresa;ADBE|Adobe|Software creativo;SAP|SAP|Software de empresa;IBM|IBM|Tecnología y consultoría;PLTR|Palantir|Análisis de datos;SNOW|Snowflake|Datos en la nube;NOW|ServiceNow|Software de empresa;CRWD|CrowdStrike|Ciberseguridad;PANW|Palo Alto Networks|Ciberseguridad;SHOP|Shopify|Tiendas en línea;NFLX|Netflix|Series y cine;DIS|Disney|Entretenimiento;SPOT|Spotify|Música;SONY|Sony|Electrónica y videojuegos;NTDOY|Nintendo|Videojuegos;RBLX|Roblox|Videojuegos;EA|Electronic Arts|Videojuegos;WBD|Warner Bros. Discovery|Entretenimiento;PSKY|Paramount Skydance|Entretenimiento;UBER|Uber|Viajes y reparto;LYFT|Lyft|Viajes;ABNB|Airbnb|Alojamiento;BKNG|Booking|Viajes;DASH|DoorDash|Reparto;MELI|Mercado Libre|Comercio en América Latina;BABA|Alibaba|Comercio en China;TCEHY|Tencent|Internet en China;BIDU|Baidu|Buscador e IA en China;PDD|PDD (Temu)|Comercio barato;TSLA|Tesla|Coches eléctricos;BYDDY|BYD|Coches eléctricos;TM|Toyota|Coches;F|Ford|Coches;GM|General Motors|Coches;STLA|Stellantis|Coches;VWAGY|Volkswagen|Coches;BMWYY|BMW|Coches;MBGYY|Mercedes-Benz|Coches;RACE|Ferrari|Coches de lujo;RIVN|Rivian|Coches eléctricos;COIN|Coinbase|Compraventa de criptomonedas;MSTR|Strategy|Bitcoin en balance;HOOD|Robinhood|Bróker;V|Visa|Pagos;MA|Mastercard|Pagos;PYPL|PayPal|Pagos;XYZ|Block|Pagos;JPM|JPMorgan|Banca;BAC|Bank of America|Banca;GS|Goldman Sachs|Banca de inversión;MS|Morgan Stanley|Banca de inversión;C|Citigroup|Banca;WFC|Wells Fargo|Banca;BLK|BlackRock|Gestión de fondos;BRK.B|Berkshire Hathaway|Inversiones de Buffett;HSBC|HSBC|Banca;UBS|UBS|Banca;DB|Deutsche Bank|Banca;NU|Nubank|Banca digital;SAN|Santander|Banca;BBVA|BBVA|Banca;CABK|CaixaBank|Banca;SAB|Sabadell|Banca;BKT|Bankinter|Banca;UNI|Unicaja|Banca;MAP|Mapfre|Seguros;ITX|Inditex|Moda, dueña de Zara;IBE|Iberdrola|Electricidad;ELE|Endesa|Electricidad;NTGY|Naturgy|Gas y electricidad;REP|Repsol|Petróleo y energía;ENG|Enagás|Red de gas;RED|Redeia|Red eléctrica;TEF|Telefónica|Telecomunicaciones;CLNX|Cellnex|Torres de telefonía;AENA|Aena|Aeropuertos;IAG|IAG (Iberia)|Aerolíneas;FER|Ferrovial|Infraestructuras;ACS|ACS|Construcción;ANA|Acciona|Infraestructuras y energía;SCYR|Sacyr|Infraestructuras;IDR|Indra|Defensa y tecnología;AMS|Amadeus|Reservas de viajes;GRF|Grifols|Medicamentos de plasma;ROVI|Rovi|Farmacéutica;PUIG|Puig|Perfumes y moda;MTS|ArcelorMittal|Acero;ACX|Acerinox|Acero;FDR|Fluidra|Piscinas;LOG|Logista|Distribución;COL|Colonial|Oficinas;MRL|Merlin|Oficinas y centros de datos;SLR|Solaria|Energía solar;MEL|Meliá|Hoteles;XOM|Exxon|Petróleo y gas;CVX|Chevron|Petróleo y gas;SHEL|Shell|Petróleo y gas;BP|BP|Petróleo y gas;TTE|TotalEnergies|Petróleo y energía;OXY|Occidental|Petróleo y gas;SLB|SLB|Servicios petroleros;NEE|NextEra Energy|Electricidad;GEV|GE Vernova|Equipos eléctricos;CEG|Constellation Energy|Energía nuclear;BA|Boeing|Aviones;EADSY|Airbus|Aviones;LMT|Lockheed Martin|Defensa;RTX|RTX|Defensa;NOC|Northrop Grumman|Defensa;RNMBY|Rheinmetall|Defensa;GE|GE Aerospace|Motores de avión;CAT|Caterpillar|Maquinaria;DE|John Deere|Maquinaria agrícola;SIEGY|Siemens|Industria;AMKBY|Maersk|Transporte marítimo;UPS|UPS|Paquetería;FDX|FedEx|Paquetería;DAL|Delta|Aerolínea;RYAAY|Ryanair|Aerolínea;LTM|Latam Airlines|Aerolínea;SQM|SQM|Litio, Chile;BCH|Banco de Chile|Banca, Chile;BSAC|Santander Chile|Banca, Chile;AAL.L|Anglo American|Minería;FCX|Freeport-McMoRan|Cobre;BHP|BHP|Minería;RIO|Rio Tinto|Minería;TECK|Teck Resources|Minería;ALB|Albemarle|Litio;MP|MP Materials|Tierras raras;NEM|Newmont|Oro;LLY|Eli Lilly|Farmacéutica;NVO|Novo Nordisk|Farmacéutica;PFE|Pfizer|Farmacéutica;MRNA|Moderna|Vacunas;JNJ|Johnson & Johnson|Salud;MRK|Merck|Farmacéutica;AZN|AstraZeneca|Farmacéutica;UNH|UnitedHealth|Seguros médicos;BAYRY|Bayer|Farmacia y agricultura;WMT|Walmart|Supermercados;COST|Costco|Supermercados;TGT|Target|Grandes almacenes;HD|Home Depot|Bricolaje;NKE|Nike|Ropa deportiva;ADDYY|Adidas|Ropa deportiva;LVMUY|LVMH|Lujo;HESAY|Hermès|Lujo;LRLCY|L'Oréal|Cosmética;SBUX|Starbucks|Cafeterías;MCD|McDonald's|Restaurantes;KO|Coca-Cola|Bebidas;PEP|PepsiCo|Bebidas y aperitivos;NSRGY|Nestlé|Alimentación;UL|Unilever|Consumo;PG|Procter & Gamble|Consumo;PM|Philip Morris|Tabaco;T|AT&T|Telecomunicaciones;VZ|Verizon|Telecomunicaciones;SSNLF|Samsung|Electrónica y chips;x:OpenAI|OpenAI|Inteligencia artificial;x:Anthropic|Anthropic|Inteligencia artificial;x:Huawei|Huawei|Tecnología;x:ByteDance|ByteDance|Dueña de TikTok;x:Codelco|Codelco|Cobre, empresa pública chilena;x:Mercadona|Mercadona|Supermercados;x:El Corte Inglés|El Corte Inglés|Grandes almacenes".split(';').map((x) => x.split('|'));
+const llano = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const vals = () => ed?.valores?.lista || [], rel = (i) => { const n = i.startsWith('x:') && llano(i.slice(2)); return [...(ed.noticias || []), ...(ed.ia?.noticias || [])].filter((s) => (ed.empresas?.[s.id] || []).includes(i) || (n && (' ' + llano([s.titulo, s.entradilla, ...(s.cuerpo || [])].join(' ')).replace(/[^a-z0-9ñ]+/g, ' ') + ' ').includes(' ' + n.replace(/[^a-z0-9ñ]+/g, ' ').trim() + ' '))).map((s) => s.id); },
+  catal = () => [...CATALOGO, ...vals().filter((v) => !CATALOGO.some((c) => c[0] === v.id)).map((v) => [v.id, v.nombre, v.que])], val = (i) => { const v = vals().find((x) => llano(x.id) === llano(i)); if (v) return { ...v, id: i }; const c = catal().find((x) => x[0] === i) || [i, i.replace('x:', ''), 'De tu lista']; const n = rel(i); return { id: i, nombre: c[1], que: c[2], noticias: n, novedad: n.length > 0, motivo: n.length ? story(n[0]).titulo : '', vacia: true }; }, sigo = (i) => mios.ids.includes(i);
+const corto = (d) => Number(d.slice(8)) + ' ' + 'ene feb mar abr may jun jul ago sep oct nov dic'.split(' ')[d.slice(5, 7) - 1];
+const toca = (i) => { const t = mios.tesis[i]; return !!t && Date.parse(ed.fecha) - Date.parse(t.d) >= 90 * 864e5; };
+const mini = (v) => { const s = v.serie.map((q) => q[1]), a = Math.min(...s), b = Math.max(...s); return `<svg viewBox="0 0 64 24" aria-hidden="true"><polyline points="${s.map((y, i) => `${(i * 64 / (s.length - 1)).toFixed(1)},${(22 - (y - a) * 20 / (b - a || 1)).toFixed(1)}`).join(' ')}" fill="none" stroke="var(--mute)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>`; };
+const fila = (v, q) => `<button class="va tap${q ? ' q' : ''}" type="button" data-open="v:${esc(v.id)}"><b>${esc(v.nombre)}</b>${v.vacia ? `<span></span><span class="pr0" style="color:var(--mute);font-weight:400">${v.novedad ? 'Hoy' : ''}</span>` : `${mini(v)}<span class="pr0 ${cls(v.dia)}">${esc(v.dia)}</span>`}<p${toca(v.id) ? ' style="display:block"' : ''}>${esc(v.motivo)}${toca(v.id) ? '<span style="display:block;color:var(--acc)">Toca revisar tu tesis</span>' : ''}</p></button>`;
+function misHTML() {
+  const l = mios.ids.map(val).filter(Boolean), n = l.filter((v) => v.novedad), z = l.filter((v) => !v.novedad && !v.vacia), w = l.filter((v) => !v.novedad && v.vacia);
+  const b = buscando || !l.length ? `<div class="busca"><input id="vq" type="search" placeholder="Busca una empresa" aria-label="Busca una empresa" autocomplete="off"><div id="vr">${resHTML('')}</div></div>` : l.length < VMAX ? `<button class="addv" type="button" id="vadd"><span>Añadir empresa</span><small>${l.length} en tu lista</small></button>` : `<p class="sub">${l.length} de ${VMAX}</p>`;
+  return `${l.length ? '' : '<p style="font:17px/1.45 var(--serif);margin:0 0 12px">Sigue la empresa que quieras. Cuando salga en una noticia, aquí verás qué ha pasado y por qué.</p>'}${n.map((v) => fila(v)).join('')}${z.length ? `<p class="sub">Sin novedades</p>${z.map((v) => fila(v, 1)).join('')}` : ''}${w.length ? `<p class="sub">A la espera de noticias</p>${w.map((v) => fila(v, 1)).join('')}` : ''}${b}<p class="disc">${ed.valores?.cierre ? `Cierres del ${esc(ed.valores.cierre)}. ` : ''}Tu lista solo se guarda en este dispositivo.</p>`;
+}
+const resHTML = (q) => {
+  const t = llano(q.trim()), hoy = new Set(Object.values(ed.empresas || {}).flat()), libre = catal().filter((c) => !sigo(c[0]));
+  const li = (c) => `<button type="button" data-seguir="${esc(c[0])}"><span>${esc(c[1])}<small>${esc(c[2])}${t && hoy.has(c[0]) ? ' · <span style="color:var(--acc)">en la edición de hoy</span>' : ''}</small></span><span style="color:var(--acc);font-weight:500">Seguir</span></button>`;
+  if (!t) return `<p class="sub">En las noticias de hoy</p>${libre.filter((c) => hoy.has(c[0])).slice(0, 5).map(li).join('')}`;
+  const l = libre.filter((c) => llano(c[1]).split(' ').some((w) => w.startsWith(t)) || llano(c[1]).startsWith(t)).slice(0, 6), n = q.trim();
+  return l.map(li).join('') + (l.some((c) => llano(c[1]) === t) || t.length < 3 ? '' : `<button type="button" data-seguir="x:${esc(n)}"><span>«${esc(n)}»<small>No está en la lista. Aparecerá aquí si sale en una noticia.</small></span><span style="color:var(--acc);font-weight:500">Seguir</span></button>`);
+};
+const modoHTML = () => `<div class="modo" role="tablist"><button type="button" role="tab" data-modo="mercado" aria-selected="${modo === 'mercado'}">Mercado</button><button type="button" role="tab" data-modo="mis" aria-selected="${modo === 'mis'}">Mis valores</button></div>`;
+function miaHTML() { // en Hoy: una línea y solo si hay algo
+  for (const n of [...(ed.noticias || []), ...(ed.ia?.noticias || [])]) { const v = mios.ids.filter((i) => rel(i).includes(n.id)).map(val); if (v.length) return `<button class="mia tap" type="button" data-open="${esc(n.id)}"><span class="k" style="flex:none">De tu lista</span><span>${esc(v.map((x) => x.nombre).join(' y '))}: ${esc(n.titulo)}</span></button>`; }
+  return '';
+}
+const sigHTML = (s) => { const v = (ed.empresas?.[s.id] || []).map(val); return v.length ? `<div class="sig"><span>Seguir</span>${v.map((x) => `<button type="button" class="tap" data-seguir="${esc(x.id)}" aria-pressed="${sigo(x.id)}">${esc(x.nombre)}${sigo(x.id) ? ' ✓' : ''}</button>`).join('')}</div>` : ''; };
+const teHTML = (v) => sigo(v.id) ? `<section class="te"><h2>Tu tesis</h2><small>${toca(v.id) ? `La escribiste el ${corto(mios.tesis[v.id].d)}. Con lo que ha pasado desde entonces, ¿sigue en pie?` : '¿Por qué la sigues? Una frase basta. Dentro de tres meses te preguntaremos si sigue en pie.'}</small><textarea id="tesis" data-v="${esc(v.id)}" maxlength="280" aria-label="Tu tesis" placeholder="La sigo porque…">${esc(mios.tesis[v.id]?.t || '')}</textarea>${toca(v.id) ? `<div class="sig"><button type="button" data-pie="${esc(v.id)}">Sí, sigue en pie</button><span>Si no, cámbiala.</span></div>` : ''}</section>` : '';
+function renderFicha(v) {
+  if (v.vacia) {
+    $('#art').innerHTML = `<span class="k">${esc(v.que)}</span><h1>${esc(v.nombre)}</h1>
+    ${v.noticias.length ? `<h2 class="sh">En la edición de hoy</h2>${v.noticias.map(story).map((s) => `<button class="mia tap" type="button" data-open="${esc(s.id)}" style="border-top:1px solid var(--rule);margin:0"><span class="k" style="flex:none">${esc(s.kicker || s.cat)}</span><span>${esc(s.titulo)}</span></button>`).join('')}` : `<p class="body">Todavía no ha salido en ninguna noticia. Cuando salga, verás aquí qué ha pasado, su precio si cotiza en bolsa y un concepto para entenderla.</p>`}
+    ${teHTML(v)}<button class="quitar" type="button" data-seguir="${esc(v.id)}">${sigo(v.id) ? 'Dejar de seguir' : 'Seguir'}</button>`; return;
+  }
+  const i0 = v.serie.map((q, i) => [i, q[1]]), mk = (v.marcas || []).map((m) => { const i = v.serie.findIndex((q) => q[0] === m.dia); return { x: i, y: v.serie[i][1], texto: m.texto }; });
+  const ys = v.serie.map((q) => q[1]), a = Math.min(...ys), b = Math.max(...ys);
+  $('#art').innerHTML = `<span class="k">${esc(v.que)}</span><h1>${esc(v.nombre)}</h1>
+  <div class="vp"><b>${esc(v.precio)}</b><span class="${cls(v.dia)}">${esc(v.dia)} en el día</span>${(() => { const q = (v.serie[v.serie.length - 1][1] / v.serie[0][1] - 1) * 100, t = (q < 0 ? "−" : "+") + Math.abs(q).toFixed(1).replace(".", ",") + " %"; return `<span class="${cls(t)}">${t} desde el ${corto(v.serie[0][0])}</span>`; })()}</div>
+  <figure class="gx" style="border:0;padding:0;margin:0;max-width:none"><svg viewBox="0 0 360 130" role="img" aria-label="Cierres del último mes">${(() => { const X = (i) => 4 + i * 350 / (ys.length - 1), Y = (y) => 24 + (b - y) * 90 / (b - a || 1); return `<polyline points="${i0.map((q) => X(q[0]).toFixed(1) + ',' + Y(q[1]).toFixed(1)).join(' ')}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${X(ys.length - 1)}" cy="${Y(ys[ys.length - 1])}" r="4.5" fill="var(--acc)"/>${mk.map((m) => `<circle cx="${X(m.x)}" cy="${Y(m.y)}" r="4" fill="var(--ink)"/><text class="m" style="stroke:var(--bg)" x="${X(m.x) + 8}" y="${Y(m.y) - 6}">${esc(m.texto)}</text>`).join('')}`; })()}</svg><div class="axis"><span>${corto(v.serie[0][0])}</span><span>${corto(v.serie[v.serie.length - 1][0])}</span></div></figure>
+  <h2 class="sh">Qué ha pasado</h2><p class="body">${esc(v.pasa)}</p>
+  ${v.noticias.map(story).filter(Boolean).map((s) => `<button class="mia tap" type="button" data-open="${esc(s.id)}" style="border-top:1px solid var(--rule);margin:0"><span class="k" style="flex:none">En la edición</span><span>${esc(s.titulo)}</span></button>`).join('')}
+  ${v.proximo.length ? `<h2 class="sh">Qué viene</h2><ol class="tl">${v.proximo.map((x) => `<li class="nx"><span>${esc(x.cuando)}</span><span>${esc(x.texto)}</span></li>`).join('')}</ol>` : ''}
+  ${teHTML(v)}
+  <section class="learn"><span class="k" style="color:var(--mute)">Aprende con ${esc(v.nombre)}</span><h3>${esc(v.concepto.titulo)}</h3><p>${esc(v.concepto.texto)}</p></section>
+  <button class="quitar" type="button" data-seguir="${esc(v.id)}">${sigo(v.id) ? 'Dejar de seguir' : 'Seguir'}</button><p class="disc" style="margin:0">Cierre del ${corto(v.cierre || v.serie[v.serie.length - 1][0])}${v.fuente ? `, según ${esc(v.fuente)}` : ''}. Para aprender, no es una recomendación de inversión.</p>`;
+}
+document.addEventListener('click', (e) => {
+  const m = e.target.closest?.('[data-modo]'); if (m) { modo = m.dataset.modo; buscando = false; renderFin(); return; }
+  const pie = e.target.closest?.('[data-pie]'); if (pie) { mios.tesis[pie.dataset.pie].d = ed.fecha; guarda(); renderFin(); renderFicha(val(pie.dataset.pie)); return; }
+  if (e.target.closest?.('#vadd')) { buscando = true; renderFin(); $('#vq')?.focus(); return; }
+  const s = e.target.closest?.('[data-seguir]'); if (!s) return;
+  const i = s.dataset.seguir; if (sigo(i)) mios.ids = mios.ids.filter((x) => x !== i); else if (mios.ids.length < VMAX) mios.ids.push(i); buscando = false; guarda(); renderHoy(); renderFin();
+  if (openId?.startsWith('v:')) renderFicha(val(openId.slice(2))); else if (openId) { const q = $('#art .sig'); if (q) q.outerHTML = sigHTML(story(openId)); }
+});
+document.addEventListener('input', (e) => { if (e.target.id === 'vq') $('#vr').innerHTML = resHTML(e.target.value); if (e.target.id === 'tesis') { const i = e.target.dataset.v, t = e.target.value; if (t.trim()) mios.tesis[i] = { t, d: (!toca(i) && mios.tesis[i]?.d) || ed.fecha }; else delete mios.tesis[i]; guarda(); } });
+
 function renderFin() {
   const el = $('#fin');
   if (!ed) { el.innerHTML = `<div class="hd"><h1>Finanzas</h1></div>` + emptyHTML(); return; }
@@ -522,8 +613,9 @@ function renderFin() {
   if (!regs.includes(region)) region = regs[0] || null;
   const idx = Math.max(0, regs.indexOf(region));
   const l = ed.leccion;
+  if (modo === 'mis') { el.innerHTML = `<div class="hd"><h1>Finanzas</h1></div>${modoHTML()}${misHTML()}`; return; }
   el.innerHTML = `
-  <div class="hd"><span class="k" style="color:var(--mute);font-weight:400">${esc(ed.cierres || '')}</span><h1>Finanzas</h1>${ed.notaMercados ? `<p>${esc(ed.notaMercados)}</p>` : ''}</div>
+  <div class="hd"><span class="k" style="color:var(--mute);font-weight:400">${esc(ed.cierres || '')}</span><h1>Finanzas</h1>${ed.notaMercados ? `<p>${esc(ed.notaMercados)}</p>` : ''}</div>${modoHTML()}
   ${regs.length ? `<div class="seg" role="tablist" aria-label="Mercado" style="grid-template-columns:repeat(${regs.length},minmax(0,1fr))"><span class="ind" style="width:calc((100% - 6px)/${regs.length});transform:translateX(${idx * 100}%)"></span>${regs.map((r) => `<button type="button" role="tab" data-reg="${esc(r)}" aria-selected="${r === region}">${esc(r)}</button>`).join('')}</div>
   <div id="rows">${rowsHTML()}</div>` : ''}
   ${(ed.ibex || []).length > 1 ? `<section class="sec"><h2>Ibex 35, último mes${ed.ibexNota ? `<small class="up">${esc(ed.ibexNota)}</small>` : ''}</h2><svg id="chart" role="img" aria-label="Cierres del Ibex 35 en las últimas sesiones"></svg><div class="axis" id="axis"></div></section>` : ''}
@@ -641,12 +733,13 @@ function renderDetail(s) {
     ${tlHTML(s.hilo)}
     ${s.lectura ? `<section class="fin" aria-label="Lectura financiera"><div class="top"><h2>Lectura financiera</h2>${s.sesgo ? `<span class="pill ${b}">${esc(s.sesgo)}</span>` : ''}</div><p style="margin:0;font-size:15px;line-height:1.5">${esc(s.lectura)}</p><dl>${s.activos ? `<dt>Expuestos</dt><dd>${esc(s.activos)}</dd>` : ''}${s.horizonte ? `<dt>Horizonte</dt><dd>${esc(s.horizonte)}</dd>` : ''}${s.riesgo ? `<dt>Qué lo invalida</dt><dd>${esc(s.riesgo)}</dd>` : ''}</dl>${rvHTML(s)}<p class="disc" style="margin:0">Escenario para el análisis, no una recomendación de inversión.</p></section>` : ''}
     ${s.concepto ? `<section class="learn" aria-label="Aprende"><span class="k" style="color:var(--mute)">Aprende · Concepto</span><h3>${esc(s.concepto)}</h3><p>${esc(s.aprende)}</p>${graf(s.grafico)}${s.formula ? `<div style="font-size:13px;font-weight:500;border-top:1px solid var(--rule);padding-top:8px">${esc(s.formula)}</div>` : ''}</section>` : ''}
+    ${sigHTML(s)}
     ${fsHTML(s)}`;
 }
 
 function openStory(id) {
-  const s = story(id); if (!s) { setTab('noticias'); return; }
-  openId = id; renderDetail(s); $('#backt').textContent = isIA(id) ? 'IA' : 'Noticias';
+  const f = id.startsWith('v:') ? val(id.slice(2)) : null, s = f || story(id); if (!s) { setTab('noticias'); return; }
+  openId = id; f ? renderFicha(f) : renderDetail(s); $('#backt').textContent = f ? 'Finanzas' : isIA(id) ? 'IA' : 'Noticias';
   $('#art').scrollTop = 0;
   const d = $('#detail');
   d.style.visibility = 'visible';
@@ -683,7 +776,7 @@ async function copyText(b) {
 function emptyHTML() {
   return `<div class="empty"><b>${failed ? 'No se pudo cargar' : 'Aún no hay edición'}</b>${failed ? 'Revisa la conexión e inténtalo otra vez.' : 'La primera llegará a las 6:15.'}${failed ? `<br><button class="retry tap" type="button" id="retry">Reintentar</button><br><small style="display:block;margin-top:14px;font-size:12px">Archivo: ${esc(diag.archivo)} · Base de datos: ${esc(diag.db)}</small>` : ''}</div>`;
 }
-function renderAll() { renderHoy(); renderNoticias(); renderFin(); renderIA(); if (openId) { const s = story(openId); s ? renderDetail(s) : closeStory(); } }
+function renderAll() { renderHoy(); renderNoticias(); renderFin(); renderIA(); if (openId?.startsWith('v:')) { const v = val(openId.slice(2)); v ? renderFicha(v) : closeStory(); } else if (openId) { const s = story(openId); s ? renderDetail(s) : closeStory(); } }
 
 document.addEventListener('click', (e) => {
   const o = e.target.closest('[data-open]'); if (o) { o.dataset.open ? openStory(o.dataset.open) : setTab('noticias'); return; }
