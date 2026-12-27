@@ -35,7 +35,7 @@ a{color:var(--acc)}
 .gx{margin:4px 0 0;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--rule);padding-top:12px;max-width:480px}
 .gx figcaption{font-size:13px;font-weight:600;line-height:1.35}
 .gx svg{display:block;width:100%;height:auto;overflow:visible}
-.gx text{font-family:var(--sans);font-size:11px;fill:var(--mute)}
+.gx text{font-family:var(--sans);font-size:12px;fill:var(--mute)}
 .gx text.m{fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
 .gx .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute)}
 .gx .lg span{display:flex;align-items:center;gap:6px}
@@ -65,7 +65,7 @@ a{color:var(--acc)}
 .gx .hb i.hi{background:var(--g1)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px}
 .serif{font-family:var(--serif)}
-.k{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.k{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
 .mut{color:var(--mute)}
 .tap{transition:transform .22s var(--ease),opacity .22s var(--ease),background-color .22s var(--ease)}
 .tap:active{transform:scale(.975);opacity:.82}
@@ -118,24 +118,24 @@ html.mac .dbar{height:50px;padding-top:0}
 
 <style>
 .mast{display:flex;flex-direction:column;align-items:center;gap:6px;margin-bottom:16px}
-.mast .date{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mast .date{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
 .mast h1{margin:0;font:500 44px/1 var(--serif);letter-spacing:-.01em}
 .mast .dbl{width:100%;height:4px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
-.mast .ed{width:100%;display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}
+.mast .ed{width:100%;display:flex;gap:16px;justify-content:space-between;font-size:12px;color:var(--mute)}
 .lead{display:flex;flex-direction:column;gap:8px;text-align:left;width:100%}
 .lead h2{margin:0;font:500 29px/1.12 var(--serif);letter-spacing:-.01em}
 .lead p{margin:0;font:16px/1.42 var(--serif);color:var(--mute)}
 .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin:18px 0}
 .strip div{padding:10px 0 10px 10px;border-left:1px solid var(--rule);display:flex;flex-direction:column;gap:1px}
 .strip div:first-child{border-left:0;padding-left:0}
-.strip small{font-size:11px;color:var(--mute)}
+.strip small{font-size:12px;color:var(--mute)}
 .strip b{font-weight:500;font-size:17px;font-variant-numeric:tabular-nums}
 .strip i{font-style:normal;font-size:12px;font-weight:500;font-variant-numeric:tabular-nums}
 .briefs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .briefs button{display:flex;flex-direction:column;gap:4px;text-align:left}
 .briefs button+button{border-left:1px solid var(--rule);padding-left:16px}
 .briefs h3{margin:0;font:500 18px/1.2 var(--serif)}
-.briefs small{font-size:11px;color:var(--mute)}
+.briefs small{font-size:12px;color:var(--mute)}
 .sob{border-top:1px solid var(--ink);margin-top:18px;padding-top:12px}
 .sob h2{margin:0 0 8px;font:italic 500 18px var(--serif)}
 .sob ol{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.45;color:var(--mute)}
@@ -158,7 +158,7 @@ html.mac .dbar{height:50px;padding-top:0}
 #player .t{flex:1;font-size:13px;line-height:1.3}
 #player .t b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #player.er .t b{white-space:normal}
-#player .t small{opacity:.72;font-size:11px}
+#player .t small{opacity:.72;font-size:12px}
 #player button{flex:none;min-width:40px;height:44px;display:grid;place-items:center;font-size:12px;font-weight:600}
 #player :focus-visible{outline-color:var(--bg)}
 .gn{margin:16px 0 0;font-size:14px;border-top:1px solid var(--rule)}
@@ -171,7 +171,7 @@ html.mac .dbar{height:50px;padding-top:0}
 .bl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.4;width:100%;text-align:left}
 .bl>b{font-weight:500}
 .bl>small{grid-column:1/-1;font-size:13px;color:var(--mute)}
-.upd{margin-top:22px;font-size:11px;color:var(--mute);text-align:center}
+.upd{margin-top:22px;font-size:12px;color:var(--mute);text-align:center}
 </style>
 <section class="view on" id="v-hoy" aria-label="Hoy">
   <div class="bar"><span>Brief learning</span></div>
@@ -194,7 +194,7 @@ html.mac .dbar{height:50px;padding-top:0}
 <section class="view" id="v-noticias" aria-label="Noticias">
   <div class="bar"><span>Noticias</span></div>
   <div class="pad">
-    <div class="hd"><span class="k" style="color:var(--mute);font-weight:400" id="ndate"></span><h1>Noticias</h1><p>Cada noticia trae su lectura financiera y un concepto para aprender.</p></div>
+    <div class="hd"><span class="k" style="color:var(--mute);font-weight:400" id="ndate"></span><h1>Noticias</h1><p>Qué ha pasado, por qué importa y un concepto para aprender.</p></div>
     <div class="chips" role="group" aria-label="Filtrar por sección" id="chips"></div>
     <div id="list"></div>
   </div>
@@ -215,7 +215,7 @@ html.mac .dbar{height:50px;padding-top:0}
 .sec h2{margin:0 0 8px;font:500 20px var(--serif);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .sec h2 small{font:500 12px var(--sans)}
 #chart{display:block;width:100%;height:120px}
-.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}
 .grid2 div{padding:10px 0 12px;border-bottom:1px solid var(--rule);display:flex;flex-direction:column;gap:1px}
 .grid2 .v{font:22px var(--serif);font-variant-numeric:tabular-nums}
@@ -258,7 +258,7 @@ html.mac .dbar{height:50px;padding-top:0}
 .te small{color:var(--mute);line-height:1.4}
 .te textarea{width:100%;min-height:84px;resize:vertical;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink);font:17px/1.45 var(--serif)}
 .quitar{align-self:flex-start;min-height:44px;font-size:14px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
-.disc{margin:10px 0 0;font-size:11px;color:var(--mute)}
+.disc{margin:10px 0 0;font-size:12px;color:var(--mute)}
 </style>
 <section class="view" id="v-finanzas" aria-label="Finanzas">
   <div class="bar"><span>Finanzas</span></div>
@@ -315,7 +315,7 @@ html.mac .dbar{height:50px;padding-top:0}
 .fin{border-top:2px solid var(--ink);padding-top:12px;display:flex;flex-direction:column;gap:12px}
 .fin .top{display:flex;justify-content:space-between;align-items:center}
 .fin h2{margin:0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
-.pill{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:4px}
+.pill{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:4px}
 .pill.up{background:var(--up-15)}.pill.down{background:var(--down-15)}.pill.mix{color:var(--mix);background:var(--mix-f)}
 .fin dl{margin:0;display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px 12px;font-size:14px;line-height:1.45;border-top:1px solid var(--rule);padding-top:10px}
 .fin dt{color:var(--mute)}.fin dd{margin:0}
@@ -328,7 +328,7 @@ html.mac .dbar{height:50px;padding-top:0}
 
 <style>
 #tabs{position:absolute;left:0;right:0;bottom:0;z-index:20;height:var(--tabh);padding-bottom:env(safe-area-inset-bottom);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule);background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4)}
-#tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:500;color:var(--mute);transition:color .25s var(--ease),transform .2s var(--ease)}
+#tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;font-weight:500;color:var(--mute);transition:color .25s var(--ease),transform .2s var(--ease)}
 #tabs button:active{transform:scale(.9)}
 #tabs button[aria-current=page]{color:var(--acc)}
 #tabs svg{width:23px;height:23px}
@@ -489,6 +489,9 @@ function graf(g) {
   return `<figure class="gx">${cap}${S.length > 1 ? `<div class="lg">${S.map((s, i) => `<span><svg viewBox="0 0 20 8" aria-hidden="true"><line x1="0" x2="20" y1="4" y2="4" stroke="${col(i)}" stroke-width="2.5"${dash(s)}/></svg>${esc(s.nombre)}</span>`).join('')}</div>` : ''}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(g.titulo)}. ${esc(g.nota || '')}">${grid}<line x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}" stroke="var(--mute)"/><line x1="${L}" x2="${L}" y1="${T}" y2="${H - B}" stroke="var(--mute)"/><text x="${g.sinEscala ? L : 0}" y="11">${esc(g.ejeY)}</text><text x="${W - R}" y="${H - 5}" text-anchor="end">${esc(g.ejeX)}</text>${g.rango ? `<clipPath id="cp${++clipN}"><rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}"/></clipPath>` : ''}<g${g.rango ? ` clip-path="url(#cp${clipN})"` : ''}>${S.map((s, i) => `<polyline points="${s.puntos.map((q) => `${X(q[0]).toFixed(1)},${Y(q[1]).toFixed(1)}`).join(' ')}" fill="none" stroke="${col(i)}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"${dash(s)}/>`).join('')}</g>${marks}</svg>${foot}</figure>`;
 }
 
+// si la edición no es de hoy, se dice claro
+const dia0 = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+function edTxt() { const h = new Date(), f = ed.fecha; if (!f || f >= dia0(h)) return 'Edición de hoy'; const a = new Date(h); a.setDate(a.getDate() - 1); const n = f === dia0(a) ? 'Edición de ayer' : `Edición del ${corto(f)}`; return h.getHours() < 8 ? `${n} · la de hoy, hacia las 7:00` : `${n} · la de hoy se retrasa`; }
 function renderHoy() {
   const el = $('#hoy');
   if (!ed) { el.innerHTML = emptyHTML(); return; }
@@ -499,7 +502,7 @@ function renderHoy() {
     <span class="date">${esc(longDate(ed.fecha))}</span>
     <h1>Brief learning</h1>
     <div class="dbl"></div>
-    <div class="ed"><span>Edición de las 6:15</span><span>${n.length} noticias · ${mins} min de lectura</span></div>
+    <div class="ed"><span>${edTxt()}</span><span style="text-align:right">${n.length} noticias · ${mins} min de lectura</span></div>
   </header>
   ${lsHTML()}
   <button class="lead tap" type="button" data-open="${esc(p.noticia || '')}">
@@ -869,7 +872,7 @@ function load() {
 const diag = { archivo: 'esperando', db: 'esperando' };
 load();
 let lastLoad = Date.now();
-document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - lastLoad > 60000) { lastLoad = Date.now(); load(); } });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - lastLoad > 60000) { lastLoad = Date.now(); if (ed) renderHoy(); load(); } });
 { // tarjeta para instalar: un toque donde el navegador lo permite; en iPhone, los pasos (Apple no deja hacerlo con un botón)
   const box = $('#inst'), K = 'brief-instalar', ua = navigator.userAgent;
   const app = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
