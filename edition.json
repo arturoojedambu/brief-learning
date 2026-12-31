@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-31",
- "actualizado": "2026-12-31T05:28:22Z",
+ "actualizado": "2026-12-31T09:51:58Z",
  "portada": {
   "kicker": "Guerra en Ucrania",
   "titulo": "Rusia y Ucrania empiezan una tregua de 48 horas tras canjear 350 prisioneros por bando y una noche de ataques",
@@ -383,23 +383,33 @@
    "id": "ormuz",
    "cat": "Economía",
    "kicker": "Petróleo",
-   "titulo": "El Brent baja a 87 dólares pese a un ataque contra un petrolero en Arabia Saudí y cerrará 2026 con una subida de alrededor del 43 %",
-   "entradilla": "Pesó más un aumento de las reservas de crudo en EE. UU. que el proyectil que alcanzó un buque en la refinería saudí de Jazán, reivindicado por los hutíes.",
-   "fuente": "Invezz",
-   "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/",
+   "titulo": "Irán afirma que siete petroleros chocaron con minas en Ormuz y el Brent vuelve a rondar los 88 dólares",
+   "entradilla": "El anuncio es del Ejército iraní y Reuters no ha podido verificarlo. El jueves, en la apertura europea, el crudo subía más de un 4 %.",
+   "fuente": "Reuters (vía bdnews24)",
+   "url": "https://bdnews24.com/world/middle-east/cxa7qpw7o2",
    "claves": [
-    "El Brent bajó un 2,53 %, hasta 87,1 dólares, al cierre europeo.",
-    "Las reservas de crudo de EE. UU. subieron casi 5 millones de barriles en la semana de Navidad.",
-    "Un proyectil alcanzó un petrolero en Jazán sin heridos; los hutíes dicen haber atacado instalaciones saudíes."
+    "Irán dice que siete petroleros se incendiaron por minas desde la noche del miércoles; no hay confirmación independiente.",
+    "El Brent subía el jueves un 4,38 % en la apertura europea, hasta unos 88 dólares.",
+    "El miércoles había bajado hasta 87,1 dólares por el aumento de las reservas en EE. UU."
    ],
    "cuerpo": [
-    "El barril de Brent cayó un 2,53 % el miércoles, hasta 87,1 dólares, según Europa Press, y el WTI estadounidense rondó los 77 dólares. La Administración de Información Energética de EE. UU. dijo que las reservas comerciales subieron unos 4,96 millones de barriles en la semana del 25 de diciembre, cuando los analistas esperaban una bajada, recoge Babypips.",
-    "Antes del amanecer, un proyectil alcanzó un petrolero en la refinería de Saudi Aramco en Jazán, que procesa 400.000 barriles al día. La agencia marítima británica UKMTO informó de que la tripulación está a salvo. Los hutíes de Yemen reivindicaron ataques contra instalaciones de Jazán, Najrán y una estación de bombeo cerca de Yanbu, según Invezz. Los ataques cerca de Ormuz del martes subieron el precio solo un rato.",
-    "Con un día por delante, el Brent va camino de cerrar 2026 con una subida de alrededor del 43 %, la mayor en cinco años, tras tocar 126,41 dólares en abril, según AIR News. Desde el 22 de diciembre ha bajado más de un 6 %."
+    "El Ejército de Irán afirma que siete petroleros se incendiaron tras chocar con minas en el estrecho de Ormuz a partir de la noche del miércoles, según la televisión estatal iraní. Reuters indica que no ha podido verificarlo. A comienzos de mes, el Mando Central de EE. UU. ya negó una afirmación parecida de la Guardia Revolucionaria y sostuvo que las rutas principales estaban limpias de minas.",
+    "En la apertura europea del jueves, el Brent subía un 4,38 %, hasta unos 88,02 dólares, según OKdiario. Es un precio de media sesión y puede cambiar a lo largo del día.",
+    "El miércoles había caído hasta 87,1 dólares porque las reservas de crudo de EE. UU. subieron casi 5 millones de barriles, cuando se esperaba una bajada. Ese día, un proyectil alcanzó además un petrolero en la refinería saudí de Jazán, sin heridos; los hutíes de Yemen reivindicaron ataques en la zona."
    ],
    "contexto": "El petróleo se disparó en primavera con la guerra con Irán y los ataques a buques en el estrecho de Ormuz, por donde pasa una quinta parte del crudo mundial. Desde entonces ha bajado a medida que se recuperaban los envíos.",
    "importa": "Un crudo más barato aligera la gasolina y la inflación en España, pero el euro débil compensa parte: el petróleo se paga en dólares. Los ataques en el golfo siguen siendo el riesgo que puede darle la vuelta.",
    "fuentes": [
+    {
+     "medio": "Reuters (vía bdnews24)",
+     "url": "https://bdnews24.com/world/middle-east/cxa7qpw7o2",
+     "tipo": "agencia"
+    },
+    {
+     "medio": "OKdiario",
+     "url": "https://okdiario.com/economia/mercados/ibex-35-cae-debajo-19-500-puntos-arranque-ultima-jornada-2026-21496508",
+     "tipo": "artículo original"
+    },
     {
      "medio": "Invezz",
      "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/",
@@ -409,15 +419,10 @@
      "medio": "Demócrata (Europa Press)",
      "url": "https://www.democrata.es/economia/el-ibex-35-cierra-en-19-568-puntos-y-deja-los-19-600-para-la-ultima-sesion-del-ano/",
      "tipo": "recoge a Europa Press"
-    },
-    {
-     "medio": "AIR News",
-     "url": "https://www.airnews.in/articles/ececa6fbae-brent-ends-2026-up-43-at-87-after-april-peak-of-126-41",
-     "tipo": "artículo original"
     }
    ],
-   "contraste": "Tres orígenes distintos; las reivindicaciones son de los hutíes, parte interesada, y nadie ha confirmado daños fuera del petrolero.",
-   "dudas": "el WTI no coincide entre fuentes (entre 76,8 y 77,6 dólares) porque se toma a horas distintas.",
+   "contraste": "La noticia de las minas solo tiene un origen, el Ejército de Irán, parte en el conflicto; el precio de la mañana es de OKdiario y los datos del miércoles, de otras fuentes.",
+   "dudas": "nadie independiente ha confirmado que haya petroleros dañados por minas, y ninguna fuente leída explica por qué sube hoy el crudo.",
    "sesgo": "Bajista",
    "lectura": "El exceso de reservas en EE. UU. y las señales de sobreoferta para 2027 pesan sobre el crudo y las petroleras.",
    "activos": "Brent, WTI, Repsol",
@@ -450,7 +455,7 @@
     "nota": "Cálculo: el inicio de año sale de dividir 87,1 $ (Europa Press, 30 dic) entre 1,43, la subida anual que da AIR News; el máximo es de AIR News."
    },
    "hilo": {
-    "cambio": "El crudo baja pese a un nuevo ataque, ahora en Arabia Saudí.",
+    "cambio": "Irán afirma que siete petroleros chocaron con minas; sin verificar.",
     "linea": [
      {
       "cuando": "25 dic",
@@ -471,6 +476,10 @@
      {
       "cuando": "30 dic",
       "texto": "Ataque a un petrolero en Jazán; el Brent baja a 87 dólares por las reservas de EE. UU."
+     },
+     {
+      "cuando": "31 dic",
+      "texto": "Irán afirma que siete petroleros chocaron con minas; Reuters no puede verificarlo."
      }
     ],
     "proximo": []
