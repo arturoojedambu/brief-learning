@@ -1,183 +1,177 @@
 {
- "fecha": "2027-01-01",
- "actualizado": "2027-01-01T09:51:54Z",
+ "fecha": "2027-01-02",
+ "actualizado": "2027-01-02T05:29:29Z",
  "portada": {
-  "kicker": "Petróleo e Irán",
-  "titulo": "El petróleo sube un 7 % en la última sesión del año tras publicarse que Trump sopesa atacar de nuevo Irán",
-  "entradilla": "El Brent cerró 2026 por encima de 90 dólares, casi un 48 % más caro que hace un año. Trump dice ahora que no hay «nada inminente» e Irán avisa de que responderá.",
+  "kicker": "Guerra con Irán",
+  "titulo": "EE. UU. e Israel lanzan una nueva oleada de ataques contra Irán, que responde con misiles contra Israel y el Golfo",
+  "entradilla": "Trump dice que hay «un 50-50» de que el líder supremo haya muerto y que esto «no ha terminado». Las bolsas, cerradas hasta el lunes, aún no lo han reflejado.",
   "noticia": "ormuz"
  },
  "tira": [
   {
+   "cambio": "−0,24 %",
    "nombre": "Ibex 35",
-   "valor": "19.522",
-   "cambio": "−0,24 %"
+   "valor": "19.522"
   },
   {
+   "cambio": "−0,90 %",
    "nombre": "S&P 500",
-   "valor": "7.266",
-   "cambio": "−0,90 %"
+   "valor": "7.266"
   },
   {
+   "cambio": "+7,13 %",
    "nombre": "Brent",
-   "valor": "90,33 $",
-   "cambio": "+7,13 %"
+   "valor": "90,33 $"
   }
  ],
  "breves": [
   {
-   "kicker": "Aranceles",
-   "titulo": "EE. UU. grava desde hoy con un 15 % el cobre refinado y el metal sube cerca de un 10 %",
-   "noticia": "cobre"
+   "kicker": "EE. UU.",
+   "titulo": "Los demócratas toman la Cámara este domingo y preparan una ley para frenar la guerra con Irán",
+   "noticia": "congreso-guerra"
   },
   {
-   "kicker": "Guerra en Ucrania",
-   "titulo": "Rusia y Ucrania se acusan de violar la tregua de Año Nuevo, que en líneas generales parece aguantar",
-   "noticia": "kiev"
+   "kicker": "Aranceles",
+   "titulo": "Canadá llama «totalmente injustificado» el arancel del 35 % a sus coches y promete responder",
+   "noticia": "aranceles-canada"
   }
  ],
  "sobremesa": [
-  "El Brent termina 2026 casi un 48 % más caro que hace un año, y solo el 31 de diciembre subió un 7 % tras publicarse que Trump estudia volver a atacar Irán.",
-  "El Ibex ganó un 12,79 % en 2026, la segunda mejor de las grandes bolsas europeas tras la italiana, y Repsol casi duplicó su precio (+84,93 %).",
-  "Desde hoy las pensiones suben un 3,5 % y el salario mínimo queda en 1.286 euros brutos en 14 pagas, libre de IRPF."
+  "Trump calcula en «un 50-50, quizá un 70-30» la probabilidad de que el líder supremo iraní haya muerto, y EE. UU. lanzó sobre una isla de Ormuz su mayor bomba no nuclear.",
+  "Según Carney, la industria del automóvil da empleo a un millón de personas en EE. UU., 800.000 en México y 125.000 en Canadá, y ahora sus coches pagarán un 35 % al cruzar.",
+  "Corea del Sur ha superado el billón de dólares en exportaciones en 2026: solo EE. UU., China y Alemania lo habían logrado."
  ],
  "historia": [
   {
-   "id": "h-salitre1919",
-   "ano": "1919",
-   "cuando": "1914-1930 · Norte de Chile",
-   "titulo": "Cuando Chile vivía del salitre y el mundo aprendió a fabricarlo",
-   "entradilla": "El abono que se sacaba del desierto de Atacama pagaba buena parte del Estado chileno. La guerra y los fertilizantes artificiales hundieron el negocio en pocos años.",
-   "lazo": "Por el arancel de EE. UU. al cobre",
-   "noticia": "cobre",
+   "id": "h-autopact1965",
+   "ano": "1965",
+   "cuando": "16 de enero de 1965 · Rancho de Johnson, Texas",
+   "titulo": "El pacto que convirtió a Canadá y EE. UU. en una sola fábrica de coches",
+   "entradilla": "Lyndon Johnson y Lester Pearson firmaron un acuerdo que dejó circular sin aranceles coches y piezas entre los dos países, con garantías para que Canadá no perdiera sus fábricas.",
+   "lazo": "Por el arancel de EE. UU. a los coches de Canadá",
+   "noticia": "aranceles-canada",
    "cuerpo": [
-    "A finales del siglo XIX, el norte de Chile tenía algo que el mundo entero quería: salitre, un mineral rico en nitrógeno que servía para abonar los campos y fabricar explosivos. Tras la Guerra del Pacífico, Chile controló los grandes yacimientos del desierto y cobró un impuesto a cada quintal exportado. Con ese dinero se pagaban escuelas, ferrocarriles y funcionarios. El economista chileno Aníbal Pinto lo llamó un crecimiento «hacia afuera».",
-    "La Primera Guerra Mundial fue una montaña rusa. Al cerrarse los mercados de Gran Bretaña, Francia y Alemania, las exportaciones bajaron de 27 a 18 millones de quintales; luego la demanda para fabricar explosivos las subió a 29 millones entre 1916 y 1918. Pero desde 1914 el salitre competía con los fertilizantes artificiales, y Alemania, aislada por la guerra, había aprendido a fabricar nitrógeno a partir del aire con el método Haber-Bosch.",
-    "Al acabar la guerra, las ventas cayeron a 9 millones de quintales, una de las peores crisis de la industria. Hubo un respiro en los años veinte, pero la crisis de 1929 fue el golpe definitivo y obligó al Estado a intervenir. Hoy quedan en el desierto pueblos fantasma como Humberstone y Santa Laura, declarados Patrimonio de la Humanidad."
+    "A principios de los años sesenta, Canadá tenía un problema: compraba muchos más coches y piezas a EE. UU. de los que le vendía, y sus fábricas producían para un mercado pequeño. En 1962 y 1963 probó a devolver aranceles a las empresas que fabricaran más en Canadá. El 16 de enero de 1965, en el rancho del presidente Lyndon B. Johnson en Texas, él y el primer ministro canadiense, Lester B. Pearson, firmaron el Acuerdo de Productos Automotrices, conocido como Pacto del Automóvil.",
+    "El pacto dejaba pasar sin aranceles coches, camiones, autobuses y piezas originales entre los dos países, pero con condiciones a favor de Canadá: solo podían acogerse los fabricantes que ya producían allí, como GM, Ford o Chrysler, y debían montar en Canadá al menos un vehículo por cada uno que vendieran en el país. Las empresas prometieron invertir 260 millones de dólares.",
+    "El cambio fue enorme. La cuota canadiense de la producción norteamericana pasó del 7,1 % en 1965 al 11,2 % en 1971, y las exportaciones de vehículos subieron de 48.000 a 849.000 entre 1965 y 1975. No gustó a todos: en EE. UU. lo veían como un privilegio y Nixon estuvo a punto de anularlo en 1971. Lo acabó tumbando la Organización Mundial del Comercio tras una queja de Japón y la Unión Europea, y Canadá le puso fin en 2001."
    ],
-   "parecido": "Chile vuelve a depender de lo que compren fuera de un solo producto, ahora el cobre, y una decisión tomada en otro país puede cambiarle las cuentas de golpe.",
-   "diferencia": "El salitre lo desplazó un sustituto más barato; el cobre no tiene hoy un rival así, y el golpe es un arancel que puede negociarse.",
+   "parecido": "La industria del automóvil de Norteamérica funciona como una sola cadena desde entonces, y por eso un arancel entre EE. UU. y Canadá golpea a fábricas de ambos lados.",
+   "diferencia": "En 1965 los dos Gobiernos pactaron quitar aranceles; hoy EE. UU. los sube por su cuenta y Canadá amenaza con responder.",
    "idea": {
-    "titulo": "La dependencia de una sola exportación",
-    "texto": "Un país que vive de vender un único producto depende de su precio y de que nadie invente algo mejor. Cuando el precio sube, entra mucho dinero y el Estado gasta más; cuando baja, los ingresos se desploman de golpe. Los economistas llaman a veces a esto la maldición de los recursos. Por eso muchos países con materias primas intentan diversificar su economía o ahorrar en los años buenos, como hace Chile con sus fondos soberanos."
+    "titulo": "El comercio gestionado",
+    "texto": "El comercio gestionado es una apertura con condiciones: se quitan los aranceles, pero se fijan reglas para repartir la producción o el empleo. Es un punto intermedio entre el libre comercio puro y el proteccionismo. Permite que un país pequeño se abra sin miedo a perder todas sus fábricas. Su inconveniente es que las reglas favorecen a unos y perjudican a otros, y por eso acaban en disputas, como pasó con el Pacto del Automóvil ante la OMC."
    },
-   "mas": "La oficina salitrera de Humberstone, cerca de Iquique, se puede visitar y es Patrimonio de la Humanidad de la UNESCO.",
+   "mas": "El libro «Auto Pact», del historiador Dimitry Anastakis (2005).",
    "fuentes": [
     {
-     "medio": "Memoria Chilena (Biblioteca Nacional de Chile)",
-     "url": "https://www.memoriachilena.gob.cl/602/w3-article-92400.html",
+     "medio": "The Canadian Encyclopedia",
+     "url": "https://thecanadianencyclopedia.ca/en/article/canada-us-automotive-products-agreement",
+     "tipo": "enciclopedia de prestigio"
+    }
+   ],
+   "contraste": "Una fuente seria, la enciclopedia canadiense de referencia; falta una visión desde EE. UU.",
+   "dudas": "en su día, muchos canadienses creían que no bastaba para crear una industria propia y muchos estadounidenses que rompía el libre mercado; el debate sigue entre historiadores.",
+   "min": 2
+  },
+  {
+   "id": "h-cerillas1888",
+   "ano": "1888",
+   "cuando": "1888 · Fábrica de Bryant & May, este de Londres",
+   "titulo": "Las cerilleras que pararon Londres contra las multas del capataz",
+   "entradilla": "Unas 1.400 obreras de una fábrica de cerillas dejaron el trabajo para protestar por las sanciones arbitrarias y el despido de compañeras. Ganaron, y fundaron un sindicato.",
+   "lazo": "Por la huelga de los repartidores",
+   "noticia": "repartidores",
+   "cuerpo": [
+    "En la fábrica de cerillas de Bryant & May, en el barrio de Bow, en el este de Londres, trabajaban miles de personas, muchas chicas desde los 14 años. Los capataces podían multarlas a su antojo: por llevar los pies sucios, por tener la mesa desordenada o por hablar. Además manejaban fósforo blanco, un veneno que causaba la «mandíbula de fósforo», una necrosis que destrozaba el hueso de la cara.",
+    "En 1888, la periodista y activista Annie Besant entrevistó a las obreras y publicó un artículo con un título exagerado, «Esclavitud blanca en Londres», que hoy se considera problemático porque las mujeres estaban mal pagadas, pero no eran esclavas. La empresa presionó a las trabajadoras para que lo desmintieran y, cuando se negaron, despidió o quitó trabajo a varias. Entonces unas 1.400 mujeres salieron de la fábrica y en pocos días se paró toda.",
+    "La huelga terminó con la readmisión de la despedida y una negociación sobre las multas, que dejaron de descontarse del sueldo. Las obreras fundaron el Sindicato de Mujeres Cerilleras, con Besant de secretaria y la líder de la huelga, Sarah Chapman, de presidenta. El fósforo blanco tardó más: la empresa dejó de usarlo en 1901 y el Gobierno lo prohibió pocos años después."
+   ],
+   "parecido": "Entonces como ahora, una de las quejas centrales son las sanciones que decide quien controla el trabajo sin reglas claras: antes el capataz, hoy el algoritmo.",
+   "diferencia": "Los repartidores tienen derecho de huelga y una ley que los presume asalariados; las cerilleras de 1888 no tenían casi ninguna protección legal y se jugaban la salud.",
+   "idea": {
+    "titulo": "La negociación colectiva",
+    "texto": "La negociación colectiva es cuando los trabajadores negocian juntos, normalmente a través de un sindicato, en lugar de uno a uno. Sola, una persona tiene poco poder frente a una empresa grande, porque es fácil sustituirla. Juntos, pueden parar la producción y eso obliga a negociar. De ahí salen los convenios, que fijan sueldos, horarios y reglas sobre sanciones para todos."
+   },
+   "mas": "El libro «Striking a Light», de la historiadora Louise Raw, sobre las cerilleras de Bryant & May.",
+   "fuentes": [
+    {
+     "medio": "The National Archives (Reino Unido)",
+     "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/1888-matchgirls-strike/",
      "tipo": "fuente oficial"
     }
    ],
-   "contraste": "Una fuente pública y seria, la Biblioteca Nacional de Chile; los historiadores discuten cuánto pesó el salitre sintético frente a otras causas del declive.",
-   "dudas": "la fuente leída habla de «fertilizantes artificiales»; el peso exacto del método Haber-Bosch en la caída se discute.",
+   "contraste": "Una fuente oficial, los Archivos Nacionales británicos; falta la versión de la empresa.",
+   "dudas": "los historiadores discuten cuánto mérito fue de Besant y cuánto de las propias obreras; los Archivos Nacionales subrayan que la decisión de parar fue de ellas.",
    "min": 2
   },
   {
-   "id": "h-abadan1951",
-   "ano": "1951",
-   "cuando": "1951 · Abadán (Irán)",
-   "titulo": "El año en que Irán nacionalizó su petróleo y Londres cerró el grifo",
-   "entradilla": "El primer ministro Mosaddeq expulsó a la petrolera británica que controlaba el crudo iraní. La respuesta fue un bloqueo que dejó a Irán sin poder vender.",
-   "lazo": "Por el salto del petróleo ante Irán",
-   "noticia": "ormuz",
-   "cuerpo": [
-    "En la primavera de 1951, tras el asesinato del primer ministro Alí Razmara, el Parlamento iraní eligió a Mohammad Mosaddeq, un veterano abogado nacionalista. Su gran promesa era recuperar el petróleo, que explotaba la Anglo-Iranian Oil Company, británica y antecesora de BP. En Abadán, en el golfo Pérsico, la compañía tenía la mayor refinería del mundo, y según el acuerdo vigente la mayor parte de los ingresos iba a Gran Bretaña mientras Irán recibía unos derechos pequeños.",
-    "Mosaddeq nacionalizó la compañía y dio a sus empleados británicos una semana para irse. Londres respondió el 10 de septiembre de 1951 con represalias: bloqueó a Irán, se incautó de envíos de crudo, suspendió el acuerdo que permitía pagar el petróleo en libras y cortó las ventas de azúcar, hierro, acero y material ferroviario. El ministro de Hacienda británico, Hugh Gaitskell, calculó que buscar petróleo en otro sitio costaría entre 300 y 400 millones de dólares.",
-    "Irán se quedó sin poder vender su crudo y su economía sufrió. En 1953, un golpe de Estado apoyado por la recién creada CIA y por el Reino Unido derribó a Mosaddeq. Para muchos iraníes sigue siendo el símbolo de la soberanía perdida; para Londres, entonces, era un incumplimiento de contrato."
-   ],
-   "parecido": "Igual que en 1951, el precio del petróleo depende de lo que hagan Irán y las potencias que quieren controlar su crudo.",
-   "diferencia": "En 1951 el mundo podía prescindir del crudo iraní; hoy el miedo es que se cierre Ormuz, por donde pasa el petróleo de muchos países.",
-   "idea": {
-    "titulo": "La nacionalización",
-    "texto": "Nacionalizar es que el Estado se quede con una empresa privada, a veces pagando una compensación y a veces no. Los gobiernos lo hacen para controlar un recurso que consideran estratégico o para quedarse con sus beneficios. El riesgo es que los inversores extranjeros se asusten y que la empresa pierda clientes o técnicos. Por eso estas decisiones suelen acabar en tribunales internacionales o en negociaciones largas."
-   },
-   "mas": "El libro «Todos los hombres del Sha», de Stephen Kinzer, cuenta el golpe de 1953 desde el lado estadounidense.",
-   "fuentes": [
-    {
-     "medio": "MoneyWeek",
-     "url": "https://moneyweek.com/407610/10-september-1951-britain-boycotts-iran-over-the-anglo-iranian-oil-company",
-     "tipo": "artículo original"
-    }
-   ],
-   "contraste": "Una sola fuente leída, británica y divulgativa; falta la mirada de historiadores iraníes, y el papel exacto de EE. UU. y Reino Unido en el golpe de 1953 se sigue debatiendo.",
-   "dudas": "los historiadores discuten cuánto pesaron las potencias extranjeras y cuánto la oposición interna en la caída de Mosaddeq.",
-   "min": 2
-  },
-  {
-   "id": "h-ceres1801",
-   "ano": "1801",
-   "cuando": "1 de enero de 1801 · Palermo",
-   "titulo": "El primer día del siglo XIX apareció un mundo nuevo entre Marte y Júpiter",
-   "entradilla": "El astrónomo Giuseppe Piazzi vio un punto de luz que se movía. Perderlo y volver a encontrarlo cambió las matemáticas.",
+   "id": "h-luna1959",
+   "ano": "1959",
+   "cuando": "2 de enero de 1959 · Unión Soviética",
+   "titulo": "La nave soviética que falló la Luna y se convirtió en el primer planeta artificial",
+   "entradilla": "Luna 1 fue el primer objeto humano que escapó de la gravedad de la Tierra. Pasó de largo junto a la Luna y todavía hoy da vueltas alrededor del Sol.",
    "lazo": "Un día como hoy",
    "cuerpo": [
-    "Los astrónomos de finales del siglo XVIII estaban convencidos de que faltaba un planeta entre Marte y Júpiter. Lo sugería una curiosa regla numérica, la llamada ley de Titius-Bode, que encajaba con las distancias de los planetas conocidos. En septiembre de 1800, el barón Franz von Zach organizó a 24 astrónomos, la «policía celeste», y repartió entre ellos el cielo para buscarlo.",
-    "Antes de que le llegara el encargo, Giuseppe Piazzi, un sacerdote que dirigía el observatorio de Palermo, vio la noche del 1 de enero de 1801 una estrella que no estaba en los catálogos. Las noches siguientes se había movido. En público lo anunció como un cometa, pero a un amigo le escribió que podía ser «algo mejor». Lo siguió durante unas seis semanas, hasta que en febrero se acercó demasiado al Sol y desapareció.",
-    "Con tan pocos datos, nadie sabía dónde buscarlo. Un joven matemático alemán, Carl Friedrich Gauss, ideó un método para calcular su órbita con solo tres observaciones, y a finales de 1801 volvieron a encontrarlo muy cerca de donde él dijo. Piazzi lo llamó Ceres, por la diosa protectora de Sicilia. Hoy se considera un planeta enano, el objeto más grande del cinturón de asteroides."
+    "El 2 de enero de 1959, la Unión Soviética lanzó la sonda Luna 1 rumbo a la Luna. En plena carrera espacial con EE. UU., poco más de un año después del Sputnik, era un salto enorme: por primera vez un aparato humano alcanzaba la velocidad necesaria para escapar de la atracción de la Tierra.",
+    "Al día siguiente del lanzamiento, la sonda soltó una nube de sodio que brilló en el cielo como una estela, para que los astrónomos pudieran seguirla desde tierra. Pero un error de dos grados en la orientación de una antena de control desvió la trayectoria, y Luna 1 pasó junto a la Luna a entre 5.000 y 7.500 kilómetros, según las estimaciones.",
+    "Sin frenos para quedarse, siguió de largo y acabó en órbita alrededor del Sol, entre la Tierra y Marte. Por eso se la llamó el primer «planeta artificial». Ocho meses después, en septiembre de 1959, su sucesora, Luna 2, sí logró alcanzar la superficie lunar."
    ],
-   "parecido": "Es un ejemplo de cómo unos pocos datos bien tratados pueden predecir algo que nadie ve.",
+   "parecido": "Luna 1 abrió la época de las sondas que hoy exploran el sistema solar, y mostró que un pequeño error al principio cambia todo el destino de una misión.",
    "idea": {
-    "titulo": "El método de los mínimos cuadrados",
-    "texto": "Cuando se tienen varias medidas con pequeños errores, el método de los mínimos cuadrados busca la línea o la curva que mejor se ajusta a todas a la vez. Lo hace eligiendo la que hace más pequeña la suma de los errores al cuadrado. Gauss lo desarrolló a raíz de su trabajo con Ceres y lo publicó en 1809. Hoy está detrás de casi todo: de las previsiones económicas a los sistemas GPS y muchos modelos de inteligencia artificial."
+    "titulo": "La velocidad de escape",
+    "texto": "La velocidad de escape es la que necesita un objeto para librarse de la gravedad de un planeta sin volver a caer. En la superficie de la Tierra es de unos 11,2 kilómetros por segundo, más de 40.000 kilómetros por hora. Por debajo de esa velocidad, lo que lanzas acaba cayendo o se queda dando vueltas en órbita. Luna 1 fue el primer aparato que la superó, y por eso pudo alejarse para siempre."
    },
    "fuentes": [
     {
-     "medio": "MacTutor (Universidad de St Andrews)",
-     "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Missing_Planet/",
+     "medio": "Astronomy",
+     "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/today-in-the-history-of-astronomy-the-first-craft-leaves-the-bounds-of-earths-gravity/",
      "tipo": "artículo original"
     }
    ],
-   "contraste": "Una fuente universitaria de historia de las matemáticas; las fuentes difieren en algunos detalles, como la fecha exacta en que se recuperó Ceres.",
-   "dudas": "las fuentes no coinciden en el día exacto en que Ceres volvió a verse, a finales de 1801; tampoco en si Piazzi lo siguió 41 o 42 días.",
+   "contraste": "Una fuente de divulgación astronómica seria; faltan los documentos soviéticos originales, que durante años fueron secretos.",
+   "dudas": "la fuente consultada no aclara si la misión buscaba chocar contra la Luna; en plena Guerra Fría, la URSS rara vez anunciaba sus objetivos por adelantado.",
    "min": 2
   }
  ],
  "paises": {
   "Chile": {
-   "frase": "EE. UU. grava desde hoy con un 15 % el cobre refinado, del que Chile le vende el 46 % de lo que compra, y Kast promete que 2027 será «el año del crecimiento y del empleo»."
+   "frase": "Las cuentas de la luz bajan de media un 4,4 % desde enero, con rebajas de hasta el 11 % en Antofagasta y subidas en Los Ríos, Los Lagos y Magallanes."
   },
   "Honduras": {
-   "frase": "La luz sube un 15 % desde hoy, pero el Gobierno pagará la subida a los hogares que gastan hasta 500 kWh al mes hasta marzo; el dólar cierra el año a 26,97 lempiras."
+   "frase": "El salario mínimo sube desde el 1 de enero entre un 6 % y un 7,5 % según el tamaño de la empresa, cerca de la última inflación anual, del 6,61 %."
   }
  },
  "noticias": [
   {
    "id": "ormuz",
-   "cat": "Economía",
-   "kicker": "Petróleo e Irán",
-   "titulo": "El Brent sube un 7 % y supera los 90 dólares después de que la prensa de EE. UU. informara de que Trump sopesa atacar de nuevo Irán",
-   "entradilla": "The New York Times y The Wall Street Journal publicaron, citando a funcionarios, que la Casa Blanca estudia nuevos bombardeos. Después, Trump dijo que no hay «nada inminente».",
-   "fuente": "Forbes",
-   "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran/",
+   "cat": "Internacional",
+   "kicker": "Guerra con Irán",
+   "titulo": "EE. UU. e Israel lanzan una nueva oleada de ataques contra Irán, que responde con misiles contra Israel y el Golfo",
+   "entradilla": "Trump confirmó los ataques la tarde del 1 de enero (hora de EE. UU.) y dice que «no han terminado, ni de lejos». Según funcionarios estadounidenses, uno de los objetivos era el líder supremo, Mojtaba Jameneí, cuyo paradero se desconoce.",
+   "fuente": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "claves": [
-    "El Brent cerró el año en 90,33 dólares, un 7,13 % más en el día y cerca de un 48 % más en 2026.",
-    "Trump asegura que no hay «nada inminente», aunque acusa a Irán de portarse mal; Irán dice estar preparado para contestar.",
-    "El petróleo más caro hundió a las aerolíneas y subió a las petroleras en Wall Street."
+    "Misiles, aviones y drones contra centros nucleares, rampas de misiles, mandos y radares, según EE. UU.",
+    "Trump da un «50-50, quizá 70-30» de que Jameneí y el jefe de la Guardia Revolucionaria hayan muerto.",
+    "Arabia Saudí dice haber interceptado cinco misiles; hay alertas en Emiratos, Catar, Kuwait y Jordania."
    ],
    "cuerpo": [
-    "El petróleo cerró 2026 con su mayor subida diaria en meses. El Brent, la referencia europea, terminó el jueves en 90,33 dólares por barril, un 7,13 % más que el miércoles, y el WTI estadounidense en 80,87 dólares, un 5,91 % más, según los datos de CNBC que recoge StockTitan. En todo el año, el Brent se ha encarecido cerca de un 48 % y el WTI, casi un 41 %.",
-    "El detonante fueron dos informaciones publicadas el 30 de diciembre por The New York Times y The Wall Street Journal: según funcionarios estadounidenses citados por ambos, el presidente Donald Trump estudia nuevos ataques contra Irán. Trump había dicho el lunes que su Gobierno estaba «mirando» un posible emplazamiento nuclear en la montaña Pickaxe y que decidiría si Irán no se rinde «prácticamente». El jueves, en una llamada con Axios, matizó: «No hemos tomado una decisión». El ministro de Exteriores iraní, Abbas Araghchi, escribió en redes sociales que su ejército está listo para responder a cualquier ataque.",
-    "En la Nochevieja, al llegar a su fiesta en Mar-a-Lago, Trump rebajó la urgencia ante los periodistas: «Nada inminente, pero Irán se está portando mal», dijo, según Reuters. El Ministerio de Exteriores iraní anunció por su parte que prevé acoger una reunión con países de la región para mostrar su disposición al diálogo; según Axios, sería el domingo.",
-    "La subida llega tras una semana de incidentes en el golfo Pérsico, con Irán afirmando que varios petroleros chocaron con minas, algo que Reuters no pudo verificar. En la bolsa, el crudo caro castigó a las aerolíneas y a las navieras de cruceros en Wall Street, mientras Exxon y Chevron subieron algo más de un 1 %. En Madrid, Repsol fue el valor que más subió del Ibex en la sesión reducida del 31.",
-    "Para España, un petróleo por encima de 90 dólares se nota en la gasolina, el diésel y, con retraso, en la luz. El Gobierno ha recortado desde hoy el descuento fiscal a la gasolina a 15 céntimos por litro y mantiene el del diésel en 20, según EFE."
+    "EE. UU. e Israel atacaron Irán de forma conjunta la tarde del 1 de enero, hora de Washington, ya de madrugada en Teherán. Trump lo anunció en su red social: dijo que tenía «el deber absoluto de actuar» y acusó a Irán de preparar asesinatos contra él y otras personas, sin mostrar pruebas. Según funcionarios citados por CBS, los golpes alcanzaron instalaciones nucleares, rampas de drones y misiles, centros de mando y radares. El Mando Central confirmó que lanzó una bomba GBU-43, la mayor no nuclear de su arsenal, sobre una isla de Ormuz que usa la Guardia Revolucionaria. Israel dice que atacó mandos militares, rampas de misiles y defensas aéreas, y un alto cargo israelí añadió fábricas de armas nucleares y químicas.",
+    "Trump dijo a The New York Times que hay «un 50-50, quizá un 70-30» de que Mojtaba Jameneí y el jefe de la Guardia Revolucionaria hayan muerto, y que lo sabrá en 24 o 48 horas. A Fox le aseguró que los ataques «no han terminado, ni de lejos», que probablemente golpeará otro posible enclave nuclear y que destruirá centrales eléctricas iraníes si Irán ataca instalaciones de energía del Golfo. La televisión estatal iraní informó de la muerte de Saeed Jalili, representante del líder supremo, y medios iraníes citan la de Alí Bagheri Kani y la de un niño de dos años; nada de eso está verificado.",
+    "Irán respondió con misiles y drones. El Ejército israelí confirmó que interceptaba misiles lanzados desde Irán y la AFP oyó al menos seis explosiones en Jerusalén. Arabia Saudí dijo haber derribado cinco misiles que iban hacia la base de Al Kharj, y hubo alertas o explosiones en Dubái, Bagdad, Catar, Kuwait y Jordania. EE. UU. pidió no viajar a Baréin, Jordania, Catar, Arabia Saudí ni Emiratos. El primer ministro británico, Andy Burnham, pidió contención a Trump, y Riad expresó su «grave preocupación». Trump dará una rueda de prensa este sábado."
    ],
-   "contexto": "EE. UU. e Israel atacaron Irán el 28 de febrero de 2026 y el líder supremo, Alí Jameneí, murió en marzo. Irán cerró entonces el estrecho de Ormuz, por donde pasa buena parte del crudo mundial, y los precios de la energía se dispararon.",
-   "importa": "El precio del petróleo entra en casi todo: transporte, calefacción, plásticos o fertilizantes. Si se confirma un nuevo ataque y Ormuz vuelve a cerrarse, la inflación podría repuntar justo cuando bajaba.",
+   "contexto": "EE. UU. e Israel atacaron Irán el 28 de febrero de 2026 y el líder supremo, Alí Jameneí, murió en marzo; le sucedió su hijo Mojtaba. Irán cerró entonces el estrecho de Ormuz, y en diciembre se multiplicaron los ataques a petroleros. El 31 de diciembre Trump decía que no había «nada inminente».",
+   "importa": "Es la mayor escalada desde la primavera y llega con las bolsas cerradas hasta el lunes. Si Irán golpea instalaciones de energía del Golfo o Ormuz, el petróleo, la gasolina y la inflación pueden subir en Europa.",
    "hilo": {
-    "cambio": "Trump dice que no hay «nada inminente» e Irán prepara una reunión regional.",
+    "cambio": "EE. UU. e Israel pasan de estudiar nuevos ataques a lanzarlos, e Irán responde contra Israel y el Golfo.",
     "linea": [
      {
-      "cuando": "28 dic",
-      "texto": "Muere un marinero indio en un ataque con dron; EE. UU. destruye un dron que, según Washington, colocaba minas."
+      "cuando": "28 feb 2026",
+      "texto": "EE. UU. e Israel atacan Irán, que cierra el estrecho de Ormuz."
      },
      {
-      "cuando": "30 dic",
-      "texto": "Ataque a un petrolero en Jazán; el Brent baja a 87 dólares por las reservas de EE. UU."
-     },
-     {
-      "cuando": "31 dic",
-      "texto": "Irán afirma que siete petroleros chocaron con minas; Reuters no puede verificarlo."
+      "cuando": "Diciembre",
+      "texto": "Irán atribuye a minas los daños de decenas de petroleros en Ormuz."
      },
      {
       "cuando": "30 dic",
@@ -185,385 +179,159 @@
      },
      {
       "cuando": "31 dic",
-      "texto": "El Brent sube un 7 % y supera los 90 dólares; Trump dice que no ha decidido."
-     },
-     {
-      "cuando": "31 dic",
-      "texto": "Trump dice que no hay «nada inminente», pero que Irán «se está portando mal»."
-     }
-    ],
-    "proximo": [
-     {
-      "cuando": "3 ene",
-      "texto": "Reunión regional que Irán prevé acoger, según Axios."
-     }
-    ]
-   },
-   "fuentes": [
-    {
-     "medio": "Forbes",
-     "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran/",
-     "tipo": "artículo original"
-    },
-    {
-     "medio": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-     "tipo": "recoge datos de CNBC"
-    },
-    {
-     "medio": "Reuters (en Arab News)",
-     "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
-     "tipo": "agencia, reproducida"
-    }
-   ],
-   "contraste": "Dos orígenes distintos (Forbes y los datos de CNBC); la posibilidad del ataque descansa en funcionarios anónimos citados por NYT y WSJ, y StockTitan es un resumen automático.",
-   "dudas": "no se sabe si habrá ataque: Trump dice que no hay «nada inminente», pero no lo descarta, y las informaciones sobre los planes se basan en fuentes anónimas.",
-   "sesgo": "Alcista",
-   "lectura": "Un ataque nuevo encarecería más el crudo y favorecería a las petroleras; si la amenaza se diluye, parte de la subida podría deshacerse.",
-   "activos": "Brent, WTI, Repsol, Exxon, aerolíneas como IAG",
-   "horizonte": "Días o semanas",
-   "riesgo": "Que Washington descarte el ataque o que se abra una negociación con Irán.",
-   "concepto": "La prima de riesgo geopolítico",
-   "aprende": "El precio del petróleo no solo refleja cuánto se produce hoy, sino el miedo a que mañana falte. Ese extra que se paga por el riesgo se llama prima geopolítica. Aparece de golpe cuando hay amenaza de guerra y desaparece igual de rápido si la amenaza se disipa. Por ejemplo, si se teme que un puerto vaya a cerrar, los compradores pagan más hoy para asegurarse barriles, aunque todavía no haya faltado ninguno.",
-   "formula": "",
-   "min": 3
-  },
-  {
-   "id": "cobre",
-   "cat": "Economía",
-   "kicker": "Aranceles",
-   "titulo": "EE. UU. grava desde hoy con un 15 % el cobre refinado y el metal se dispara cerca de un 10 % en Nueva York",
-   "entradilla": "Trump firmó una proclamación que impone el arancel desde el 1 de enero y lo duplica al 30 % en 2028. Chile, que aporta el 46 % del cobre refinado que compra EE. UU., expresa su preocupación.",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/31/arancel-de-trump-dispara-el-precio-del-cobre-y-pone-contra-las-cuerdas-la-industria-minera-en-chile.shtml",
-   "claves": [
-    "El arancel del 15 % al cobre refinado empieza hoy y subirá al 30 % el 1 de enero de 2028.",
-    "El futuro del cobre en EE. UU. subió un 9,68 %, hasta 6,01 dólares la libra.",
-    "Freeport-McMoRan, gran productora en EE. UU., se disparó un 12,5 % en bolsa."
-   ],
-   "cuerpo": [
-    "El presidente Donald Trump firmó una proclamación que grava con un 15 % las importaciones de cobre refinado y de aleaciones de cobre desde hoy, 1 de enero de 2027. El porcentaje subirá al 30 % el 1 de enero de 2028 si no se cambia la medida. La Casa Blanca lo justifica por «seguridad nacional», con la sección 232 de la ley de comercio de 1962, y dice que la industria de refino estadounidense ha perdido terreno frente a competidores extranjeros subvencionados. Los cátodos de cobre refinado se habían librado de los aranceles de julio de 2025; ahora no.",
-    "El arancel se suma a cualquier otro que ya se pague. Los países con acuerdo comercial con EE. UU. —Reino Unido, la UE, Japón, Corea del Sur, México y los que cierren un acuerdo recíproco— pueden recuperar parte en ciertos casos. El Departamento de Comercio propondrá en semanas extenderlo a otros productos derivados.",
-    "La reacción fue inmediata. El futuro del cobre en EE. UU. subió un 9,68 %, hasta 6,01 dólares la libra, según BioBioChile, y en Londres cerca de un 9 %, según XTB. En Wall Street, la minera Freeport-McMoRan ganó un 12,5 %. El Gobierno de Chile, el mayor proveedor, dijo en un comunicado que la medida no va dirigida contra el país, pero que nuevos aranceles «no contribuyen» al comercio internacional, y que trasladará su preocupación por los canales bilaterales. Chile vendió a EE. UU. cobre por 10.702 millones de dólares entre enero y noviembre, según su Banco Central."
-   ],
-   "contexto": "EE. UU. lleva desde 2025 subiendo aranceles a los metales para proteger su industria. El cobre es clave para cables, coches eléctricos y centros de datos, y EE. UU. importa buena parte del que refina.",
-   "importa": "Un arancel lo paga casi siempre el comprador del país que lo pone: el cobre será más caro dentro de EE. UU. que fuera. Para Chile y otros exportadores, significa vender menos allí o a peor precio.",
-   "hilo": {
-    "linea": [
-     {
-      "cuando": "Julio 2025",
-      "texto": "EE. UU. abre la investigación y grava el cobre semielaborado, pero no los cátodos."
-     },
-     {
-      "cuando": "31 dic",
-      "texto": "Trump firma el arancel del 15 % al cobre refinado; el metal sube cerca de un 10 %."
-     }
-    ],
-    "proximo": [
-     {
-      "cuando": "Próximas semanas",
-      "texto": "Comercio propondrá gravar más derivados del cobre."
-     },
-     {
-      "cuando": "1 ene 2028",
-      "texto": "El arancel sube al 30 %."
-     }
-    ]
-   },
-   "fuentes": [
-    {
-     "medio": "BioBioChile",
-     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/31/arancel-de-trump-dispara-el-precio-del-cobre-y-pone-contra-las-cuerdas-la-industria-minera-en-chile.shtml",
-     "tipo": "artículo original"
-    },
-    {
-     "medio": "CNN Chile",
-     "url": "https://www.cnnchile.com/pais/gobierno-expresa-preocupacion-a-ee-uu-por-arancel-del-15-a-importaciones-de-cobre-analizara-el-alcance-de-la-medida/",
-     "tipo": "recoge el comunicado del Gobierno de Chile"
-    },
-    {
-     "medio": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-     "tipo": "recoge datos de CNBC"
-    }
-   ],
-   "contraste": "Tres orígenes distintos: BioBioChile, el comunicado del Gobierno chileno que recoge CNN Chile y los datos de bolsa de CNBC; la justificación del arancel es la de la Casa Blanca, parte interesada.",
-   "sesgo": "Alcista",
-   "lectura": "Favorece a quien produce y refina cobre dentro de EE. UU., como Freeport, y perjudica a quienes lo compran fuera para fabricar allí.",
-   "activos": "Freeport-McMoRan, cobre en Nueva York, Anglo American, Codelco (no cotiza)",
-   "horizonte": "Semanas o meses",
-   "riesgo": "Que se amplíen las exenciones por acuerdos comerciales o que la subida ya esté descontada tras el salto del 31.",
-   "concepto": "Quién paga un arancel",
-   "aprende": "Un arancel es un impuesto a lo que entra de fuera. Aunque lo ingresa la aduana del país que lo pone, quien lo paga de verdad depende de quién tiene menos alternativas. Si los fabricantes de EE. UU. no pueden conseguir cobre en otro sitio, pagarán casi todo el 15 %; si el exportador no tiene otros clientes, tendrá que bajar su precio. Por ejemplo, si un bar solo puede comprar a un proveedor de café y el Gobierno grava ese café, el bar pagará más y lo trasladará al cliente.",
-   "formula": "Precio en EE. UU. ≈ precio mundial × (1 + arancel)",
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "El arancel al cobre refinado se duplica en un año",
-    "barras": [
-     {
-      "nombre": "Hasta 2026",
-      "valor": 0,
-      "texto": "0 %"
-     },
-     {
-      "nombre": "2027",
-      "valor": 15,
-      "texto": "15 %",
-      "destaca": true
-     },
-     {
-      "nombre": "2028",
-      "valor": 30,
-      "texto": "30 %"
-     }
-    ],
-    "nota": "Arancel de EE. UU. a los cátodos de cobre refinado según la proclamación del 31 de diciembre, recogida por BioBioChile y CNN Chile. En 2028, si no se cambia la medida."
-   },
-   "min": 3
-  },
-  {
-   "id": "kiev",
-   "cat": "Internacional",
-   "kicker": "Guerra en Ucrania",
-   "titulo": "Rusia y Ucrania se acusan de miles de violaciones de la tregua de Año Nuevo, que en líneas generales parece aguantar",
-   "entradilla": "Kiev cuenta 3.940 infracciones y tres muertos; Moscú, 420. Los dos terminaron el cuarto canje de prisioneros en dos semanas y hay otro previsto para el 7 de enero.",
-   "fuente": "ABC News (recoge a Reuters)",
-   "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
-   "claves": [
-    "Ucrania denuncia 3.940 violaciones rusas, sobre todo con drones, y tres muertos desde que empezó la pausa.",
-    "Rusia acusa a Ucrania de 420 violaciones; ninguno respondió a las acusaciones del otro.",
-    "1.702 ucranianos han vuelto a casa en cuatro canjes desde el 15 de diciembre, según Kiev."
-   ],
-   "cuerpo": [
-    "La tregua de Año Nuevo, mediada por EE. UU., llegó al 1 de enero sin grandes ofensivas, pero con acusaciones cruzadas. El Estado Mayor ucraniano contó 3.940 violaciones rusas desde el inicio de la pausa, la mayoría con drones, y tres muertos; entre ellos, el conductor de un coche civil alcanzado por un dron en Járkov. El Ministerio de Defensa ruso acusó a Ucrania de 420 violaciones, con 257 ataques de drones dirigidos, 79 lanzamientos de munición desde drones y 13 bombardeos de artillería y mortero. Ninguno contestó a las cifras del otro.",
-    "El jueves se completó el canje de 350 prisioneros por bando, con mediación de EE. UU. y Emiratos Árabes Unidos. Según el defensor del pueblo ucraniano, Dmitró Lubinets, 1.702 ucranianos han vuelto a casa en cuatro intercambios desde el 15 de diciembre, y hay un acuerdo preliminar para otro el 7 de enero, con unos 500 ucranianos.",
-    "En sus mensajes de Año Nuevo, Zelenski pidió a los ucranianos ser «humanos, atentos y estar unidos», y Putin elogió la unidad y el patriotismo de los rusos. Muchos ucranianos recibieron el año con cortes de luz por los ataques recientes contra la red eléctrica."
-   ],
-   "contexto": "Es la segunda de tres treguas festivas pactadas con mediación de EE. UU.; la tercera, por la Navidad ortodoxa, está prevista del 6 al 8 de enero, según Reuters. La guerra empezó con la invasión rusa de febrero de 2022.",
-   "importa": "Cada tregua que aguanta, aunque sea a medias, se lee como una prueba de que un alto el fuego más largo es posible. Un acuerdo bajaría el riesgo en Europa y podría abaratar la energía.",
-   "hilo": {
-    "cambio": "La tregua aguanta en lo esencial, pero cada parte acusa a la otra de violarla.",
-    "linea": [
-     {
-      "cuando": "28–29 dic",
-      "texto": "Putin admite ante Stubb que un misil ruso entró en Finlandia; el canje se fija para el 30 y el 31."
-     },
-     {
-      "cuando": "30 dic",
-      "texto": "Rusia ataca Kiev y otras regiones antes de la tregua de Año Nuevo."
-     },
-     {
-      "cuando": "30 dic",
-      "texto": "Canje de 350 por 350 y, por la noche, empieza la tregua de 48 horas tras ataques masivos."
-     },
-     {
-      "cuando": "31 dic",
-      "texto": "Termina el canje de 350 por bando; 1.702 ucranianos liberados desde el 15 de diciembre."
+      "texto": "El Brent sube un 7 %; Trump dice que no hay «nada inminente»."
      },
      {
       "cuando": "1 ene",
-      "texto": "Kiev denuncia 3.940 violaciones y Moscú 420; la tregua parece aguantar."
+      "texto": "Nueva oleada de ataques de EE. UU. e Israel; Irán lanza misiles contra Israel y el Golfo."
      }
     ],
     "proximo": [
      {
-      "cuando": "6–8 ene",
-      "texto": "Tregua por la Navidad ortodoxa, según Reuters."
+      "cuando": "2 ene",
+      "texto": "Rueda de prensa de Trump con los jefes de Defensa."
      },
      {
-      "cuando": "7 ene",
-      "texto": "Canje previsto de unos 500 ucranianos."
+      "cuando": "4 ene",
+      "texto": "Primera sesión bursátil tras el ataque."
      }
     ]
    },
    "fuentes": [
     {
-     "medio": "ABC News (Australia)",
-     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
-     "tipo": "recoge a Reuters"
-    },
-    {
-     "medio": "Kyiv Post",
-     "tipo": "artículo original",
-     "url": "https://www.kyivpost.com/post/94256"
-    }
-   ],
-   "contraste": "Las cifras de violaciones las da cada ejército sobre el otro, y nadie las ha verificado; el relato principal es de Reuters.",
-   "dudas": "las fuentes no coinciden en la hora exacta en que acaba esta tregua ni en las fechas de la ortodoxa (antes se hablaba del 5 al 7 de enero).",
-   "concepto": "El dilema del prisionero",
-   "aprende": "La teoría de juegos estudia por qué dos rivales no cooperan aunque a ambos les convendría. En el dilema del prisionero, cada uno teme que el otro haga trampa y prefiere hacerla primero, y los dos acaban peor. Las treguas cortas y repetidas ayudan a salir de ese bucle: si se cumplen, generan confianza poco a poco. Por ejemplo, dos vecinos que discuten por el ruido pueden probar una semana de silencio antes de firmar un acuerdo para siempre.",
-   "formula": "",
-   "min": 3
-  },
-  {
-   "id": "aranceles-canada",
-   "cat": "EE. UU.",
-   "kicker": "Aranceles",
-   "titulo": "Trump sube del 25 % al 35 % el arancel a los coches y piezas clave de Canadá, y Ottawa avisa de que responderá",
-   "entradilla": "La subida aún no tiene fecha exacta: entrará en vigor como mucho una semana después de que se publique el aviso oficial. El primer ministro canadiense la llama «totalmente injustificada».",
-   "fuente": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-   "claves": [
-    "El arancel a los turismos canadienses pasa del 25 % al 35 %, igual que el de las piezas principales.",
-    "En los que cumplen el tratado comercial norteamericano, solo se grava la parte no fabricada en EE. UU.",
-    "Mark Carney dice que la medida viola ese tratado y que Canadá actuará si entra en vigor."
-   ],
-   "cuerpo": [
-    "El presidente Donald Trump firmó el 31 de diciembre una proclamación que eleva del 25 % al 35 % el arancel a los turismos de Canadá y aplica el mismo tipo a las piezas principales. En los vehículos y piezas que cumplen las reglas del tratado entre EE. UU., México y Canadá, el recargo solo se cobra sobre la parte no estadounidense. Empezará a aplicarse como mucho una semana después de que el Departamento de Comercio publique el aviso oficial, que el jueves por la noche todavía no había salido.",
-    "La Casa Blanca dice que responde a los aranceles con los que Canadá contestó a los suyos y que, a su juicio, dañan la seguridad nacional de la industria del automóvil. El primer ministro canadiense, Mark Carney, calificó la medida de «totalmente injustificada», dijo que interrumpirá las cadenas de suministro y subirá costes, y avisó de que su país responderá si llega a aplicarse. La subida es menor que el 50 % con el que Trump había amenazado. En Canadá se fabrican modelos muy vendidos en EE. UU., como el Toyota RAV4 o el Honda CR-V."
-   ],
-   "contexto": "EE. UU. impuso en abril de 2025 un 25 % a los coches extranjeros. Las negociaciones para un nuevo acuerdo con Canadá se rompieron en verano y desde entonces los dos países se han ido respondiendo con aranceles.",
-   "importa": "La industria del coche de EE. UU. y Canadá está muy mezclada: un recargo así puede encarecer vehículos y afectar a fábricas a ambos lados de la frontera.",
-   "hilo": {
-    "cambio": "EE. UU. firma la subida del 25 % al 35 %.",
-    "linea": [
-     {
-      "cuando": "Abril 2025",
-      "texto": "EE. UU. empieza a cobrar un 25 % a los coches extranjeros."
-     },
-     {
-      "cuando": "Agosto 2026",
-      "texto": "Trump amenaza con subir el arancel a Canadá hasta el 50 %."
-     },
-     {
-      "cuando": "31 dic",
-      "texto": "Trump firma la subida al 35 % y Carney anuncia que responderá."
-     }
-    ],
-    "proximo": [
-     {
-      "cuando": "Sin fecha",
-      "texto": "Aviso oficial de Comercio; la subida llegará como mucho una semana después."
-     }
-    ]
-   },
-   "fuentes": [
-    {
-     "medio": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "medio": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
      "tipo": "artículo original"
     },
     {
-     "medio": "Fox Business",
-     "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+     "medio": "The Independent (en Yahoo)",
+     "url": "https://au.news.yahoo.com/iran-us-war-latest-explosions-224639664.html",
      "tipo": "artículo original"
+    },
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
+     "tipo": "recoge a AFP"
     }
    ],
-   "contraste": "Dos medios (CNBC y Fox Business) que coinciden en las cifras; los motivos son los que da la Casa Blanca y la valoración, la del Gobierno de Canadá, las dos partes interesadas.",
-   "dudas": "no se sabe cuándo entrará en vigor ni cómo respondería Canadá.",
-   "concepto": "La cadena de suministro",
-   "aprende": "Un coche no se fabrica en un solo sitio: sus piezas vienen de muchas fábricas, a veces de varios países, y cruzan fronteras antes de que el vehículo esté terminado. Por eso un arancel puede encarecer también productos montados en el país que lo pone. Por ejemplo, si una panadería compra la masa a otra ciudad y se grava su entrada, el pan local también sube.",
+   "contraste": "Dos orígenes distintos (CBS y The Independent), que citan además a la AFP, Axios y medios iraníes; EE. UU., Israel e Irán son partes en guerra y sus cifras no están verificadas.",
+   "dudas": "no se sabe si Mojtaba Jameneí sigue vivo; las muertes que cita la prensa iraní no están comprobadas, y EE. UU. no ha mostrado pruebas del complot ni de las armas químicas que alega.",
+   "sesgo": "Alcista",
+   "lectura": "Cuando abran los mercados el lunes, el crudo y las petroleras podrían subir y las aerolíneas bajar, sobre todo si Irán golpea instalaciones de energía.",
+   "activos": "Brent, WTI, Exxon, Repsol, aerolíneas como IAG",
+   "horizonte": "Días o semanas",
+   "riesgo": "Que Irán no alcance instalaciones de energía ni el tráfico de Ormuz, o que se abra una salida negociada.",
+   "concepto": "El choque de oferta",
+   "aprende": "Un choque de oferta es un golpe que reduce de repente lo que se puede producir o transportar, como una guerra en una zona petrolera. Como a corto plazo casi nadie puede dejar de usar gasolina o gasóleo, bastan pequeñas pérdidas para que el precio suba mucho. Si el precio del petróleo sube, encarece el transporte y después casi todo lo demás. Por ejemplo, en 2022 la invasión de Ucrania disparó el gas y la luz en Europa aunque el gas siguiera llegando. Por eso los bancos centrales miran con lupa estas guerras: pueden subir la inflación sin que la economía crezca más.",
    "formula": "",
-   "min": 2
+   "min": 4
   },
   {
-   "id": "cuba",
+   "id": "congreso-guerra",
    "cat": "EE. UU.",
-   "kicker": "Crisis con Cuba",
-   "titulo": "Informes de la inteligencia de EE. UU. ponen en duda la amenaza cubana, según CNN, CBS y Reuters, y La Habana niega que haya negociación",
-   "entradilla": "Los informes ponen en duda la amenaza que justificó el ataque. Cuba dice que hay «comunicación» con Washington, pero no una negociación, y los demócratas votarán la próxima semana para limitar los poderes de guerra de Trump.",
-   "fuente": "Yahoo News (recoge a CNN, CBS, Reuters y AP)",
-   "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
+   "kicker": "Congreso de EE. UU.",
+   "titulo": "Los demócratas toman la Cámara este domingo y preparan una ley para frenar la guerra con Irán",
+   "entradilla": "El líder demócrata Hakeem Jeffries quiere votar a principios de semana una ley vinculante para acabar con la guerra. Los republicanos Tom Cotton y John Thune respaldan los ataques.",
+   "fuente": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "claves": [
-    "Según CNN y CBS, un informe de la CIA concluye que los drones cubanos no podían llegar a EE. UU. continental.",
-    "Reuters publica que la inteligencia no ha determinado que Cuba probara ni fabricara misiles.",
-    "El viceministro cubano Fernández de Cossío dice que no hay «negociación ni diálogo estructurado»."
+    "Jeffries prevé votar una ley vinculante para terminar la guerra a principios de semana.",
+    "Algunos congresistas supieron del ataque unos diez minutos antes de que se anunciara.",
+    "Trump podría vetar la ley; superar un veto exige dos tercios de cada cámara."
    ],
    "cuerpo": [
-    "Varios medios estadounidenses han publicado que la información de inteligencia no respalda del todo la amenaza con la que Trump justificó el ataque del 28 de diciembre contra La Habana. Según CNN, una evaluación reciente de la CIA concluyó que los drones fabricados en Cuba no podían alcanzar el territorio continental de EE. UU.; CBS lo confirmó con dos funcionarios. Reuters informó de que la comunidad de inteligencia «no ha determinado» que Cuba estuviera probando y fabricando misiles.",
-    "La carta de Trump al Congreso, hecha pública el miércoles, no anuncia más ataques, pero dice que las fuerzas de EE. UU. siguen preparadas para defender la base de Guantánamo y la embajada en La Habana. Trump aseguró el martes que el secretario de Estado, Marco Rubio, había tenido «muy buenas conversaciones» con Cuba. El viceministro cubano de Exteriores, Carlos Fernández de Cossío, lo matizó en X: hay «comunicación», pero no una negociación.",
-    "En el Congreso, los líderes demócratas, que toman el control de la Cámara el 3 de enero, preparan para la próxima semana una votación para limitar los poderes de guerra del presidente. Según AP, Rubio ha aceptado responder a las preguntas del Congreso en enero. El congresista demócrata Al Green anunció que presentaría el jueves artículos de juicio político contra Trump."
+    "El nuevo Congreso toma posesión el domingo 3 de enero, menos de 48 horas después del ataque, y los demócratas pasan a controlar la Cámara de Representantes. Su líder, Hakeem Jeffries, quiere votar a principios de semana una ley vinculante para terminar la guerra con Irán, según CBS. The Independent añade que los demócratas preparan una votación sobre los poderes de guerra del presidente y movimientos hacia un juicio político. Un asesor del Congreso contó que algunos legisladores fueron avisados unos diez minutos antes del anuncio público.",
+    "Las críticas llegan desde los comités de inteligencia y defensa. El senador Mark Warner dijo que los ataques no tienen «una estrategia clara»; el congresista Jim Himes, que no ha visto pruebas de una amenaza inminente; Chuck Schumer habló de una guerra «desastrosa» que «debe terminar de inmediato». En el lado republicano, los senadores Tom Cotton y John Thune apoyaron la operación, y el vicepresidente JD Vance elogió a las tropas sin opinar sobre la misión.",
+    "Para que una ley así obligue a Trump tiene que aprobarse en las dos cámaras, y el presidente puede vetarla: para superar el veto hacen falta dos tercios de los votos en cada una, una mayoría que los demócratas no tienen por sí solos. Aun así, la votación obligaría a cada congresista a retratarse y marcará el primer pulso entre la Casa Blanca y el nuevo Congreso."
    ],
-   "contexto": "EE. UU. bombardeó el 28 de diciembre objetivos en La Habana que, según Trump, formaban parte de un programa cubano de drones y misiles. Cuba rompió relaciones y el secretario general de la ONU condenó el ataque.",
-   "importa": "Si el motivo del ataque queda en entredicho, crece la presión del Congreso para frenar nuevas acciones militares. España tiene muchos intereses en la isla, del turismo a la hostelería.",
+   "contexto": "La Constitución de EE. UU. reserva al Congreso declarar la guerra, pero los presidentes llevan décadas ordenando ataques sin su permiso. La ley de poderes de guerra de 1973 obliga a informar al Congreso y le permite exigir que acabe una operación.",
+   "importa": "Un Congreso en contra no para los aviones de inmediato, pero puede recortar fondos y elevar el coste político de seguir. De ese pulso depende cuánto dura la guerra y, con ella, el precio del petróleo.",
    "hilo": {
-    "cambio": "Los informes de inteligencia publicados ponen en duda la amenaza cubana.",
     "linea": [
      {
-      "cuando": "28 dic",
-      "texto": "EE. UU. bombardea La Habana; Cuba lo llama agresión."
-     },
-     {
-      "cuando": "28 dic",
-      "texto": "Cuba rompe relaciones y pide reuniones urgentes de la ONU."
+      "cuando": "Noviembre",
+      "texto": "Los demócratas ganan la Cámara de Representantes en las elecciones de mitad de mandato."
      },
      {
       "cuando": "29 dic",
-      "texto": "La ONU debate el ataque en una sesión de urgencia, sin votación."
+      "texto": "Demócratas y algunos republicanos acusan a Trump de atacar Cuba sin permiso del Congreso."
      },
      {
-      "cuando": "30 dic",
-      "texto": "Trump notifica el ataque al Congreso y dice que Rubio ha entregado sus condiciones."
-     },
-     {
-      "cuando": "30–31 dic",
-      "texto": "CNN, CBS y Reuters publican dudas de la inteligencia sobre la amenaza; Cuba niega negociar."
+      "cuando": "1 ene",
+      "texto": "Jeffries anuncia una ley para terminar la guerra con Irán."
      }
     ],
     "proximo": [
      {
       "cuando": "3 ene",
-      "texto": "Los demócratas toman el control de la Cámara."
+      "texto": "Toma posesión el nuevo Congreso."
      },
      {
       "cuando": "Próxima semana",
-      "texto": "Votación sobre los poderes de guerra de Trump."
+      "texto": "Votación prevista de la ley para terminar la guerra."
      }
     ]
    },
    "fuentes": [
     {
-     "medio": "Yahoo News",
-     "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
-     "tipo": "recoge a CNN, CBS, Reuters y AP"
+     "medio": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "tipo": "artículo original"
     },
     {
-     "medio": "AP (en ABC News)",
-     "tipo": "agencia, texto original",
-     "url": "https://abcnews.com/US/wireStory/trump-formally-notified-congress-cuba-strikes-calls-attack-139270358"
+     "medio": "The Independent (en Yahoo)",
+     "url": "https://au.news.yahoo.com/iran-us-war-latest-explosions-224639664.html",
+     "tipo": "artículo original"
     }
    ],
-   "contraste": "Los datos vienen de varios medios (CNN, CBS, Reuters, AP) recogidos en un directo de Yahoo News; los informes de inteligencia citados no son públicos.",
-   "dudas": "el contenido exacto de las evaluaciones de la CIA no se ha publicado; la Casa Blanca no las ha comentado en las fuentes leídas.",
-   "concepto": "La información asimétrica",
-   "aprende": "Hay información asimétrica cuando una parte sabe mucho más que la otra. En economía pasa al comprar un coche usado: el vendedor conoce sus fallos y el comprador no. En política, el Gobierno tiene los informes secretos y los ciudadanos y el Congreso dependen de lo que cuente. Por eso existen controles como las sesiones informativas secretas: para que alguien más pueda comprobar lo que solo una parte ve.",
+   "contraste": "Dos orígenes distintos (CBS y The Independent) que recogen declaraciones públicas de congresistas de ambos partidos.",
+   "dudas": "no hay fecha fija para la votación, y no está claro cuántos republicanos se sumarían.",
+   "concepto": "El coste de oportunidad",
+   "aprende": "El coste de oportunidad es lo que dejas de tener por elegir otra cosa. Un país tiene recursos limitados: el dinero, los soldados y las fábricas que van a una guerra no pueden ir a hospitales, carreteras o rebajas de impuestos. Los economistas lo dibujan como una curva de «cañones o mantequilla»: cuanto más se dedica a defensa, menos queda para bienes civiles. Por ejemplo, si un Gobierno gasta en misiles lo que costaría un hospital, el coste de esos misiles es el hospital. Además, una guerra puede destruir capacidad y encoger toda la curva.",
    "formula": "",
+   "grafico": {
+    "tipo": "interactivo",
+    "modelo": "fpp",
+    "titulo": "Cuanto más se dedica a la guerra, menos queda para lo demás",
+    "valores": {
+     "def": 30,
+     "dano": 0
+    },
+    "params": {
+     "ejeX": "Bienes civiles",
+     "ejeY": "Defensa"
+    },
+    "prueba": "sube el recurso a defensa del 30 % al 60 % con el daño a cero: los bienes civiles bajan de unos 84 a unos 63 sobre 100; luego sube el daño y mira cómo encoge toda la curva.",
+    "nota": "Ejemplo ilustrativo: una curva de posibilidades de producción sin datos reales de EE. UU. ni de Irán."
+   },
    "min": 3
   },
   {
    "id": "ibex",
    "cat": "Mercados",
-   "kicker": "Balance bursátil de 2026",
-   "titulo": "El Ibex gana un 12,79 % en 2026, su cuarto año en positivo, y Wall Street cierra con cuatro caídas seguidas",
-   "entradilla": "La bolsa española cortó el 31 su racha de nueve subidas, pero terminó el año como la segunda mejor de las grandes europeas. El S&P 500 sube un 6 % en el año tras su peor diciembre en mucho tiempo.",
-   "fuente": "EFE (en Infobae)",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/31/el-ibex-35-cierra-2026-con-una-subida-del-128-la-segunda-mayor-de-europa/",
+   "kicker": "Mercados",
+   "titulo": "Las bolsas estrenan 2027 el lunes con el nuevo ataque a Irán todavía sin reflejar en los precios",
+   "entradilla": "El ataque llegó en festivo y a las puertas del fin de semana: el último precio del Brent es el del 31 de diciembre, 90,33 dólares. El bitcoin, que cotiza todos los días, cayó un 4 % el 1 de enero, casi todo antes de conocerse el ataque.",
+   "fuente": "Newscord (recoge a Reuters y The Guardian)",
+   "url": "https://newscord.org/article/oil-prices-surge-after-reports-trump-weighs-renewed-strikes-on-iran--Story_20270102_Oilpricessettoriseon3a9936a2",
    "claves": [
-    "El Ibex cerró en 19.522,10 puntos, un 0,24 % menos en el día y un 12,79 % más en el año.",
-    "Repsol (+84,93 %), Indra (+48,95 %) y ArcelorMittal (+46,56 %) fueron las que más subieron en 2026.",
-    "El S&P 500 acabó en 7.265,61 puntos (+6,14 % en el año) y el bono de EE. UU. a 10 años, en el 5,21 %."
+    "Las bolsas no abren hasta el lunes 4: el 1 fue festivo y el 2 es sábado.",
+    "El Brent cerró 2026 en 90,33 dólares tras subir un 7,13 % el último día.",
+    "El bitcoin bajó un 4,05 % el 1 de enero, hasta 47.320 dólares, sin motivo claro."
    ],
    "cuerpo": [
-    "El Ibex 35 cerró la sesión reducida del 31 de diciembre en 19.522,10 puntos, un 0,24 % menos, y puso fin a nueve subidas seguidas. En el conjunto de 2026 ganó un 12,79 %, su cuarto año seguido en positivo, aunque lejos de su máximo histórico de 20.213,60 puntos de agosto. Según EFE, solo la bolsa italiana lo superó entre las grandes europeas (+14,99 %); el FTSE británico subió un 10,3 %, el DAX alemán un 8,55 % y el CAC francés un 2,8 %.",
-    "El año lo ganaron la energía y la defensa. Repsol se revalorizó un 84,93 % por el encarecimiento del crudo con la guerra de Irán; Indra, un 48,95 % por el gasto militar, y las eléctricas, como Endesa (+43,85 %) e Iberdrola (+28,62 %), por la demanda que esperan de los centros de datos y la electrificación. Perdieron Solaria (−20,58 %), por su deuda y su sensibilidad a los tipos, Fluidra (−18,83 %) y Merlin (−8,13 %). En la última sesión, Repsol volvió a liderar las subidas (+1,73 %), y Puig (−1,11 %), Aena (−0,87 %) e IAG (−0,78 %), las caídas, según El Folio.",
-    "Wall Street despidió el año con cuatro sesiones a la baja. El jueves, el S&P 500 cayó un 0,90 %, hasta 7.265,61 puntos; el Nasdaq, un 0,96 %, y el Dow Jones, un 0,88 %. Pesaron el salto del petróleo, la subida del bono a 10 años del 5,06 % al 5,21 % y las caídas de los fabricantes de chips. El S&P 500 ganó un 6,14 % en 2026 y el Nasdaq, un 5,38 %. El euro cerró el año por debajo de 1,06 dólares, tras perder más de un 10 %."
+    "El nuevo ataque de EE. UU. e Israel contra Irán se produjo el 1 de enero, con todas las bolsas cerradas por Año Nuevo, y hoy es sábado. La primera sesión de 2027 será el lunes 4, así que el último precio del petróleo sigue siendo el del 31 de diciembre: el Brent cerró en 90,33 dólares y el WTI en 80,87, tras subir un 7 % en un solo día porque la prensa de EE. UU. publicó que Trump sopesaba volver a atacar.",
+    "El único gran mercado abierto es el de las criptomonedas. El bitcoin cerró el 1 de enero (hora UTC) en 47.320 dólares, un 4,05 % menos que el día anterior, según los datos de Alpha Vantage. Pero el ataque se conoció hacia las 23:47 UTC, así que casi toda la caída fue anterior y ninguna fuente leída la explica. En la madrugada del sábado cotizaba cerca de 47.000 dólares.",
+    "Antes del ataque, los analistas ya hablaban de una prima de guerra en el crudo. Priyanka Sachdeva, de Phillip Nova, creía que podría durar «al menos los seis primeros meses de 2027», y una encuesta de diciembre entre 29 economistas, citada por The Guardian, preveía un Brent medio de 82,33 dólares este año. En sentido contrario, las reservas de crudo de EE. UU. subieron en cinco millones de barriles en la semana del 25 de diciembre, cuando se esperaba que bajaran."
    ],
-   "contexto": "En 2026 los mercados pasaron por la guerra de Irán, un petróleo muy caro y subidas de tipos de la Fed. Las actas de su última reunión, publicadas el día 30, apuntan a más subidas en 2027.",
-   "importa": "Un fondo ligado al Ibex ganó en 2026 casi el doble que uno ligado al S&P 500 medido en dólares, y la energía explica buena parte. Pero un buen año no dice nada del siguiente.",
+   "contexto": "El Ibex cerró 2026 con una subida del 12,79 % y Wall Street terminó el año con cuatro caídas seguidas. Repsol fue el valor que más ganó del Ibex en 2026 gracias al petróleo caro.",
+   "importa": "Cuando una noticia grande llega con la bolsa cerrada, el precio no desaparece: se ajusta de golpe en la primera sesión. Quien tenga fondos o acciones verá el lunes el efecto de todo el fin de semana a la vez.",
    "hilo": {
-    "cambio": "Corta su racha el último día, pero cierra el año con un 12,79 % de subida.",
+    "cambio": "El ataque a Irán se produce con las bolsas cerradas; la primera sesión de 2027 es el lunes 4, no el día 2.",
     "linea": [
      {
-      "cuando": "24 dic",
-      "texto": "Sexta subida seguida, hasta 19.532 puntos."
-     },
-     {
-      "cuando": "28 dic",
-      "texto": "Séptima subida, por la mínima, hasta 19.537,6."
-     },
-     {
       "cuando": "29 dic",
-      "texto": "Octava subida, hasta 19.551,8; el euro baja a 1,0642 dólares."
+      "texto": "Octava subida seguida del Ibex, hasta 19.551,8."
      },
      {
       "cuando": "30 dic",
@@ -571,499 +339,558 @@
      },
      {
       "cuando": "31 dic",
-      "texto": "Baja un 0,24 %, hasta 19.522,10, y cierra 2026 con un 12,79 % de subida."
+      "texto": "El Ibex baja un 0,24 % y cierra 2026 con un 12,79 % de subida; el Brent sube un 7 %."
+     },
+     {
+      "cuando": "1 ene",
+      "texto": "Nuevo ataque a Irán con todas las bolsas cerradas."
      }
     ],
     "proximo": [
      {
-      "cuando": "2 ene",
+      "cuando": "4 ene",
       "texto": "Primera sesión de 2027."
      }
     ]
    },
    "fuentes": [
     {
-     "medio": "EFE (en Infobae)",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/31/el-ibex-35-cierra-2026-con-una-subida-del-128-la-segunda-mayor-de-europa/",
-     "tipo": "agencia, texto original"
+     "medio": "Newscord",
+     "url": "https://newscord.org/article/oil-prices-surge-after-reports-trump-weighs-renewed-strikes-on-iran--Story_20270102_Oilpricessettoriseon3a9936a2",
+     "tipo": "recoge a Reuters, The Guardian y Oilprice"
     },
     {
-     "medio": "El Folio",
-     "url": "https://elfolio.es/bolsa-hoy-31-de-diciembre-de-2026/",
-     "tipo": "artículo original"
-    },
-    {
-     "medio": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-     "tipo": "recoge datos de CNBC"
+     "medio": "Alpha Vantage (datos del bitcoin)",
+     "url": "https://www.alphavantage.co/documentation/",
+     "tipo": "fuente oficial"
     }
    ],
-   "contraste": "Tres orígenes distintos: EFE, El Folio (que no cita agencia) y los datos de CNBC recogidos por StockTitan; coinciden en el cierre del Ibex.",
-   "dudas": "la variación del euro en el año es aproximada: EFE habla de «más de un 10 %».",
+   "contraste": "Los precios son datos de mercado; las previsiones proceden de analistas recogidos por un comparador de prensa, no de los artículos originales.",
+   "dudas": "no se sabe cómo abrirá el petróleo: depende de lo que pase durante el fin de semana.",
    "sesgo": "Mixto",
-   "lectura": "La energía sigue tirando del Ibex mientras el crudo esté caro, pero los tipos altos en EE. UU. pesan sobre la bolsa en general.",
-   "activos": "Ibex 35, Repsol, Indra, eléctricas, S&P 500",
-   "horizonte": "Semanas",
-   "riesgo": "Una bajada rápida del petróleo o un giro de la Fed.",
-   "concepto": "La rentabilidad total",
-   "aprende": "Cuando se dice que el Ibex ha subido un 12,79 %, se habla solo del precio. La rentabilidad total suma además los dividendos que pagan las empresas, que en la bolsa española son altos. Por eso existe otro índice, el Ibex con dividendos, que siempre sube más. Por ejemplo, si una acción pasa de 10 a 11 euros y paga 0,50 de dividendo, el precio sube un 10 %, pero quien la tenía ha ganado un 15 %.",
-   "formula": "Rentabilidad total = (precio final − precio inicial + dividendos) ÷ precio inicial",
-   "grafico": {
-    "tipo": "barras",
-    "titulo": "La bolsa española fue la segunda que más subió de las grandes europeas",
-    "barras": [
-     {
-      "nombre": "Italia",
-      "valor": 14.99,
-      "texto": "+14,99 %"
-     },
-     {
-      "nombre": "Ibex 35",
-      "valor": 12.79,
-      "texto": "+12,79 %",
-      "destaca": true
-     },
-     {
-      "nombre": "FTSE 100",
-      "valor": 10.3,
-      "texto": "+10,3 %"
-     },
-     {
-      "nombre": "DAX",
-      "valor": 8.55,
-      "texto": "+8,55 %"
-     },
-     {
-      "nombre": "CAC 40",
-      "valor": 2.8,
-      "texto": "+2,8 %"
-     }
-    ],
-    "nota": "Variación en 2026, según EFE, 31 de diciembre."
-   },
-   "min": 3
-  },
-  {
-   "aprende": "Depender de un solo proveedor es barato cuando todo va bien y muy caro cuando falla. Diversificar es repartir las compras entre varios para que ninguno pueda cortar el grifo o subir el precio a su antojo. Suele costar algo más, porque no se elige siempre al más barato, pero funciona como un seguro. Por ejemplo, un restaurante que compra pescado a tres proveedores paga un poco más, pero no cierra si uno de ellos tiene una huelga.",
-   "cat": "Internacional",
-   "claves": [
-    "Desde el 1 de enero quedan prohibidos los contratos de gas licuado ruso a largo plazo.",
-    "Rusia ha pasado de dar el 45 % del gas que compraba la UE en 2021 al 13 % en 2026.",
-    "Según EFE, España pierde a su tercer proveedor y Naturgy tiene en juego un contrato de 10.950 millones."
-   ],
-   "concepto": "La diversificación de proveedores",
-   "contexto": "La UE decidió cortar la energía rusa tras la invasión de Ucrania. El gas por tubería se redujo mucho, pero el licuado, que llega en barco, siguió entrando hasta ahora.",
-   "contraste": "Dos orígenes distintos que coinciden en la fecha; las cifras salen de la Comisión Europea y de CREA, un centro de estudios crítico con la energía rusa.",
-   "cuerpo": [
-    "La Unión Europea deja de importar gas natural licuado (GNL) de Rusia desde hoy. El reglamento aprobado en enero prohíbe ahora también los contratos de larga duración firmados antes del 17 de junio de 2025; los cortos ya estaban vetados desde abril. Para el gas que llega por tubería el plazo acaba el 30 de septiembre de 2027, ampliable al 1 de noviembre. Las multas mínimas son de 40 millones de euros o el 3,5 % de la facturación mundial.",
-    "Según datos de la Comisión que recoge Eunews, Rusia aportó el 13 % del gas importado por la UE en 2026, frente al 45 % de 2021, unos 35.000 millones de metros cúbicos al año por valor de unos 10.000 millones de euros. El centro de estudios CREA detectó que las compras subieron un 84 % en noviembre respecto a octubre, sobre todo con barcos hacia Francia y España, en lo que llamó una ola de compras de última hora. Bruselas puede suspender la prohibición hasta cuatro semanas si un país declara una emergencia de suministro. Según EFE, el veto deja a España sin su tercer proveedor de gas y pone en juego un contrato de Naturgy valorado en 10.950 millones."
-   ],
-   "dudas": "ninguna fuente leída calcula cuánto puede subir el precio del gas por el cambio, ni cómo resolverá Naturgy su contrato.",
-   "entradilla": "Desde hoy quedan prohibidos también los contratos de larga duración. El gas ruso por tubería tiene de plazo hasta septiembre de 2027.",
+   "lectura": "El lunes podría abrir con el crudo al alza y presión sobre las bolsas, pero una pausa en los ataques durante el fin de semana lo suavizaría.",
+   "activos": "Ibex 35, S&P 500, Brent, petroleras, aerolíneas, bitcoin",
+   "horizonte": "Primera sesión de 2027",
+   "riesgo": "Que la situación se calme antes del lunes o que el mercado ya hubiera descontado el ataque con la subida del 31.",
+   "concepto": "La diversificación",
+   "aprende": "Diversificar es repartir el dinero entre muchas inversiones distintas para que el tropiezo de una no te hunda. Funciona porque las acciones no suben y bajan todas a la vez: lo que pierde una petrolera lo puede ganar una eléctrica. Pero en las crisis casi todo cae junto, y entonces repartir ayuda menos. Por ejemplo, con 20 acciones que se mueven poco a la vez el riesgo se reduce a la mitad, pero si todas reaccionan igual ante una guerra, apenas baja. Por eso se suele mezclar acciones con otros activos, como bonos o liquidez.",
    "formula": "",
-   "fuente": "Eunews",
-   "fuentes": [
-    {
-     "medio": "Eunews",
-     "tipo": "artículo original",
-     "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/"
+   "grafico": {
+    "tipo": "interactivo",
+    "modelo": "diversificacion",
+    "titulo": "Repartir protege menos cuando todo cae a la vez",
+    "valores": {
+     "n": 20,
+     "cor": 0.2
     },
-    {
-     "medio": "EFE (en Infobae)",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
-     "tipo": "agencia, texto original"
-    }
-   ],
-   "hilo": {
-    "cambio": "El veto ya está en vigor.",
-    "linea": [
-     {
-      "cuando": "Enero",
-      "texto": "La UE aprueba el reglamento que prohíbe el gas ruso."
-     },
-     {
-      "cuando": "25 abr",
-      "texto": "Quedan vetados los contratos cortos de gas licuado."
-     },
-     {
-      "cuando": "Noviembre",
-      "texto": "Las compras suben un 84 %, sobre todo hacia Francia y España."
-     },
-     {
-      "cuando": "1 ene",
-      "texto": "Entra en vigor el veto a los contratos largos de gas licuado ruso."
-     }
-    ],
-    "proximo": [
-     {
-      "cuando": "30 sep 2027",
-      "texto": "Plazo para el gas por tubería."
-     }
-    ]
+    "prueba": "con 20 acciones, sube «cuánto se mueven a la vez» de 0,2 a 0,8: el riesgo de la cartera pasa de cerca del 15 % a cerca del 27 %, casi el de una sola acción.",
+    "nota": "Cálculo con una volatilidad del 30 % para cada acción; no son datos del Ibex."
    },
-   "id": "gas-ruso",
-   "importa": "España es uno de los grandes compradores de gas licuado ruso, así que tendrá que sustituirlo por gas de EE. UU., Catar u otros. Si eso encarece el gas, se notará en la luz y en la calefacción.",
-   "kicker": "Energía en Europa",
-   "min": 2,
-   "titulo": "Entra en vigor el veto de la UE al gas licuado ruso, que deja a España sin su tercer proveedor",
-   "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/"
+   "min": 4
   },
   {
-   "id": "feijoo",
-   "cat": "España",
-   "kicker": "Investidura",
-   "titulo": "Feijóo abrirá el 7 de enero una ronda de contactos con todos los grupos salvo Bildu, sin acuerdo cerrado con Vox",
-   "entradilla": "El PP quiere llegar al debate del 12 de enero con algún pacto, pero Vox pide una vicepresidencia y rechaza plazos. ERC y el BNG no acudirán a la ronda.",
-   "fuente": "elDiario.es",
-   "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
+   "id": "kiev",
+   "cat": "Internacional",
+   "kicker": "Guerra en Ucrania",
+   "titulo": "Termina la tregua de Año Nuevo entre Rusia y Ucrania sin acuerdo para alargarla, tras un canje de 1.400 prisioneros",
+   "entradilla": "La pausa de 48 horas acaba este sábado y ningún acuerdo obliga a prolongarla. La siguiente está prevista para la Navidad ortodoxa, del 6 al 8 de enero.",
+   "fuente": "Open Magazine",
+   "url": "https://openthemagazine.com/world/russia-ukraine-war-1400-prisoners-swapped-as-new-year-2027-truce-frays-why-no-peace-deal",
    "claves": [
-    "Feijóo tiene los votos para ser elegido con PP, Vox y UPN, pero quiere a Vox dentro o un apoyo más amplio.",
-    "Vox pide una vicepresidencia para garantizar los presupuestos, según elDiario.es.",
-    "La ronda empieza el 7 de enero; ERC y el BNG no irán, y el PSOE ve «increíble» ir a la investidura sin pacto."
+    "El 30 y el 31 de diciembre se canjearon 350 prisioneros por bando cada día: 1.400 en total.",
+    "Rusia dice que Ucrania violó la tregua; Ucrania denuncia daños a civiles por ataques rusos.",
+    "Kiev negocia otro canje de 500 por bando hacia el 7 de enero."
    ],
    "cuerpo": [
-    "Alberto Núñez Feijóo iniciará el 7 de enero una ronda de contactos con todos los grupos del Congreso salvo EH Bildu, antes del debate de investidura fijado para el 12 y el 13. El PP ya suma con Vox y UPN los votos necesarios para que sea elegido, pero busca apoyos añadidos y un acuerdo que dé estabilidad a la legislatura. Feijóo quiere nombrar su Gobierno antes del Consejo Europeo del 21 de enero.",
-    "Las negociaciones con Vox se llevan con discreción. «Trabajamos con discreción, no para ocultar algo», dijo Feijóo. Según elDiario.es, Santiago Abascal solo garantizará los presupuestos si es vicepresidente y rechaza un acuerdo sin coalición. También hay roces en política exterior tras el ataque de EE. UU. a Cuba: Abascal sostuvo que los acuerdos nacionales están por encima de cualquier compromiso internacional, y Feijóo respondió que no tiene «ningún acuerdo en política exterior» con él.",
-    "Los demás partidos se dividen. El BNG no acudirá porque no quiere facilitar lo que llama un «lavado de imagen» del PP; ERC tampoco irá, por el veto a Bildu, según EFE; Coalición Canaria dice que su voto no está decidido. El PSOE, según EFE, ve «increíble» que Feijóo vaya a la investidura sin un pacto cerrado con Vox."
+    "La tregua de 48 horas que Rusia y Ucrania pactaron para Año Nuevo, con mediación de Trump, termina este sábado 2 de enero, y ningún acuerdo obliga a mantenerla. Durante la pausa, cada parte acusó a la otra de incumplirla. Aquí las cifras no coinciden: la revista india Open cita 420 violaciones denunciadas por el Ministerio de Defensa ruso, mientras que EFE recoge que Rusia habla de más de 4.000; la diferencia puede deberse a recuentos de momentos distintos. El Mando de EE. UU. en Europa, que ayuda a vigilar la tregua, vio algo de actividad en el frente pero ningún ataque de largo alcance, según Reuters.",
+    "La pausa vino acompañada de canjes. El 30 y el 31 de diciembre cada bando entregó 350 prisioneros al día, 1.400 personas en total, con mediación de Emiratos y EE. UU. Sumados a los de mediados de mes, en diciembre volvieron a casa 1.702 prisioneros de cada lado, el mayor programa de canjes desde la invasión a gran escala, según la revista. El negociador ucraniano David Arajamia dice que se discute otro intercambio de 500 por bando hacia el 7 de enero.",
+    "Lo que no hay es un acuerdo de paz. Lavrov dijo a TASS hacia el 28 de diciembre que Moscú no aceptará un alto el fuego indefinido, y el Kremlin habla de otra ronda de conversaciones en Abu Dabi en enero, sin fecha. Tras hablar con Putin el 30 de diciembre, Trump se mostró optimista; sus enviados Steve Witkoff y Jared Kushner trabajan en un acuerdo más amplio."
    ],
-   "contexto": "El PP ganó las elecciones generales y el Rey propuso a Feijóo como candidato el 29 de diciembre. Para ser investido en primera votación necesita mayoría absoluta, 176 diputados.",
-   "importa": "Si Vox entra en el Gobierno, condicionará desde presupuestos hasta política exterior; si apoya desde fuera, el Gobierno será más frágil. Lo que se pacte decidirá impuestos, gasto y leyes de los próximos años.",
+   "contexto": "Rusia invadió Ucrania en febrero de 2022. Este invierno se han pactado tres pausas cortas: Navidad, Año Nuevo y la Navidad ortodoxa. Al terminar la de Navidad, Rusia atacó una central de Kiev.",
+   "importa": "Las treguas cortas y los canjes muestran que hay canales abiertos, pero no cambian el frente. Si se reanudan los ataques a centrales, Ucrania volverá a sufrir cortes de luz en pleno invierno.",
    "hilo": {
-    "cambio": "Feijóo fija su ronda de contactos y Vox pide una vicepresidencia.",
+    "cambio": "La tregua termina sin prórroga; el canje de fin de año suma 1.400 prisioneros.",
     "linea": [
      {
-      "cuando": "28 dic",
-      "texto": "El Rey recibe a los primeros partidos."
+      "cuando": "Feb 2022",
+      "texto": "Rusia invade Ucrania."
      },
      {
-      "cuando": "28 dic",
-      "texto": "El Rey recibe a los partidos pequeños."
+      "cuando": "24–25 dic",
+      "texto": "Tregua de 48 horas por Navidad."
      },
      {
-      "cuando": "29 dic",
-      "texto": "El Rey propone a Feijóo; la investidura será el 12 y el 13 de enero."
-     },
-     {
-      "cuando": "30 dic",
-      "texto": "Vox no aclara si entrará en el Gobierno; el PP ya ha pasado su plazo para el programa."
+      "cuando": "26 dic",
+      "texto": "Rusia ataca una central de Kiev al acabar la tregua."
      },
      {
       "cuando": "30–31 dic",
-      "texto": "Feijóo anuncia una ronda de contactos desde el 7 de enero; Vox pide una vicepresidencia."
-     }
-    ],
-    "proximo": [
-     {
-      "cuando": "7 ene",
-      "texto": "Empieza la ronda de contactos de Feijóo."
-     },
-     {
-      "cuando": "12–13 ene",
-      "texto": "Debate y votación de investidura."
-     }
-    ]
-   },
-   "fuentes": [
-    {
-     "medio": "elDiario.es",
-     "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
-     "tipo": "artículo original"
-    },
-    {
-     "medio": "EFE (en Infobae)",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
-     "tipo": "agencia, texto original"
-    }
-   ],
-   "contraste": "Dos orígenes distintos, elDiario.es y EFE; la exigencia de Vox de una vicepresidencia la cuenta solo elDiario.es y Vox no la ha confirmado en las fuentes leídas.",
-   "dudas": "la petición de Vox de una vicepresidencia no está confirmada por el partido.",
-   "concepto": "El jugador decisivo",
-   "aprende": "En una votación, el jugador decisivo es el que, con sus votos, convierte una minoría en mayoría. Aunque tenga pocos escaños, su poder de negociación es enorme, porque sin él no hay acuerdo. Los politólogos lo miden con índices como el de Shapley-Shubik. Por ejemplo, en una comunidad de vecinos donde dos grandes propietarios empatan, el dueño de un solo piso puede decidir la obra y pedir algo a cambio.",
-   "formula": "",
-   "min": 2
-  },
-  {
-   "id": "espana-2027",
-   "cat": "España",
-   "kicker": "Lo que cambia desde hoy",
-   "titulo": "Las pensiones suben un 3,5 % y el salario mínimo queda en 1.286 euros en 14 pagas desde hoy",
-   "entradilla": "Enero trae también más cotización para el fondo de pensiones, un abono de Cercanías a 20 euros y menos descuento en la gasolina. La luz sube por segundo año, según EFE.",
-   "fuente": "Estrella Digital (recoge el BOE)",
-   "url": "https://www.estrelladigital.es/economia/1-enero-2027-cambios-economicos/20261226190041455711.html",
-   "claves": [
-    "Las pensiones contributivas suben un 3,5 %: una de 1.000 euros pasa a 1.035.",
-    "El salario mínimo sube a 1.286 euros brutos en 14 pagas y no pagará IRPF gracias a una deducción.",
-    "El descuento fiscal a la gasolina baja a 15 céntimos por litro; el del diésel sigue en 20."
-   ],
-   "cuerpo": [
-    "El año empieza con varios cambios en el bolsillo. Las pensiones contributivas suben un 3,5 %, de modo que una de 1.000 euros al mes pasa a 1.035 y una de 2.000, a 2.070; la máxima inicial queda en 3.481 euros al mes y las no contributivas, en 717,50 euros en 14 pagas. El salario mínimo sube 65 euros por paga, hasta 1.286 euros brutos en 14 pagas, 18.004 euros al año, y una deducción en el IRPF evita que quien lo cobra pague ese impuesto.",
-    "Sube también el mecanismo de equidad intergeneracional, una cotización extra para reforzar la hucha de las pensiones: pasa del 0,9 % al 1 % del sueldo, del que la empresa paga el 0,83 % y el trabajador el 0,17 %. Con una base de 2.000 euros, el trabajador pagará 3,40 euros al mes en lugar de 3. Los empleados públicos podrán subir hasta un 4,5 %. El abono mensual de Cercanías y Rodalies cuesta 20 euros, y 10 para los nacidos entre 2001 y 2012.",
-    "En energía, el descuento fiscal a la gasolina baja a 15 céntimos por litro y el del diésel se mantiene en 20, según EFE, que añade que la factura de la luz anual sube por segundo año seguido por la energía más cara. Los descuentos del bono social eléctrico, del 42,5 % y el 57,5 %, se han prorrogado hasta el 31 de enero, pendientes de que el Congreso convalide el decreto."
-   ],
-   "contexto": "Las pensiones se actualizan cada enero con la inflación media de los doce meses anteriores, según la reforma de 2021. El adelanto de diciembre situó el IPC en el 3,5 %.",
-   "importa": "Si la inflación sigue en torno al 3,5 %, los pensionistas mantienen su poder de compra, pero no lo mejoran. Quien cobra el mínimo nota una subida más clara, y todos los asalariados pagarán algo más de cotización.",
-   "hilo": {
-    "linea": [
-     {
-      "cuando": "Diciembre",
-      "texto": "El Gobierno aprueba por decreto la subida de pensiones, el SMI y las ayudas."
+      "texto": "Canje de 350 por bando cada día y comienza la tregua de Año Nuevo."
      },
      {
       "cuando": "1 ene",
-      "texto": "Entran en vigor la subida del 3,5 % de las pensiones y el SMI de 1.286 euros."
+      "texto": "Cada parte acusa a la otra de miles de violaciones; la tregua parece aguantar."
+     },
+     {
+      "cuando": "2 ene",
+      "texto": "Termina la tregua sin acuerdo para prolongarla."
      }
     ],
     "proximo": [
      {
-      "cuando": "31 ene",
-      "texto": "Caducan los descuentos del bono social si no se convalida el decreto."
+      "cuando": "6–8 ene",
+      "texto": "Tregua por la Navidad ortodoxa."
+     },
+     {
+      "cuando": "7 ene",
+      "texto": "Posible canje de 500 prisioneros por bando."
      }
     ]
    },
    "fuentes": [
     {
-     "medio": "Estrella Digital",
-     "url": "https://www.estrelladigital.es/economia/1-enero-2027-cambios-economicos/20261226190041455711.html",
-     "tipo": "recoge el BOE"
+     "medio": "Open Magazine",
+     "url": "https://openthemagazine.com/world/russia-ukraine-war-1400-prisoners-swapped-as-new-year-2027-truce-frays-why-no-peace-deal",
+     "tipo": "recoge a AFP, Reuters y TASS"
     },
     {
      "medio": "EFE (en Infobae)",
-     "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-jueves-31-de-diciembre-de-2026-1330-horas/",
+     "url": "https://www.infobae.com/america/agencias/2027/01/01/temas-del-dia-de-efe-internacional-del-viernes-1-de-enero-1200-gmt/",
      "tipo": "agencia, texto original"
     }
    ],
-   "contraste": "Dos orígenes: Estrella Digital, que resume los decretos del BOE, y EFE; para cifras exactas conviene consultar el BOE.",
-   "dudas": "la prórroga de los descuentos de la luz depende de que el Congreso convalide el decreto.",
-   "concepto": "La indexación",
-   "aprende": "Indexar una cantidad es ligarla a un índice para que suba con él. Las pensiones en España se indexan a la inflación: si los precios suben un 3,5 %, la pensión también. Así se protege el poder de compra, pero el gasto público crece solo cuando hay inflación. Por ejemplo, un alquiler ligado al IPC sube cada año lo mismo que los precios, ni más ni menos.",
-   "formula": "Pensión nueva = pensión anterior × (1 + inflación media)",
-   "grafico": {
-    "tipo": "interactivo",
-    "modelo": "inflacion",
-    "titulo": "Sin subidas, una inflación del 3,5 % se come un tercio del poder de compra en once años",
-    "valores": {
-     "inf": 3.5,
-     "anos": 10,
-     "int": 0
+   "contraste": "Dos orígenes distintos (Open, que cita a Reuters y AFP, y EFE); las cifras de violaciones son de las partes en guerra y no coinciden entre sí.",
+   "dudas": "no está confirmado el canje del 7 de enero ni la fecha de nuevas conversaciones.",
+   "concepto": "El juego repetido",
+   "aprende": "En teoría de juegos, un juego repetido es una situación en la que los mismos rivales se encuentran una y otra vez. Cuando hay nuevas rondas por delante, engañar hoy sale más caro, porque el otro puede castigarte mañana. Eso ayuda a que se cumplan pactos pequeños, como los canjes, aunque no haya confianza. Por ejemplo, dos vecinos enfrentados pueden seguir recogiéndose el correo si saben que se necesitarán el próximo verano. Los canjes repetidos de diciembre funcionan así: cumplir uno facilita el siguiente.",
+   "formula": "",
+   "min": 3
+  },
+  {
+   "id": "aranceles-canada",
+   "cat": "EE. UU.",
+   "kicker": "Aranceles",
+   "titulo": "Canadá llama «totalmente injustificado» el arancel del 35 % a sus coches y amenaza con represalias",
+   "entradilla": "El primer ministro Mark Carney dice que la subida viola el tratado comercial de Norteamérica. Trump cree que «probablemente» habrá acuerdo con Canadá.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/canada-rechazo-los-aranceles-anunciados-por-trump-y-analiza-represalias/",
+   "claves": [
+    "El arancel a coches, camiones y piezas de Canadá pasa del 25 % al 35 %.",
+    "Entra en vigor una semana después de publicarse en el diario oficial de EE. UU.",
+    "Quien empiece a fabricar más en EE. UU. antes de finales de 2027 pagará solo un 10 %."
+   ],
+   "cuerpo": [
+    "Trump firmó el 31 de diciembre dos órdenes sobre los coches canadienses. La primera sube del 25 % al 35 % el arancel a automóviles, camiones y piezas de Canadá, y entrará en vigor una semana después de publicarse en el diario oficial. En los vehículos que cumplen el T-MEC, el tratado comercial entre EE. UU., México y Canadá, el impuesto solo se aplica a la parte que no se ha fabricado en EE. UU. La segunda orden deja el arancel en el 10 % para los fabricantes que empiecen antes de finales de 2027 los trámites para abrir o ampliar fábricas en EE. UU.",
+    "Mark Carney respondió el 1 de enero en redes sociales que las medidas «están totalmente injustificadas» y violan el T-MEC, y avisó de que Canadá no dudará en proteger a sus trabajadores. No detalló qué represalias prepara. Carney sostiene que la industria del automóvil emplea a 125.000 personas en Canadá, 800.000 en México y un millón en EE. UU., y que la subida dañará a todo el sector norteamericano. Canadá ya cobra desde abril de 2025 un 25 % a los vehículos estadounidenses, salvo a las piezas canadienses y mexicanas.",
+    "Trump dijo que «Canadá se ha aprovechado de Estados Unidos durante muchísimos años», pero también que «probablemente» llegarán a un acuerdo. Carney, por su parte, insistió en que seguirá buscando otros clientes para depender menos de su vecino. La nota no recoge la opinión de fabricantes ni sindicatos."
+   ],
+   "contexto": "Los coches de Norteamérica cruzan la frontera varias veces antes de terminarse: una pieza puede hacerse en Ontario, montarse en Míchigan y acabar en México. Esa integración viene del Pacto del Automóvil de 1965 y del libre comercio posterior.",
+   "importa": "Un arancel del 35 % encarece producir en Canadá para vender en EE. UU. y puede subir el precio de los coches allí. Si Canadá responde, la guerra comercial se extiende justo cuando el petróleo vuelve a encarecerse.",
+   "hilo": {
+    "cambio": "Carney rechaza el arancel y promete responder; Trump confía en un acuerdo.",
+    "linea": [
+     {
+      "cuando": "Abril 2025",
+      "texto": "EE. UU. empieza a cobrar un 25 % a los coches extranjeros y Canadá responde con otro 25 %."
+     },
+     {
+      "cuando": "Agosto 2026",
+      "texto": "Trump amenaza con subir el arancel a Canadá hasta el 50 %."
+     },
+     {
+      "cuando": "31 dic",
+      "texto": "Trump firma la subida al 35 % y un arancel reducido para quien fabrique en EE. UU."
+     },
+     {
+      "cuando": "1 ene",
+      "texto": "Carney la llama «totalmente injustificada» y anuncia represalias."
+     }
+    ],
+    "proximo": [
+     {
+      "cuando": "Sin fecha",
+      "texto": "Publicación en el diario oficial; el arancel rige una semana después."
+     }
+    ]
+   },
+   "fuentes": [
+    {
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/america/mundo/2027/01/01/canada-rechazo-los-aranceles-anunciados-por-trump-y-analiza-represalias/",
+     "tipo": "artículo original"
     },
-    "prueba": "con una inflación del 3,5 %, mira cuánto vale la pensión dentro de 10 años si no sube nada; luego pon el interés también en 3,5 y comprueba que el poder de compra se mantiene, como con la indexación.",
-    "nota": "Cálculo del poder de compra con inflación constante. Ejemplo ilustrativo."
+    {
+     "medio": "La Opinión",
+     "url": "https://laopinion.com/2027/01/01/canada-amenaza-con-represalias-contra-trump-por-el-arancel-del-35-a-sus-automoviles/",
+     "tipo": "artículo original"
+    }
+   ],
+   "contraste": "Un artículo leído a fondo, basado en las declaraciones de los dos Gobiernos, partes interesadas; las cifras de empleo son de Carney.",
+   "dudas": "no se conocen las represalias concretas de Canadá ni la fecha exacta en que empezará a cobrarse el arancel.",
+   "sesgo": "Bajista",
+   "lectura": "Un arancel más alto encarece a los fabricantes con fábricas en Canadá, como General Motors, Ford y Stellantis.",
+   "activos": "General Motors, Ford, Stellantis, dólar canadiense",
+   "horizonte": "Semanas",
+   "riesgo": "Que haya acuerdo antes de que entre en vigor, como Trump da a entender.",
+   "concepto": "El comercio intraindustria",
+   "aprende": "El comercio intraindustria es el que hacen dos países vendiéndose cosas del mismo sector, como coches y piezas de coche. No se explica porque uno sea mejor en algo, sino porque cada fábrica se especializa en unas piezas o modelos y así produce más barato. El problema es que, cuando las piezas cruzan la frontera varias veces, un arancel se cobra más de una vez y encarece mucho el producto final. Por ejemplo, un motor hecho en Canadá para un coche montado en EE. UU. paga al entrar, aunque el coche sea «estadounidense». Por eso los aranceles dentro de una cadena integrada hacen más daño de lo que parece.",
+   "formula": "",
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Donde más empleo del automóvil hay es en EE. UU., según Carney",
+    "barras": [
+     {
+      "nombre": "EE. UU.",
+      "valor": 1000000,
+      "texto": "1.000.000",
+      "destaca": true
+     },
+     {
+      "nombre": "México",
+      "valor": 800000,
+      "texto": "800.000"
+     },
+     {
+      "nombre": "Canadá",
+      "valor": 125000,
+      "texto": "125.000"
+     }
+    ],
+    "nota": "Cifras de empleo en la industria del automóvil citadas por el primer ministro canadiense, Mark Carney, el 1 de enero de 2027 (Infobae)."
    },
    "min": 3
   },
   {
-   "id": "kast-balance",
-   "cat": "Chile",
-   "kicker": "Gobierno de Kast",
-   "titulo": "Kast promete que 2027 será «el año del crecimiento y del empleo» tras un año de recesión y con su aprobación entre el 15 % y el 21 %",
-   "entradilla": "En su última cadena nacional de 2026 destacó la bajada de la delincuencia. EFE recuerda que el Banco Central prevé que la economía caiga un 0,5 % este año.",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/presidente-kast-en-su-ultima-cadena-nacional-de-2026-el-2027-sera-el-ano-del-crecimiento-y-empleo.shtml",
+   "id": "repartidores",
+   "cat": "España",
+   "kicker": "Huelga",
+   "titulo": "Los repartidores de Glovo, Uber Eats y Just Eat vuelven a parar en Año Nuevo y CCOO denuncia represalias",
+   "entradilla": "La segunda huelga estatal, tras la de Navidad, duró desde la medianoche del 1 de enero hasta las 9:00 de hoy. El sindicato dice que tuvo un seguimiento amplio; las empresas no han dado su versión en la prensa leída.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/espana/2027/01/01/los-repartidores-retoman-la-huelga-en-ano-nuevo-y-denuncian-represalias-de-las-empresas-tras-un-paro-historico-el-25-de-diciembre/",
    "claves": [
-    "Kast dice que los homicidios bajarán este año de 1.000 tras cuatro años por encima y que los ingresos irregulares por el norte caen un 85 %.",
-    "El Banco Central estima que el PIB de Chile caerá un 0,5 % en 2026, sobre todo por la minería.",
-    "Su aprobación está entre el 15 % y el 21 % en los últimos sondeos, según EFE."
+    "Convoca CCOO y la apoya CGT; afecta a Glovo, Uber Eats, Just Eat y sus subcontratas.",
+    "Piden cobrar todo el recorrido a 0,26 euros por kilómetro y pluses por noche, lluvia o peligro.",
+    "CCOO dice que hubo sanciones a quienes pararon el 25 de diciembre y anuncia acciones judiciales."
    ],
    "cuerpo": [
-    "El presidente José Antonio Kast hizo la noche del 31 de diciembre su último discurso en cadena nacional del año. Repasó sus nueve meses de mandato y aseguró que «el año 2027 será el año del crecimiento y del empleo», aunque, según BioBioChile, no detalló cómo. Sus datos preliminares de seguridad: tras cuatro años seguidos con más de 1.000 homicidios, este año la cifra bajará de ese nivel; caen los robos violentos y las encerronas, y los ingresos irregulares por la frontera norte se han reducido cerca de un 85 %. Recordó también los incendios en Ñuble y Biobío y los temporales y aluviones del año.",
-    "El balance económico es peor. Según EFE, el Banco Central prevé que el PIB caiga un 0,5 % en 2026, sobre todo por la minería, y la CEPAL cree que Chile será la única gran economía latinoamericana que se contraiga. El derrame de la mina Los Bronces en el río Mapocho es, según EFE, la peor crisis ambiental de la capital en dos décadas. La aprobación de Kast está entre el 15 % y el 21 % y la desaprobación supera el 70 %; los analistas sitúan el punto de inflexión en la subida de los combustibles de marzo. A todo ello se suma desde hoy el arancel de EE. UU. al cobre refinado."
+    "Decenas de miles de repartidores de comida a domicilio estaban llamados a parar desde las 00:00 del 1 de enero hasta las 9:00 del 2. Es la segunda huelga estatal en una semana, tras la del 25 de diciembre, que los sindicatos calificaron de «histórica». La convoca CCOO, con el apoyo de CGT, y afecta a Glovo, Uber Eats, Just Eat y las empresas que subcontratan. Según CCOO, el seguimiento fue amplio y hubo menos actividad en varias ciudades; no ha dado porcentajes y las empresas no han ofrecido su valoración en las informaciones leídas.",
+    "Las demandas son concretas: cobrar todo el recorrido, desde que se asigna el pedido hasta la entrega, a 0,26 euros por kilómetro; pluses por trabajar de noche, con mal tiempo, con efectivo o en edificios sin ascensor; que se les pague el móvil, los datos y el vehículo; claridad sobre las propinas y sobre cómo decide el algoritmo, y el fin de las penalizaciones que consideran arbitrarias. CCOO afirma que algunas compañías sancionaron o bajaron la puntuación a quienes secundaron el paro de Navidad, exige que lo retiren y anuncia que irá a los tribunales si se repite.",
+    "La llamada Ley Rider, de 2021, presume que los repartidores de plataformas son asalariados y no autónomos. Los sindicatos sostienen que no resolvió los sueldos ni los gastos, y que parte del sector sigue bajo un convenio de mensajería que consideran desfasado."
    ],
-   "contexto": "Kast llegó a La Moneda en marzo de 2026 con un programa centrado en la seguridad. Ha hecho cuatro cambios de gabinete y aprobó en agosto una gran reforma tributaria con incentivos a la inversión.",
-   "importa": "Con la economía en recesión, el paro cerca del 10 % y el cobre bajo presión por el arancel, la promesa de crecimiento será la vara con la que se medirá al Gobierno en 2027.",
+   "contexto": "El reparto a domicilio creció con la pandemia. España fue pionera en Europa al obligar a contratar a los repartidores, pero muchas plataformas trabajan con subcontratas y flotas.",
+   "importa": "Si la huelga se repite, pedir comida puede tardar más o costar más. Y lo que se decida sobre el algoritmo y las penalizaciones marcará cómo se trabaja con otras aplicaciones.",
    "hilo": {
     "linea": [
      {
-      "cuando": "Marzo",
-      "texto": "Kast asume y sube los combustibles; su aprobación empieza a caer."
+      "cuando": "2021",
+      "texto": "La Ley Rider presume asalariados a los repartidores de plataformas."
      },
      {
-      "cuando": "Agosto",
-      "texto": "Se aprueba la reforma tributaria."
+      "cuando": "25 dic",
+      "texto": "Primera huelga estatal de repartidores, en Navidad."
      },
      {
-      "cuando": "31 dic",
-      "texto": "Última cadena nacional del año: promete crecimiento y empleo para 2027."
+      "cuando": "1–2 ene",
+      "texto": "Segunda huelga, de 33 horas; CCOO denuncia represalias."
      }
     ],
     "proximo": []
    },
    "fuentes": [
     {
-     "medio": "BioBioChile",
-     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/presidente-kast-en-su-ultima-cadena-nacional-de-2026-el-2027-sera-el-ano-del-crecimiento-y-empleo.shtml",
+     "medio": "Infobae",
+     "url": "https://www.infobae.com/espana/2027/01/01/los-repartidores-retoman-la-huelga-en-ano-nuevo-y-denuncian-represalias-de-las-empresas-tras-un-paro-historico-el-25-de-diciembre/",
      "tipo": "artículo original"
     },
     {
-     "medio": "EFE (en Infobae)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/31/kast-despide-el-ano-acorralado-por-una-economia-en-recesion-y-la-crisis-del-rio-mapocho/",
-     "tipo": "agencia, texto original"
+     "medio": "Infobae (agencias)",
+     "url": "https://www.infobae.com/espana/agencias/2027/01/01/la-huelga-de-repartidores-a-domicilio-de-este-viernes-tiene-amplio-seguimiento-segun-ccoo/",
+     "tipo": "recoge a CCOO"
     }
    ],
-   "contraste": "Dos orígenes distintos, BioBioChile y EFE; las cifras de seguridad son del propio Gobierno y son preliminares.",
-   "dudas": "las cifras de seguridad son preliminares y las da el Gobierno.",
-   "concepto": "La recesión",
-   "aprende": "Se habla de recesión cuando la producción de un país, el PIB, se reduce durante un tiempo. Una regla práctica es dos trimestres seguidos de caída, aunque muchos economistas miran también el empleo y el consumo. En una recesión las empresas venden menos, contratan menos y suben las quiebras. Por ejemplo, si una región minera produce menos cobre, caen también las ventas de sus tiendas y restaurantes.",
+   "contraste": "Las dos informaciones recogen sobre todo la versión de CCOO, parte interesada; falta la de las empresas y la del Ministerio de Trabajo.",
+   "dudas": "no hay cifras independientes del seguimiento ni de las sanciones denunciadas.",
+   "concepto": "El monopsonio",
+   "aprende": "Un monopsonio es un mercado con un solo comprador, o muy pocos, frente a muchos vendedores. En el trabajo pasa cuando unas pocas empresas contratan a casi todos los trabajadores de un oficio: pueden pagar menos de lo que pagarían con más competencia, porque el trabajador tiene pocas alternativas. Por ejemplo, si en una ciudad solo tres aplicaciones reparten comida, un repartidor no tiene dónde ir si todas bajan la tarifa por kilómetro. Los sindicatos y los convenios intentan equilibrar ese poder negociando en bloque.",
    "formula": "",
    "min": 3
   },
   {
-   "id": "honduras-luz",
-   "cat": "Honduras",
-   "kicker": "Tarifa eléctrica",
-   "titulo": "La luz sube un 15 % en Honduras desde hoy, pero el Gobierno pagará el aumento a los hogares que gastan hasta 500 kWh al mes",
-   "entradilla": "El subsidio, de más de 1.780 millones de lempiras, cubre de enero a marzo. Los pequeños comercios tendrán descuentos en la factura.",
-   "fuente": "La Prensa",
-   "url": "https://www.laprensa.hn/honduras/gobierno-destinara-millones-subsidiar-tarifas-electricas-2027-DG33060605",
+   "id": "pakistan",
+   "cat": "Internacional",
+   "kicker": "Pakistán",
+   "titulo": "El Ejército de Pakistán dice que 23 soldados y 45 milicianos murieron en tres días de combates junto a Afganistán",
+   "entradilla": "Los ataques fueron en Baluchistán y Jaiber Pastunjuá. Un centro de estudios calcula que la violencia subió un 11 % en 2026, el año más sangriento en más de una década.",
+   "fuente": "PTI (en The Hans India)",
+   "url": "https://www.thehansindia.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army-1158028",
    "claves": [
-    "La CREE anunció una subida de alrededor del 15 % para los abonados de la ENEE.",
-    "Los hogares que consumen hasta 500 kWh al mes no pagarán el aumento entre enero y marzo.",
-    "Unos 325.000 hogares que gastan hasta 150 kWh siguen con la energía gratis."
+    "Dieciocho soldados murieron en Baluchistán, atacados incluso con drones armados.",
+    "Otros cinco, entre ellos oficiales, murieron en Waziristán del Sur.",
+    "La violencia subió un 11 % en 2026, según el centro CRSS."
    ],
    "cuerpo": [
-    "La Comisión Reguladora de Energía Eléctrica (CREE) ha anunciado una subida de alrededor del 15 % en la tarifa para los abonados de la Empresa Nacional de Energía Eléctrica (ENEE) desde el 1 de enero, y de un 14 % en la isla de Utila. La Secretaría de Energía destinará más de 1.780 millones de lempiras a amortiguarla entre el 1 de enero y el 31 de marzo: 1.453 millones para que los hogares que consumen hasta 500 kWh al mes no paguen el incremento y unos 317 millones para mantener gratis la luz de unos 325.000 hogares que gastan hasta 150 kWh.",
-    "Los pequeños y medianos comercios en baja tensión con consumos de hasta 1.000 kWh recibirán descuentos directos, y los de 1.000 a 3.000 kWh, un descuento parcial. En Utila, el Estado cubrirá el 90 % de la subida acumulada. Mientras, el dólar cerró el año a 26,97 lempiras a la venta en el Banco Central de Honduras, casi sin cambios respecto al día anterior."
+    "El servicio de prensa del Ejército paquistaní informó el 31 de diciembre de que al menos 23 militares murieron en unas 72 horas de combates. Dieciocho cayeron en el distrito de Noshki, en Baluchistán, donde milicianos baluches atacaron un puesto de seguridad y después otro en la frontera afgana con drones armados. Otros cinco murieron en Jaiber Pastunjuá, cinco de ellos oficiales en Waziristán del Sur, según el parte. El Ejército asegura haber matado a 45 milicianos y no nombra a ningún grupo concreto.",
+    "Según el Centro de Investigación y Estudios de Seguridad (CRSS), citado por la agencia india PTI, los incidentes violentos pasaron de 3.417 en 2025 a 3.801 en 2026. La agencia recuerda que la violencia en las dos provincias fronterizas ha crecido desde que los talibanes volvieron al poder en Afganistán en 2021."
    ],
-   "contexto": "Honduras genera buena parte de su electricidad con combustibles importados, así que la tarifa sigue al petróleo. La CREE la revisa cada trimestre.",
-   "importa": "Para la mayoría de los hogares la factura no cambia hasta marzo, pero el subsidio cuesta dinero público. Las empresas y los grandes consumidores sí notarán la subida.",
-   "hilo": {
-    "linea": [
-     {
-      "cuando": "31 dic",
-      "texto": "La CREE sube la tarifa un 15 % y el Gobierno anuncia el subsidio."
-     }
-    ],
-    "proximo": [
-     {
-      "cuando": "31 mar",
-      "texto": "Termina el subsidio y toca la siguiente revisión trimestral."
-     }
-    ]
-   },
+   "contexto": "Pakistán se enfrenta a dos insurgencias distintas: la separatista baluche, en el suroeste, y la de los talibanes paquistaníes, en el noroeste. Islamabad acusa a menudo a Kabul de dar refugio a los milicianos, algo que los talibanes afganos niegan.",
+   "importa": "Pakistán es un país nuclear de más de 240 millones de habitantes junto a Afganistán, Irán e India. Su inestabilidad afecta a las rutas de comercio de la región y a los proyectos de China en Baluchistán.",
    "fuentes": [
     {
-     "medio": "La Prensa",
-     "url": "https://www.laprensa.hn/honduras/gobierno-destinara-millones-subsidiar-tarifas-electricas-2027-DG33060605",
+     "medio": "PTI (en The Hans India)",
+     "url": "https://www.thehansindia.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army-1158028",
+     "tipo": "agencia, texto original"
+    }
+   ],
+   "contraste": "Un solo origen, el parte del Ejército paquistaní recogido por una agencia india; las cifras no están verificadas de forma independiente.",
+   "dudas": "no se sabe qué grupos participaron ni cuántos civiles pudieron morir.",
+   "concepto": "El coste de la inseguridad",
+   "aprende": "La inseguridad tiene un coste económico aunque no se vea en una factura. Las empresas invierten menos donde temen ataques, los seguros y el transporte se encarecen y el Estado gasta en defensa lo que podría ir a escuelas. Por ejemplo, un puerto en una zona insegura necesita escoltas y seguros caros, y eso resta competitividad frente a otro puerto tranquilo. Por eso las regiones en conflicto suelen crecer menos aunque tengan recursos.",
+   "formula": "",
+   "min": 2
+  },
+  {
+   "id": "corea",
+   "cat": "Economía",
+   "kicker": "Comercio",
+   "titulo": "Corea del Sur supera por primera vez el billón de dólares en exportaciones en un año",
+   "entradilla": "Es el cuarto país que lo logra, tras EE. UU., China y Alemania, según EFE.",
+   "fuente": "EFE (en Infobae)",
+   "url": "https://www.infobae.com/america/agencias/2027/01/01/temas-del-dia-de-efe-internacional-del-viernes-1-de-enero-1200-gmt/",
+   "claves": [
+    "Las exportaciones surcoreanas pasaron del billón de dólares en 2026.",
+    "Solo EE. UU., China y Alemania lo habían conseguido antes.",
+    "Un billón, en español, es un millón de millones: 1.000.000.000.000."
+   ],
+   "cuerpo": [
+    "Corea del Sur cerró 2026 con más de un billón de dólares en exportaciones, un millón de millones, y se convierte en el cuarto país del mundo que supera esa cifra en un año, tras EE. UU., China y Alemania, según recoge la agencia EFE. Es un hito para un país de unos 50 millones de habitantes que en los años sesenta era de los más pobres de Asia.",
+    "El dato llega en un momento de aranceles y guerras comerciales, y muestra cuánto depende la economía surcoreana de vender fuera. La información de EFE no detalla qué productos explican el récord; el país es uno de los grandes fabricantes mundiales de chips, coches, barcos y pantallas."
+   ],
+   "contexto": "Corea del Sur creció durante décadas apostando por la exportación y por grandes grupos industriales. Hoy compite de tú a tú con Japón, China y Taiwán en tecnología.",
+   "importa": "Cuando un país vende tanto fuera, lo que pase con los aranceles de EE. UU. o la demanda de China le afecta mucho. También recuerda que exportar sigue siendo una vía para que un país pobre se haga rico.",
+   "fuentes": [
+    {
+     "medio": "EFE (en Infobae)",
+     "url": "https://www.infobae.com/america/agencias/2027/01/01/temas-del-dia-de-efe-internacional-del-viernes-1-de-enero-1200-gmt/",
+     "tipo": "agencia, texto original"
+    }
+   ],
+   "contraste": "Un solo origen, un resumen de la agencia EFE; falta la cifra exacta del Ministerio de Comercio surcoreano.",
+   "dudas": "no se ha publicado aquí la cifra exacta ni el reparto por productos.",
+   "concepto": "El grado de apertura",
+   "aprende": "El grado de apertura mide cuánto comercia un país con el exterior en relación con el tamaño de su economía. Se suele calcular sumando exportaciones e importaciones y dividiendo entre el PIB. Un país muy abierto aprovecha mercados enormes, pero también sufre más cuando sus clientes frenan o ponen aranceles. Por ejemplo, un país que vende fuera la mitad de lo que produce nota enseguida una crisis en China; uno que casi no exporta apenas se entera.",
+   "formula": "Apertura = (exportaciones + importaciones) ÷ PIB",
+   "min": 2
+  },
+  {
+   "id": "cachemira",
+   "cat": "Internacional",
+   "kicker": "India",
+   "titulo": "Un alud sepulta una aldea de la Cachemira administrada por India y deja más de 65 muertos",
+   "entradilla": "Los militares llegaron a la aldea de Gund Gul Sheikh tras caminar toda la noche sobre la nieve, según EFE.",
+   "fuente": "EFE (en Infobae)",
+   "url": "https://www.infobae.com/america/agencias/2027/01/01/temas-del-dia-de-efe-internacional-del-viernes-1-de-enero-1200-gmt/",
+   "claves": [
+    "Más de 65 muertos en un alud en Cachemira, según EFE.",
+    "Los equipos de rescate tuvieron que llegar a pie por la nieve.",
+    "La región es de alta montaña y está dividida entre India y Pakistán."
+   ],
+   "cuerpo": [
+    "Un alud de nieve arrasó la aldea de Gund Gul Sheikh, en la parte de Cachemira administrada por India, y causó más de 65 muertos, según la agencia EFE. Los militares enviados al rescate llegaron tras caminar toda la noche sobre la nieve, porque los caminos estaban cortados.",
+    "La agencia no detalla cuántas personas siguen desaparecidas ni si el balance puede subir. Cachemira es una región del Himalaya, reclamada por India y Pakistán, donde los inviernos dejan muchas aldeas aisladas durante semanas."
+   ],
+   "contexto": "Los aludes son frecuentes en las montañas de Cachemira en invierno, pero rara vez causan tantas muertes de una vez. India y Pakistán se disputan la región desde 1947.",
+   "importa": "Es una de las peores catástrofes naturales del invierno en Asia y muestra lo vulnerables que son los pueblos de montaña aislados.",
+   "fuentes": [
+    {
+     "medio": "EFE (en Infobae)",
+     "url": "https://www.infobae.com/america/agencias/2027/01/01/temas-del-dia-de-efe-internacional-del-viernes-1-de-enero-1200-gmt/",
+     "tipo": "agencia, texto original"
+    }
+   ],
+   "contraste": "Un solo origen, un resumen de la agencia EFE; falta el balance oficial de las autoridades indias.",
+   "dudas": "el número de víctimas puede cambiar.",
+   "concepto": "El valor de la prevención",
+   "aprende": "Prevenir suele costar mucho menos que reparar, pero se invierte poco porque el beneficio no se ve: es la catástrofe que no ocurre. Los economistas lo comparan calculando el daño esperado, que es el daño posible multiplicado por su probabilidad. Por ejemplo, un sistema de alerta de aludes que cuesta poco puede ahorrar muchas vidas si la zona sufre un alud grave cada pocos años. Por eso los países con montañas o costas peligrosas invierten en alertas, barreras y planes de evacuación.",
+   "formula": "Daño esperado = probabilidad × daño",
+   "min": 2
+  },
+  {
+   "id": "chile-luz",
+   "cat": "Chile",
+   "kicker": "Chile",
+   "titulo": "Las cuentas de la luz bajan de media un 4,4 % en Chile desde enero, pero suben en tres regiones del sur",
+   "entradilla": "La rebaja va desde el 11 % en Antofagasta hasta el 2,4 % en Aysén; en Los Ríos, Los Lagos y Magallanes la factura sube.",
+   "fuente": "Meganoticias",
+   "url": "https://www.meganoticias.cl/nacional/538618-que-regiones-tendran-mayores-rebajas-cuenta-de-la-luz-a-partir-de-enero-13-12-2026.html",
+   "claves": [
+    "Rebaja media del 4,4 % desde el 1 de enero, según la ministra de Energía, Ximena Rincón.",
+    "Bajan 13 de 16 regiones: Antofagasta (−11 %), Atacama (−10,2 %) y Arica (−9,9 %).",
+    "Suben Los Ríos (+6 %), Los Lagos (+4,7 %) y Magallanes (+2,4 %)."
+   ],
+   "cuerpo": [
+    "Desde el 1 de enero, las cuentas de la luz en Chile bajan de media un 4,4 %, según anunció la ministra de Energía, Ximena Rincón, y confirmó el ministerio al entrar en vigor. La rebaja no es igual en todo el país: 13 de las 16 regiones pagan menos, con los mayores descuentos en el norte, como Antofagasta (−11 %), Atacama (−10,2 %) y Arica y Parinacota (−9,9 %). En la Región Metropolitana baja un 4 %.",
+    "En cambio, la factura sube en Los Ríos (+6 %), Los Lagos (+4,7 %) y Magallanes (+2,4 %). La ministra vincula la bajada al subsidio eléctrico de 2027 y espera una rebaja mayor en 2028, cuando se renegocie la deuda acumulada con las generadoras."
+   ],
+   "contexto": "Las tarifas eléctricas chilenas subieron con fuerza desde 2024, al descongelarse tras años de precios fijos, y el Gobierno lleva meses prometiendo alivio.",
+   "importa": "La luz pesa mucho en el presupuesto de las familias y en la inflación. La rebaja coincide con el nuevo arancel de EE. UU. al cobre, así que ayuda al consumo justo cuando la principal exportación se complica.",
+   "fuentes": [
+    {
+     "medio": "Meganoticias",
+     "url": "https://www.meganoticias.cl/nacional/538618-que-regiones-tendran-mayores-rebajas-cuenta-de-la-luz-a-partir-de-enero-13-12-2026.html",
      "tipo": "artículo original"
     },
     {
-     "medio": "La Prensa",
-     "url": "https://www.laprensa.hn/economia/honduras-precio-dolar-31-diciembre-cierre-ano-bch-DF33056720",
+     "medio": "Emol",
+     "url": "https://www.emol.com/",
      "tipo": "artículo original"
     }
    ],
-   "contraste": "Una sola fuente periodística, La Prensa, que recoge los datos oficiales de la CREE y la Secretaría de Energía; otros medios hondureños publican las mismas cifras.",
-   "dudas": "las fuentes leídas no explican el motivo exacto de la subida.",
-   "concepto": "El coste de un subsidio",
-   "aprende": "Un subsidio es dinero público que paga parte del precio de algo para que el consumidor no lo note. Protege a quien lo recibe, pero alguien lo financia: con impuestos, con deuda o recortando otro gasto. Además, si el precio no sube, la gente no tiene motivos para ahorrar. Por ejemplo, si el Estado paga la mitad de tu factura de luz, gastarás más de lo que gastarías pagándola entera.",
+   "contraste": "Dos medios chilenos distintos, ambos basados en datos del Ministerio de Energía, parte interesada.",
+   "dudas": "el artículo no explica por qué suben tres regiones del sur.",
+   "concepto": "La tarifa regulada",
+   "aprende": "Una tarifa regulada es un precio que no fija libremente el mercado, sino una autoridad, normalmente para servicios esenciales como la luz o el agua. Se usa porque una sola red llega a cada casa y no hay competencia real en ese tramo. El riesgo es que, si se congela demasiado tiempo, se acumula una deuda que luego hay que pagar. Por ejemplo, si el coste de producir sube y la tarifa no, alguien cubre la diferencia, y tarde o temprano vuelve a la factura o a los impuestos.",
    "formula": "",
+   "min": 2
+  },
+  {
+   "id": "honduras-salario",
+   "cat": "Honduras",
+   "kicker": "Honduras",
+   "titulo": "El salario mínimo sube en Honduras entre un 6 % y un 7,5 % desde el 1 de enero",
+   "entradilla": "La subida depende del tamaño de la empresa y equivale a entre 605,80 y 1.447,90 lempiras más al mes. La última inflación anual conocida es del 6,61 %.",
+   "fuente": "Diario Nacional de Honduras",
+   "url": "https://dnh.gob.hn/diario/honduras-aplicara-nuevo-aumento-al-salario-minimo-desde-enero-de-2027",
+   "claves": [
+    "Un 6 % en empresas de 1 a 50 trabajadores, un 7 % de 51 a 150 y un 7,5 % en las mayores.",
+    "La subida va de 605,80 lempiras al mes en el campo a 1.447,90 en banca y seguros.",
+    "El acuerdo 233-2026 de la Secretaría de Trabajo ya fija también el salario de 2027."
+   ],
+   "cuerpo": [
+    "Desde el 1 de enero rige en Honduras el nuevo salario mínimo del sector privado, fijado por el acuerdo 233-2026 de la Secretaría de Trabajo y publicado en La Gaceta. La subida es del 6 % en las empresas de 1 a 50 trabajadores, del 7 % en las de 51 a 150 y del 7,5 % en las de más de 150. En dinero, supone entre 605,80 y 1.447,90 lempiras más al mes, según el sector: lo menos en agricultura y pesca, lo más en banca y seguros.",
+    "El viceministro de Trabajo, Daniel Discua, explicó que el acuerdo es bienal: el de 2026 se negoció con carácter retroactivo y el de 2027 quedó cerrado de antemano para dar certeza. Según él, la subida busca compensar la inflación, que en noviembre era del 6,61 %. La negociación del salario de la maquila podría empezar este mes."
+   ],
+   "contexto": "Honduras fija el salario mínimo por sector y tamaño de empresa. La maquila, la industria textil de exportación, tiene su propio acuerdo.",
+   "importa": "En las empresas pequeñas, una subida del 6 % queda algo por debajo de la inflación, así que el poder de compra apenas se mantiene. Coincide con la subida del 15 % de la luz, que el Gobierno cubre solo a los hogares que gastan menos.",
+   "fuentes": [
+    {
+     "medio": "Diario Nacional de Honduras",
+     "url": "https://dnh.gob.hn/diario/honduras-aplicara-nuevo-aumento-al-salario-minimo-desde-enero-de-2027",
+     "tipo": "fuente oficial"
+    }
+   ],
+   "contraste": "Un solo origen, el diario del Gobierno; no recoge la opinión de sindicatos ni empresarios.",
+   "concepto": "El salario real",
+   "aprende": "El salario real es lo que puedes comprar con tu sueldo, no la cifra que aparece en la nómina. Se calcula descontando la inflación: si el sueldo sube un 6 % y los precios un 6,6 %, el salario real baja un poco. Por eso una subida puede parecer grande y, aun así, no mejorar la vida. Por ejemplo, con 100 lempiras más al mes pero una cesta de la compra 110 lempiras más cara, acabas pudiendo comprar menos.",
+   "formula": "Salario real ≈ subida del sueldo − inflación",
    "min": 2
   }
  ],
  "cierres": "Cierres del 31 de diciembre",
- "notaMercados": "Hoy, 1 de enero, todas las bolsas están cerradas y vuelven el día 2. El 31, Madrid cerró a las 14:00 y la bolsa chilena no abrió. El bono español y la prima de riesgo son del 30 de diciembre; el euro, de las 14:00 del 31 (El Folio); el bitcoin, de media tarde del 31; el cobre, el futuro de Nueva York.",
+ "notaMercados": "Hoy, sábado, las bolsas siguen cerradas y la primera sesión de 2027 es el lunes 4: el ataque a Irán del día 1 aún no se ve en los precios. Solo el bitcoin ha cotizado, con datos del 1 de enero.",
  "mercados": {
   "Chile": [
    {
+    "cambio": "+0,40 %",
     "nombre": "IPSA",
     "sub": "30 dic, a media sesión (DF); el 31 no abrió",
-    "valor": "10.571,92",
-    "cambio": "+0,40 %"
+    "valor": "10.571,92"
    },
    {
+    "cambio": "−0,04 %",
     "nombre": "Dólar",
     "sub": "31 dic, cierre en pesos (Infobae)",
-    "valor": "1.022,55",
-    "cambio": "−0,04 %"
+    "valor": "1.022,55"
    },
    {
+    "cambio": "+9,68 %",
     "nombre": "Cobre",
     "sub": "31 dic, futuro en Nueva York, $/libra",
-    "valor": "6,01",
-    "cambio": "+9,68 %"
+    "valor": "6,01"
    },
    {
+    "cambio": "",
     "nombre": "Tasa del Banco Central",
     "sub": "Subió en diciembre",
-    "valor": "4,75 %",
-    "cambio": ""
+    "valor": "4,75 %"
    },
    {
+    "cambio": "",
     "nombre": "Desempleo",
     "sub": "Septiembre–noviembre (INE)",
-    "valor": "9,7 %",
-    "cambio": ""
+    "valor": "9,7 %"
    }
   ],
   "EE. UU.": [
    {
+    "cambio": "−0,90 %",
     "nombre": "S&P 500",
     "sub": "+6,14 % en 2026",
-    "valor": "7.265,61",
-    "cambio": "−0,90 %"
+    "valor": "7.265,61"
    },
    {
+    "cambio": "−0,96 %",
     "nombre": "Nasdaq",
     "sub": "+5,38 % en 2026",
-    "valor": "24.493,17",
-    "cambio": "−0,96 %"
+    "valor": "24.493,17"
    },
    {
+    "cambio": "−0,88 %",
     "nombre": "Dow Jones",
     "sub": "+3,03 % en 2026",
-    "valor": "49.520,78",
-    "cambio": "−0,88 %"
+    "valor": "49.520,78"
    },
    {
+    "cambio": "",
     "nombre": "Bono a 10 años",
     "sub": "Sube desde el 5,06 %",
-    "valor": "5,21 %",
-    "cambio": ""
+    "valor": "5,21 %"
    },
    {
+    "cambio": "",
     "nombre": "Tipos de la Fed",
     "sub": "Próxima decisión, 27 ene",
-    "valor": "4–4,25 %",
-    "cambio": ""
+    "valor": "4–4,25 %"
    }
   ],
   "España": [
    {
+    "cambio": "−0,24 %",
     "nombre": "Ibex 35",
     "sub": "+12,79 % en 2026",
-    "valor": "19.522,10",
-    "cambio": "−0,24 %"
+    "valor": "19.522,10"
    },
    {
+    "cambio": "",
     "nombre": "Bono a 10 años",
     "sub": "30 dic, último dato",
-    "valor": "3,85 %",
-    "cambio": ""
+    "valor": "3,85 %"
    },
    {
+    "cambio": "",
     "nombre": "Prima de riesgo",
     "sub": "30 dic, último dato",
-    "valor": "57,5 pb",
-    "cambio": ""
+    "valor": "57,5 pb"
    },
    {
+    "cambio": "",
     "nombre": "Euro / dólar",
     "sub": "31 dic, 14:00; −10 % en el año",
-    "valor": "1,0579",
-    "cambio": ""
+    "valor": "1,0579"
    },
    {
+    "cambio": "",
     "nombre": "Tipo de depósito del BCE",
     "sub": "Desde el 23 dic",
-    "valor": "2,75 %",
-    "cambio": ""
+    "valor": "2,75 %"
    }
   ],
   "Honduras": [
    {
+    "cambio": "+0,02 %",
     "nombre": "Dólar, venta",
     "sub": "31 dic, en lempiras (BCH)",
-    "valor": "26,97",
-    "cambio": "+0,02 %"
+    "valor": "26,97"
    },
    {
     "cambio": "",
@@ -1189,130 +1016,195 @@
    "dia": "2026-12-30"
   },
   {
-   "dia": "2026-12-31",
-   "cierre": 19522.1
+   "cierre": 19522.1,
+   "dia": "2026-12-31"
   }
  ],
- "ibexNota": "+12,79 % en 2026",
+ "ibexNota": "+12,79 % en 2026; 2027 aún sin sesiones",
  "materias": [
   {
+   "cambio": "+7,13 %",
    "nombre": "Brent · $/barril",
-   "valor": "90,33",
-   "cambio": "+7,13 %"
+   "valor": "90,33"
   },
   {
+   "cambio": "+5,91 %",
    "nombre": "WTI · $/barril",
-   "valor": "80,87",
-   "cambio": "+5,91 %"
+   "valor": "80,87"
   },
   {
+   "cambio": "+1,59 %",
    "nombre": "Oro · $/onza",
-   "valor": "3.577,00",
-   "cambio": "+1,59 %"
+   "valor": "3.577,00"
   },
   {
    "nombre": "Bitcoin",
-   "valor": "49.040 $",
-   "cambio": ""
+   "valor": "47.320 $",
+   "cambio": "−4,05 %"
   }
  ],
  "movidos": [
   {
-   "nombre": "Repsol",
+   "cambio": "+1,73 %",
    "motivo": "El crudo subió con fuerza ese día; es la que más ha ganado en el año (+84,93 %)",
-   "cambio": "+1,73 %"
+   "nombre": "Repsol"
   },
   {
-   "nombre": "Rovi",
+   "cambio": "+0,66 %",
    "motivo": "Sin motivo propio en las crónicas",
-   "cambio": "+0,66 %"
+   "nombre": "Rovi"
   },
   {
-   "nombre": "BBVA",
+   "cambio": "+0,41 %",
    "motivo": "Sin motivo propio en las crónicas",
-   "cambio": "+0,41 %"
+   "nombre": "BBVA"
   },
   {
-   "nombre": "IAG",
+   "cambio": "−0,78 %",
    "motivo": "El petróleo caro castigó a las aerolíneas en Wall Street; sin motivo propio en Madrid",
-   "cambio": "−0,78 %"
+   "nombre": "IAG"
   },
   {
-   "nombre": "Aena",
+   "cambio": "−0,87 %",
    "motivo": "Sin motivo propio en las crónicas",
-   "cambio": "−0,87 %"
+   "nombre": "Aena"
   },
   {
-   "nombre": "Puig",
+   "cambio": "−1,11 %",
    "motivo": "La que más bajó del Ibex; sin motivo propio en las crónicas",
-   "cambio": "−1,11 %"
+   "nombre": "Puig"
   }
  ],
  "leccion": {
-  "titulo": "Por qué el petróleo sube tanto con un poco de miedo",
-  "texto": "La elasticidad mide cuánto cambia lo que se compra cuando cambia el precio. Con el petróleo es muy baja a corto plazo: aunque suba, casi todo el mundo sigue necesitando llenar el depósito o calentar la casa. Por eso, cuando se teme que falte aunque sea un poco de crudo, el precio tiene que subir mucho para que la demanda se ajuste. Y al revés: si el miedo pasa, el precio puede bajar igual de rápido.",
+  "titulo": "Por qué una noticia de fin de semana se paga de golpe el lunes",
+  "texto": "Las bolsas solo cotizan los días hábiles, pero las noticias no descansan. Cuando algo importante pasa con el mercado cerrado, el precio no puede moverse poco a poco: el primer día de sesión abre directamente en otro nivel, lo que se llama un hueco o «gap» de apertura. Quien quería vender a mitad de camino no puede, porque no hubo camino. Por eso los mercados que cotizan todos los días, como el bitcoin, son los primeros en reaccionar y sirven de termómetro, aunque a veces engañan.",
   "datos": [
    {
-    "nombre": "Brent, 31 dic",
-    "valor": "90,33 $ (+7,13 %)"
+    "nombre": "Brent, último cierre (31 dic)",
+    "valor": "90,33 $"
    },
    {
-    "nombre": "WTI, 31 dic",
-    "valor": "80,87 $ (+5,91 %)"
+    "nombre": "Bitcoin, 1 ene",
+    "valor": "47.320 $ (−4,05 %)"
    },
    {
-    "nombre": "Brent en 2026",
-    "valor": "≈ +48 %"
+    "nombre": "Ibex 35, último cierre",
+    "valor": "19.522,10"
    }
   ],
-  "nota": "El miércoles no faltó ni un barril nuevo: bastó con la posibilidad de un ataque a Irán para que el Brent ganara un 7 % en un día.",
+  "nota": "El ataque a Irán llegó en festivo y a las puertas del fin de semana: el Brent y el Ibex no lo reflejarán hasta el lunes 4, y la caída del bitcoin del día 1 fue casi toda anterior al ataque.",
   "grafico": {
-   "tipo": "interactivo",
-   "modelo": "mercado",
-   "titulo": "Con una demanda rígida, temer que falte un 3 % de crudo lo encarece un 7 %",
-   "valores": {
-    "caida": 3,
-    "elast": 0.3
-   },
-   "params": {
-    "precio": 84.32,
-    "unidad": "$/barril",
-    "ejeX": "Barriles al día"
-   },
-   "prueba": "con una caída del 3 % y elasticidad 0,3, el precio sube en torno a un 7,1 %, casi lo que hizo el Brent el 31; sube la elasticidad a 1 y mira cuánto menos sube.",
-   "nota": "Ejemplo ilustrativo: parte del Brent del 30 de diciembre (84,32 $, calculado a partir del cierre y la subida del 31). No mide cuánto crudo se perdería de verdad."
+   "tipo": "lineas",
+   "titulo": "El bitcoin, que cotiza a diario, bajó el 1 de enero",
+   "ejeX": "Días desde el 18 de diciembre",
+   "ejeY": "Dólares",
+   "series": [
+    {
+     "nombre": "Bitcoin, cierre diario (UTC)",
+     "puntos": [
+      [
+       0,
+       45696.65
+      ],
+      [
+       1,
+       47045.29
+      ],
+      [
+       2,
+       46402.85
+      ],
+      [
+       3,
+       44995.99
+      ],
+      [
+       4,
+       47976.41
+      ],
+      [
+       5,
+       47002.85
+      ],
+      [
+       6,
+       49181.35
+      ],
+      [
+       7,
+       49873.28
+      ],
+      [
+       8,
+       49303.86
+      ],
+      [
+       9,
+       49249.08
+      ],
+      [
+       10,
+       48964.52
+      ],
+      [
+       11,
+       48029.25
+      ],
+      [
+       12,
+       49949.03
+      ],
+      [
+       13,
+       49315.76
+      ],
+      [
+       14,
+       47320.01
+      ]
+     ]
+    }
+   ],
+   "marcas": [
+    {
+     "x": 14,
+     "y": 47320.01,
+     "texto": "1 ene"
+    }
+   ],
+   "nota": "Cierres diarios del bitcoin en dólares, del 18 de diciembre de 2026 al 1 de enero de 2027. Fuente: Alpha Vantage, consultado el 2 de enero de 2027."
   }
  },
  "calendario": [
   {
-   "cuando": "1–2 ene",
-   "que": "Termina la tregua de Año Nuevo entre Rusia y Ucrania",
-   "clave": false
-  },
-  {
    "cuando": "2 ene",
-   "que": "Primera sesión bursátil de 2027",
+   "que": "Rueda de prensa de Trump con los jefes de Defensa sobre Irán",
    "clave": false
   },
   {
    "cuando": "3 ene",
-   "que": "Los demócratas toman el control de la Cámara de EE. UU.; prevén votar sobre Cuba la semana siguiente",
+   "que": "Los demócratas toman el control de la Cámara; Jeffries prevé votar una ley para terminar la guerra con Irán",
+   "clave": true
+  },
+  {
+   "cuando": "4 ene 09:00",
+   "que": "Primera sesión bursátil de 2027, con el ataque a Irán aún por reflejar",
    "clave": true
   },
   {
    "cuando": "6–8 ene",
-   "que": "Tregua por la Navidad ortodoxa, según Reuters",
+   "que": "Tregua por la Navidad ortodoxa entre Rusia y Ucrania",
    "clave": false
   },
   {
    "cuando": "7 ene",
-   "que": "Feijóo empieza su ronda de contactos; canje previsto de unos 500 prisioneros ucranianos",
+   "que": "Feijóo empieza su ronda de contactos; posible canje de 500 prisioneros por bando entre Rusia y Ucrania",
    "clave": false
   },
   {
    "cuando": "12 ene",
    "que": "Empieza el debate de investidura de Feijóo (12 y 13 de enero)",
-   "clave": true
+   "clave": false
   },
   {
    "cuando": "14 ene",
@@ -1430,59 +1322,85 @@
     "tesis": "Si la Fed sigue subiendo tipos en 2027, la bolsa estadounidense lo notaría."
    },
    {
-    "id": "2027-01-01-freeport",
-    "fecha": "2027-01-01",
-    "noticia": "cobre",
     "activo": "Freeport-McMoRan",
-    "sesgo": "Alcista",
     "base": "56,30 $",
     "baseNum": 56.3,
+    "estado": "abierta",
+    "fecha": "2027-01-01",
+    "id": "2027-01-01-freeport",
+    "noticia": "cobre",
     "revision": "8 ene",
     "revisionFecha": "2027-01-08",
-    "estado": "abierta",
+    "sesgo": "Alcista",
     "tesis": "Un cobre más caro dentro de EE. UU. por el arancel beneficiaría a quien lo produce allí."
+   },
+   {
+    "id": "2027-01-02-exxon",
+    "fecha": "2027-01-02",
+    "noticia": "ormuz",
+    "activo": "Exxon",
+    "sesgo": "Alcista",
+    "base": "163,73 $",
+    "baseNum": 163.73,
+    "revision": "11 ene",
+    "revisionFecha": "2027-01-11",
+    "estado": "abierta",
+    "tesis": "Si Irán golpea instalaciones de energía, el crudo y las petroleras subirían."
    }
   ]
  },
  "empresas": {
   "ormuz": [
-   "REP",
-   "XOM"
-  ],
-  "cobre": [
-   "FCX",
-   "AAL.L",
-   "x:Codelco"
+   "XOM",
+   "REP"
   ],
   "ibex": [
    "REP",
-   "IAG",
-   "BBVA"
+   "IAG"
   ],
-  "gas-ruso": [
-   "NTGY"
+  "aranceles-canada": [
+   "GM",
+   "F",
+   "STLA"
   ],
-  "ia-spacex": [
-   "x:SpaceX",
+  "repartidores": [
+   "UBER",
+   "x:Glovo",
+   "x:Just Eat"
+  ],
+  "ia-raise": [
    "x:Anthropic",
-   "TSLA"
-  ],
-  "ia-chips": [
-   "NVDA",
-   "MU",
-   "AVGO",
-   "x:Anthropic"
+   "x:OpenAI",
+   "GOOGL",
+   "META"
   ]
  },
  "valores": {
   "cierre": "31 de diciembre",
   "lista": [
    {
-    "id": "FCX",
-    "nombre": "Freeport-McMoRan",
-    "que": "Minería de cobre",
-    "precio": "56,30 $",
+    "cierre": "2026-12-31",
+    "concepto": {
+     "texto": "Un arancel protege a los productores del país que lo pone, porque encarece a sus competidores de fuera. Sus acciones suelen subir, pero a costa de quienes compran ese producto dentro del país, que pagan más. Además, el beneficio depende de una decisión política que puede cambiar.",
+     "titulo": "La protección arancelaria"
+    },
     "dia": "+12,53 %",
+    "fuente": "Alpha Vantage (Nueva York, dólares)",
+    "id": "FCX",
+    "marcas": [],
+    "motivo": "Se disparó con el cobre el 31, el día del arancel de EE. UU.; sin noticia nueva",
+    "nombre": "Freeport-McMoRan",
+    "noticias": [],
+    "novedad": false,
+    "pasa": "El 31 de diciembre subió con el cobre, que ganó cerca de un 10 % en Nueva York tras el arancel del 15 % al cobre refinado. Desde entonces no ha habido sesión.",
+    "precio": "56,30 $",
+    "proximo": [
+     {
+      "cuando": "Finales ene",
+      "texto": "Resultados trimestrales. Fecha sin confirmar."
+     }
+    ],
+    "que": "Minería de cobre",
     "serie": [
      [
       "2026-11-27",
@@ -1580,31 +1498,7 @@
       "2026-12-31",
       56.3
      ]
-    ],
-    "cierre": "2026-12-31",
-    "fuente": "Alpha Vantage (Nueva York, dólares)",
-    "novedad": true,
-    "motivo": "Se disparó el día en que EE. UU. anunció el arancel al cobre refinado",
-    "pasa": "Es una de las grandes productoras de cobre con minas en EE. UU., así que un arancel a las importaciones encarece el metal dentro del país y la favorece. StockTitan atribuye la subida del 31 al anuncio del arancel.",
-    "noticias": [
-     "cobre"
-    ],
-    "proximo": [
-     {
-      "cuando": "Finales ene",
-      "texto": "Resultados trimestrales. Fecha sin confirmar."
-     }
-    ],
-    "marcas": [
-     {
-      "dia": "2026-12-31",
-      "texto": "Arancel al cobre"
-     }
-    ],
-    "concepto": {
-     "titulo": "La protección arancelaria",
-     "texto": "Un arancel protege a los productores del país que lo pone, porque encarece a sus competidores de fuera. Sus acciones suelen subir, pero a costa de quienes compran ese producto dentro del país, que pagan más. Además, el beneficio depende de una decisión política que puede cambiar."
-    }
+    ]
    },
    {
     "cierre": "2026-12-30",
@@ -1616,14 +1510,14 @@
     "fuente": "Twelve Data (Bolsa de Madrid, euros); sin cierre fiable del 31",
     "id": "REP",
     "marcas": [],
-    "motivo": "Lideró el Ibex el 31 con el salto del crudo; aquí, cierre del 30",
+    "motivo": "El nuevo ataque a Irán llega con la bolsa cerrada; aquí, cierre del 30",
     "nombre": "Repsol",
     "noticias": [
      "ormuz",
      "ibex"
     ],
     "novedad": true,
-    "pasa": "Según El Folio subió un 1,73 % en la sesión reducida del 31, el día en que el Brent ganó un 7 %, pero no hemos encontrado una tabla fiable con ese cierre. En 2026 ha ganado un 84,93 %, la mejor del Ibex.",
+    "pasa": "Fue la que más subió del Ibex en 2026 gracias al petróleo caro. El ataque a Irán del 1 de enero llegó en festivo, así que la bolsa de Madrid no lo reflejará hasta el lunes 4.",
     "precio": "28,95 €",
     "proximo": [],
     "que": "Petróleo y energía",
@@ -1728,14 +1622,13 @@
     "fuente": "Alpha Vantage (símbolo ANT, en dólares)",
     "id": "x:Anthropic",
     "marcas": [],
-    "motivo": "Fue de las que más cayeron el 31; ninguna fuente leída explica por qué",
+    "motivo": "Entra en vigor la ley de Nueva York que la obliga a avisar de incidentes graves",
     "nombre": "Anthropic",
     "noticias": [
-     "ia-spacex",
-     "ia-chips"
+     "ia-raise"
     ],
     "novedad": true,
-    "pasa": "Cayó el último día del año, tras la réplica de Musk al NYT en la que dijo que Tesla ha firmado un acuerdo a largo plazo con Anthropic. Ninguna fuente relaciona la caída con esa noticia ni con otra.",
+    "pasa": "Figura en el registro de la ley RAISE de Nueva York, que desde el 1 de enero obliga a publicar planes de seguridad y comunicar incidentes graves en 72 horas. La acción no ha cotizado desde el 31.",
     "precio": "144,70 $",
     "proximo": [
      {
@@ -1849,13 +1742,11 @@
     "fuente": "Alpha Vantage (símbolo SPCX, en dólares)",
     "id": "x:SpaceX",
     "marcas": [],
-    "motivo": "Musk niega la versión del NYT sobre el uso de Claude para entrenar a Grok",
+    "motivo": "Sin noticia nueva desde la disputa por el acceso a Claude",
     "nombre": "SpaceX",
-    "noticias": [
-     "ia-spacex"
-    ],
-    "novedad": true,
-    "pasa": "Musk dijo el 30 que fue él quien cortó el acceso a Claude y que el uso de sus respuestas fue «microscópico». El 31 la acción se recuperó algo, sin que ninguna fuente lo atribuya a esa réplica.",
+    "noticias": [],
+    "novedad": false,
+    "pasa": "Su última noticia fue la versión de Musk sobre el corte del acceso a Claude en SpaceX y Tesla. No ha cotizado desde el 31.",
     "precio": "152,34 $",
     "proximo": [],
     "que": "Cohetes, satélites e IA (Grok)",
@@ -1946,7 +1837,7 @@
      ],
      [
       "2026-12-30",
-      151.0
+      151
      ],
      [
       "2026-12-31",
@@ -1964,13 +1855,11 @@
     "fuente": "Alpha Vantage (Nasdaq, dólares)",
     "id": "NVDA",
     "marcas": [],
-    "motivo": "Bajó con otras fabricantes de chips el último día del año",
+    "motivo": "Sin noticia nueva; bajó con los chips el último día del año",
     "nombre": "Nvidia",
-    "noticias": [
-     "ia-chips"
-    ],
-    "novedad": true,
-    "pasa": "El 31 cayó junto a Micron, Broadcom y AMD, en una sesión marcada por el salto del petróleo y la subida del bono a 10 años. Desde hoy rige la ley de EE. UU. que limita la venta de chips avanzados a China, según AP.",
+    "noticias": [],
+    "novedad": false,
+    "pasa": "El 31 cayó con otras fabricantes de chips en una sesión marcada por el petróleo y los bonos. Desde el 1 de enero rige la ley de EE. UU. que limita la venta de chips avanzados a China.",
     "precio": "134,85 $",
     "proximo": [
      {
@@ -2088,11 +1977,13 @@
     "fuente": "Alpha Vantage (Nasdaq, dólares, acción de clase A)",
     "id": "GOOGL",
     "marcas": [],
-    "motivo": "Cerró el año casi plana tras una semana de caídas por el robo de código de Gemini",
+    "motivo": "Entra en vigor la ley de Nueva York sobre seguridad de la IA, que la incluye",
     "nombre": "Alphabet (Google)",
-    "noticias": [],
-    "novedad": false,
-    "pasa": "Lleva varias sesiones a la baja desde que Google contó el robo del código de dos modelos Gemini. El 31 apenas se movió en un día de caídas para las tecnológicas.",
+    "noticias": [
+     "ia-raise"
+    ],
+    "novedad": true,
+    "pasa": "Google está entre las seis empresas del registro de la ley RAISE, que le obliga a comunicar incidentes graves de sus modelos en 72 horas. Cerró 2026 casi plana tras el robo de código de Gemini.",
     "precio": "281,25 $",
     "proximo": [
      {
@@ -2407,7 +2298,7 @@
      ],
      [
       "2026-12-22",
-      1350.0
+      1350
      ],
      [
       "2026-12-23",
@@ -2679,11 +2570,13 @@
     "fuente": "Alpha Vantage",
     "id": "UBER",
     "marcas": [],
-    "motivo": "Sin noticia propia; bajó con Wall Street en la última semana del año",
+    "motivo": "Los repartidores de Uber Eats y otras plataformas vuelven a parar en España",
     "nombre": "Uber",
-    "noticias": [],
-    "novedad": false,
-    "pasa": "Wall Street encadenó cuatro caídas para cerrar 2026, lastrado por el petróleo, la subida del bono a 10 años y las tecnológicas. No hay una noticia propia que explique el movimiento.",
+    "noticias": [
+     "repartidores"
+    ],
+    "novedad": true,
+    "pasa": "CCOO convocó una segunda huelga estatal de repartidores el 1 y 2 de enero, tras la de Navidad, contra Glovo, Uber Eats y Just Eat. España es un mercado pequeño para Uber; la bolsa no ha abierto desde entonces.",
     "precio": "58,37 $",
     "proximo": [],
     "que": "Viajes y reparto",
@@ -3113,190 +3006,519 @@
       98.08
      ]
     ]
+   },
+   {
+    "id": "GM",
+    "nombre": "General Motors",
+    "que": "Coches y camionetas",
+    "precio": "90,31 $",
+    "dia": "−0,35 %",
+    "serie": [
+     [
+      "2026-12-01",
+      85.62
+     ],
+     [
+      "2026-12-02",
+      81.86
+     ],
+     [
+      "2026-12-03",
+      81.58
+     ],
+     [
+      "2026-12-04",
+      84.39
+     ],
+     [
+      "2026-12-07",
+      84.35
+     ],
+     [
+      "2026-12-08",
+      83.71
+     ],
+     [
+      "2026-12-09",
+      83.08
+     ],
+     [
+      "2026-12-10",
+      81.73
+     ],
+     [
+      "2026-12-11",
+      84.13
+     ],
+     [
+      "2026-12-14",
+      83.2
+     ],
+     [
+      "2026-12-15",
+      80.89
+     ],
+     [
+      "2026-12-16",
+      82.55
+     ],
+     [
+      "2026-12-17",
+      83.37
+     ],
+     [
+      "2026-12-18",
+      85.1
+     ],
+     [
+      "2026-12-21",
+      91.43
+     ],
+     [
+      "2026-12-22",
+      89.3
+     ],
+     [
+      "2026-12-23",
+      90.61
+     ],
+     [
+      "2026-12-24",
+      91.67
+     ],
+     [
+      "2026-12-28",
+      90.83
+     ],
+     [
+      "2026-12-29",
+      90.62
+     ],
+     [
+      "2026-12-30",
+      90.63
+     ],
+     [
+      "2026-12-31",
+      90.31
+     ]
+    ],
+    "cierre": "2026-12-31",
+    "fuente": "Alpha Vantage (Nueva York, dólares)",
+    "novedad": true,
+    "motivo": "Canadá amenaza con represalias por el arancel del 35 % a sus coches",
+    "pasa": "Trump firmó el 31 de diciembre la subida del arancel a los coches y piezas de Canadá, donde GM tiene fábricas. No está claro si la bolsa llegó a reaccionar el 31; el 1 fue festivo y la próxima sesión es el lunes. El salto de mediados de diciembre no tiene explicación en las fuentes leídas.",
+    "noticias": [
+     "aranceles-canada"
+    ],
+    "proximo": [],
+    "marcas": [],
+    "concepto": {
+     "titulo": "Las reglas de origen",
+     "texto": "Las reglas de origen deciden de qué país es un producto cuando se fabrica con piezas de varios. En el T-MEC, un coche paga menos aranceles si una parte suficiente se ha hecho en Norteamérica. Para un fabricante como GM, que mueve piezas entre EE. UU., Canadá y México, esas reglas pesan tanto como el propio arancel."
+    }
+   },
+   {
+    "id": "F",
+    "nombre": "Ford",
+    "que": "Coches y furgonetas",
+    "precio": "12,39 $",
+    "dia": "−0,32 %",
+    "serie": [
+     [
+      "2026-12-01",
+      12.32
+     ],
+     [
+      "2026-12-02",
+      11.47
+     ],
+     [
+      "2026-12-03",
+      11.32
+     ],
+     [
+      "2026-12-04",
+      11.98
+     ],
+     [
+      "2026-12-07",
+      12.11
+     ],
+     [
+      "2026-12-08",
+      11.79
+     ],
+     [
+      "2026-12-09",
+      11.52
+     ],
+     [
+      "2026-12-10",
+      11.41
+     ],
+     [
+      "2026-12-11",
+      11.67
+     ],
+     [
+      "2026-12-14",
+      11.58
+     ],
+     [
+      "2026-12-15",
+      11.37
+     ],
+     [
+      "2026-12-16",
+      11.43
+     ],
+     [
+      "2026-12-17",
+      11.61
+     ],
+     [
+      "2026-12-18",
+      11.86
+     ],
+     [
+      "2026-12-21",
+      12.5
+     ],
+     [
+      "2026-12-22",
+      12.52
+     ],
+     [
+      "2026-12-23",
+      12.59
+     ],
+     [
+      "2026-12-24",
+      12.75
+     ],
+     [
+      "2026-12-28",
+      12.55
+     ],
+     [
+      "2026-12-29",
+      12.52
+     ],
+     [
+      "2026-12-30",
+      12.43
+     ],
+     [
+      "2026-12-31",
+      12.39
+     ]
+    ],
+    "cierre": "2026-12-31",
+    "fuente": "Alpha Vantage (Nueva York, dólares)",
+    "novedad": true,
+    "motivo": "El arancel del 35 % a Canadá afecta a sus fábricas allí; Carney promete responder",
+    "pasa": "Ford produce en Canadá para vender en EE. UU., así que la subida del arancel le encarece parte de su producción. El arancel entra en vigor una semana después de publicarse y Trump cree que habrá acuerdo. La bolsa no ha abierto desde que se conoció.",
+    "noticias": [
+     "aranceles-canada"
+    ],
+    "proximo": [],
+    "marcas": [],
+    "concepto": {
+     "titulo": "El margen estrecho",
+     "texto": "Un fabricante de coches vende mucho pero gana poco por cada coche, porque fabricar es caro. Con márgenes estrechos, un coste nuevo como un arancel se come una parte grande del beneficio. Por eso a las automovilísticas les afectan tanto los aranceles y el precio del acero."
+    }
+   },
+   {
+    "id": "XOM",
+    "nombre": "Exxon",
+    "que": "Petróleo y gas",
+    "precio": "163,73 $",
+    "dia": "+1,19 %",
+    "serie": [
+     [
+      "2026-12-01",
+      162.11
+     ],
+     [
+      "2026-12-02",
+      163.06
+     ],
+     [
+      "2026-12-03",
+      161.37
+     ],
+     [
+      "2026-12-04",
+      162.3
+     ],
+     [
+      "2026-12-07",
+      162.15
+     ],
+     [
+      "2026-12-08",
+      162.74
+     ],
+     [
+      "2026-12-09",
+      163.31
+     ],
+     [
+      "2026-12-10",
+      161.01
+     ],
+     [
+      "2026-12-11",
+      152.54
+     ],
+     [
+      "2026-12-14",
+      151.23
+     ],
+     [
+      "2026-12-15",
+      146.63
+     ],
+     [
+      "2026-12-16",
+      146.9
+     ],
+     [
+      "2026-12-17",
+      150.13
+     ],
+     [
+      "2026-12-18",
+      154.31
+     ],
+     [
+      "2026-12-21",
+      155.9
+     ],
+     [
+      "2026-12-22",
+      158.67
+     ],
+     [
+      "2026-12-23",
+      159.18
+     ],
+     [
+      "2026-12-24",
+      160.16
+     ],
+     [
+      "2026-12-28",
+      161.4
+     ],
+     [
+      "2026-12-29",
+      162.84
+     ],
+     [
+      "2026-12-30",
+      161.81
+     ],
+     [
+      "2026-12-31",
+      163.73
+     ]
+    ],
+    "cierre": "2026-12-31",
+    "fuente": "Alpha Vantage (Nueva York, dólares)",
+    "novedad": true,
+    "motivo": "El nuevo ataque a Irán llega con la bolsa cerrada; aquí, cierre del 31",
+    "pasa": "Exxon subió el último día de 2026, cuando el Brent ganó un 7 % por la posibilidad de un ataque. El ataque se produjo el 1 de enero, festivo, y la bolsa no abre hasta el lunes. La fuerte caída del 11 de diciembre no tiene explicación en las fuentes leídas.",
+    "noticias": [
+     "ormuz"
+    ],
+    "proximo": [],
+    "marcas": [],
+    "concepto": {
+     "titulo": "La empresa cíclica",
+     "texto": "Una empresa cíclica es la que gana mucho cuando su producto está caro y poco cuando se abarata, y no por lo bien que la gestionen. A una petrolera le sube el beneficio con el crudo y le baja cuando cae. Por eso su acción se mueve casi al ritmo del petróleo."
+    }
    }
   ]
  },
  "ia": {
   "noticias": [
    {
-    "id": "ia-spacex",
+    "id": "ia-raise",
     "cat": "IA",
-    "kicker": "Musk contra el NYT",
-    "titulo": "Musk asegura que fue él quien cortó el acceso a Claude en SpaceX y Tesla, y que Tesla ha firmado un acuerdo largo con Anthropic",
-    "entradilla": "Responde así a The New York Times, que publicó que ingenieros de SpaceX usaron Claude a escondidas para entrenar a Grok. Anthropic no ha comentado sus palabras.",
-    "fuente": "StockAnalysis (recoge a Musk y al NYT)",
-    "url": "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/",
+    "kicker": "Regulación",
+    "titulo": "Entra en vigor la ley de Nueva York que obliga a las grandes empresas de IA a informar de incidentes graves en 72 horas",
+    "entradilla": "La ley RAISE afecta a seis compañías, entre ellas OpenAI, Anthropic, Google y Meta. Las multas llegan a 3 millones de dólares.",
+    "fuente": "Nacionale",
+    "url": "https://www.nacionale.com/en/articles/what-is-new-york-raise-act-ai-safety-law-january-1-2027-who-it-covers-72-hour-reporting",
     "claves": [
-     "Musk escribió en X: «No nos cortaron ellos, los corté yo», por una disputa sobre «datos contaminados».",
-     "No niega que se usaran respuestas de Claude, pero dice que son una parte «microscópica» de 130 billones de unidades de texto.",
-     "Dice que Tesla firmó la semana pasada un acuerdo de uso a largo plazo con Anthropic; ninguna empresa lo ha anunciado."
+     "Afecta a quien haya entrenado un modelo de más de 10²⁶ operaciones y facture más de 500 millones.",
+     "Los incidentes graves se comunican en 72 horas; con riesgo de muerte, en 24.",
+     "Multas de hasta 1 millón de dólares la primera vez y 3 millones las siguientes."
     ],
     "cuerpo": [
-     "Elon Musk respondió el 30 de diciembre en X a la información de The New York Times según la cual ingenieros de SpaceX usaron durante más de un año respuestas de Claude, el asistente de Anthropic, para entrenar a Grok, algo que las condiciones de Anthropic prohíben. Musk sostiene lo contrario de lo publicado: que fue él quien cortó el acceso a los modelos de Anthropic en SpaceX y Tesla por una disputa que llamó de «datos contaminados», que se resolvió en días y que después lo restableció. Llamó al periódico «medias verdades y mentiras».",
-     "Musk no negó que se usaran ejemplos de Claude, pero dijo que SpaceX entrena con unos 130 billones de tokens y que esos ejemplos son una cifra «microscópica». Según el NYT, un proyecto quería reunir un millón de ejemplos de Claude resolviendo tareas de programación y se paró en 100.000. Musk añadió que Tesla firmó la semana pasada un acuerdo de uso a largo plazo con Anthropic; ninguna de las dos lo ha anunciado. Anthropic se comprometió en noviembre a gastar hasta 120.500 millones de dólares con la división de IA de SpaceX hasta 2029, según sus documentos de salida a bolsa."
+     "Desde el 1 de enero rige en Nueva York la ley RAISE, firmada por la gobernadora Kathy Hochul en diciembre de 2025 y reescrita en marzo de 2026 para parecerse a la de California. Se aplica a los «grandes desarrolladores de frontera»: los que han entrenado un modelo con más de 10²⁶ operaciones de cálculo y facturaron más de 500 millones de dólares el año anterior. El registro del estado incluye a seis: Anthropic, Google, Meta, Microsoft, OpenAI y SpaceX Super Intelligence.",
+     "Esas empresas deben publicar su plan de seguridad y revisarlo cada año, presentar un informe de transparencia antes de lanzar un modelo nuevo y comunicar al estado cualquier incidente grave en 72 horas, o en 24 si hay riesgo de muertes o heridos. California da 15 días. La supervisa una nueva oficina del Departamento de Servicios Financieros, y el fiscal general puede pedir multas de hasta 1 millón de dólares por la primera infracción y 3 millones por las siguientes.",
+     "Una orden de Trump de diciembre de 2025 pide al Departamento de Justicia que impugne las leyes estatales de IA que choquen con un enfoque nacional «mínimamente gravoso». El bufete Skadden cree probable una demanda contra la ley, pero no se sabe si llegará ni cuándo. Hochul la presenta como «un modelo nacional»."
     ],
-    "contexto": "Destilar un modelo es entrenar uno propio con las respuestas de otro más avanzado. Las grandes empresas lo prohíben en sus condiciones porque permite copiar a bajo coste lo que a ellas les costó mucho.",
-    "importa": "El caso enfrenta a dos empresas que a la vez compiten y se necesitan. Muestra lo difícil que es proteger un modelo de IA cuando cualquiera puede hacerle preguntas.",
+    "contexto": "EE. UU. no tiene una ley federal de IA, así que los estados están llenando el hueco. California aprobó en 2025 la primera ley de transparencia para los modelos más potentes.",
+    "importa": "Por primera vez, las mayores empresas de IA tienen que avisar a un regulador cuando algo sale mal con sus modelos, y en un plazo corto. Lo que se aprenda en Nueva York puede servir de modelo a otros países.",
     "hilo": {
-     "cambio": "Musk contesta al NYT y da su versión.",
      "linea": [
       {
-       "cuando": "Enero",
-       "texto": "SpaceX pierde el acceso de empresa a Claude, según el NYT."
+       "cuando": "19 dic 2025",
+       "texto": "Hochul firma la primera versión de la ley RAISE."
       },
       {
-       "cuando": "Mayo",
-       "texto": "Anthropic acuerda alquilar potencia de cálculo a SpaceX."
+       "cuando": "11 dic 2025",
+       "texto": "Trump ordena impugnar las leyes estatales de IA que choquen con su enfoque."
       },
       {
-       "cuando": "8 dic",
-       "texto": "El NYT demanda a SpaceX por derechos de autor."
+       "cuando": "27 mar 2026",
+       "texto": "Se firma la versión final, alineada con la ley de California."
       },
       {
-       "cuando": "30 dic",
-       "texto": "El NYT publica que SpaceX destiló respuestas de Claude."
-      },
-      {
-       "cuando": "30 dic",
-       "texto": "Musk dice que fue él quien cortó el acceso y que Tesla firmó un acuerdo con Anthropic."
+       "cuando": "1 ene",
+       "texto": "La ley entra en vigor."
       }
      ],
      "proximo": []
     },
     "fuentes": [
      {
-      "medio": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/",
-      "tipo": "recoge a Musk (X) y a The New York Times"
-     }
-    ],
-    "contraste": "Un solo texto leído, que recoge dos versiones enfrentadas, la del NYT y la de Musk, que es parte interesada; falta la de Anthropic.",
-    "dudas": "el acuerdo entre Tesla y Anthropic solo lo afirma Musk; quién cortó el acceso a quién depende de la versión.",
-    "concepto": "La competencia entre socios",
-    "aprende": "Los economistas llaman coopetencia a la relación entre empresas que compiten y colaboran a la vez. Pasa cuando una necesita algo que solo tiene su rival, como potencia de cálculo o un buen modelo. El riesgo es que una use la colaboración para copiar a la otra. Por ejemplo, dos fabricantes de coches pueden compartir una fábrica de motores mientras pelean por los mismos clientes.",
-    "formula": "",
-    "min": 2
-   },
-   {
-    "id": "ia-india",
-    "cat": "IA",
-    "kicker": "Regulación",
-    "titulo": "India prohíbe a sus funcionarios subir datos sensibles a plataformas de IA no aprobadas y les ofrece modelos propios",
-    "entradilla": "El Ministerio de Electrónica explicó en el Parlamento que los departamentos pueden usar modelos indios alojados en servidores del Estado para redactar, resumir o traducir.",
-    "fuente": "BW Businessworld",
-    "url": "https://www.businessworld.in/article/govt-bars-sensitive-data-on-unapproved-ai-platforms-backs-local-models-640671",
-    "claves": [
-     "La información confidencial no puede subirse a plataformas externas de IA no aprobadas.",
-     "El Gobierno propone modelos indios de pesos abiertos, como Sarvam AI o BharatGen, alojados en sus propios servidores.",
-     "No es una prohibición de todas las herramientas externas, sino de usarlas con datos sensibles."
-    ],
-    "cuerpo": [
-     "El Ministerio de Electrónica y Tecnología de la Información de India (MeitY) respondió por escrito en la Cámara baja, a través del ministro de Estado Jitin Prasada, que la información confidencial y sensible del Estado «no puede subirse» a plataformas externas de inteligencia artificial que no estén aprobadas para ese uso. La medida afecta a los departamentos y a los funcionarios, no a los ciudadanos, y no prohíbe todas las herramientas externas.",
-     "Como alternativa, el ministerio citó seis modelos desarrollados dentro de la misión IndiaAI —Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ y GnAI— que son de pesos abiertos, se descargan del repositorio estatal AIKosh y pueden alojarse en servidores del Gobierno para redactar, resumir o traducir documentos oficiales. El motivo es la preocupación por que servicios alojados en el extranjero guarden o expongan datos fuera del control del Estado. Los funcionarios siguen sujetos a la ley de secretos oficiales de 1923."
-    ],
-    "contexto": "Varios gobiernos, también en Europa, discuten qué datos pueden pasar por asistentes de IA de empresas extranjeras. India ya había pedido en el pasado a algunos ministerios que no usaran ChatGPT ni DeepSeek.",
-    "importa": "Es un ejemplo de soberanía digital: los Estados quieren usar la IA sin que sus datos salgan del país. También es una regla útil para cualquiera: no pegar en un asistente lo que no enseñarías fuera de casa.",
-    "fuentes": [
-     {
-      "medio": "BW Businessworld",
-      "url": "https://www.businessworld.in/article/govt-bars-sensitive-data-on-unapproved-ai-platforms-backs-local-models-640671",
+      "medio": "Nacionale",
+      "url": "https://www.nacionale.com/en/articles/what-is-new-york-raise-act-ai-safety-law-january-1-2027-who-it-covers-72-hour-reporting",
       "tipo": "artículo original"
-     }
-    ],
-    "contraste": "Una sola fuente leída, que recoge una respuesta oficial en el Parlamento; no queda claro si es una norma obligatoria o una recomendación.",
-    "dudas": "no está claro si la regla es obligatoria o una recomendación, ni si los seis modelos están formalmente aprobados.",
-    "concepto": "La soberanía de los datos",
-    "aprende": "La soberanía de los datos es la idea de que la información queda sujeta a las leyes del país donde se guarda. Si un ministerio usa un servicio alojado en otro país, esos datos pueden acabar bajo otras leyes o a la vista de otros. Por eso muchos gobiernos exigen servidores propios o nacionales para la información delicada. Por ejemplo, un hospital puede prohibir que los informes de pacientes se traduzcan con una web extranjera.",
-    "formula": "",
-    "min": 2
-   },
-   {
-    "id": "ia-chips",
-    "cat": "IA",
-    "kicker": "Bolsa e IA",
-    "titulo": "Los chips y las empresas de IA lastran a Wall Street en la última sesión de 2026",
-    "entradilla": "Nvidia, Micron, Broadcom y AMD cayeron entre un 1,3 % y un 2,6 %, y Anthropic, un 5,65 %, en vísperas de que entrara en vigor la ley de chips.",
-    "fuente": "StockTitan (recoge datos de CNBC)",
-    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-    "claves": [
-     "Micron cayó un 2,61 %, Broadcom un 1,74 %, AMD un 1,41 % y Nvidia un 1,33 %.",
-     "Anthropic bajó un 5,65 %, hasta 144,70 dólares; ninguna fuente leída da un motivo propio.",
-     "La ley de EE. UU. que limita el acceso de China a los chips más avanzados entra en vigor hoy, según AP."
-    ],
-    "cuerpo": [
-     "Las empresas ligadas a la inteligencia artificial fueron de las que más tiraron a la baja de Wall Street el 31 de diciembre. Según los datos de CNBC que recoge StockTitan, Micron cayó un 2,61 %, Broadcom un 1,74 %, AMD un 1,41 % y Nvidia un 1,33 %, hasta 134,85 dólares. Anthropic, que cotiza desde noviembre, bajó un 5,65 %, hasta 144,70 dólares, aunque ninguna de las fuentes leídas explica su caída.",
-     "La sesión estuvo marcada por el salto del petróleo y la subida del bono a 10 años al 5,21 %, que hacen menos atractivas a las empresas cuyo valor depende de beneficios muy lejanos, como muchas de IA. Coincidió además con la víspera de la entrada en vigor, el 1 de enero, de la ley estadounidense que limita la venta de chips avanzados a China, según AP. Las fuentes no atribuyen las caídas a una sola causa."
-    ],
-    "contexto": "Las empresas de IA han sido el motor de la bolsa estadounidense en los últimos años, pero en noviembre y diciembre sufrieron fuertes vaivenes por dudas sobre su rentabilidad y sobre los tipos de interés.",
-    "importa": "Como unas pocas tecnológicas pesan mucho en los índices, lo que hacen ellas mueve los fondos indexados de millones de ahorradores.",
-    "fuentes": [
-     {
-      "medio": "StockTitan",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-      "tipo": "recoge datos de CNBC"
      },
      {
-      "medio": "Alpha Vantage",
-      "url": "https://www.alphavantage.co/",
-      "tipo": "datos de cotización"
+      "medio": "certi.news",
+      "url": "https://certi.news/es/article/21169",
+      "tipo": "recoge a The Verge"
      }
     ],
-    "contraste": "Los datos vienen de CNBC (a través de un resumen automático de StockTitan) y de Alpha Vantage; no hay una crónica que explique cada caída.",
-    "dudas": "no hay motivo confirmado para la caída de Anthropic.",
-    "concepto": "La duración de una acción",
-    "aprende": "Una empresa vale lo que se espera que gane en el futuro, traído a hoy. Si la mayor parte de sus beneficios llegará dentro de muchos años, como en muchas de IA, su valor es muy sensible a los tipos de interés: cuando suben, ese dinero lejano vale menos hoy. Es como con los bonos largos. Por ejemplo, 100 euros dentro de 20 años valen mucho menos hoy con un tipo del 5 % que con uno del 2 %.",
-    "formula": "Valor hoy = beneficio futuro ÷ (1 + tipo)^años",
+    "contraste": "Dos orígenes distintos que coinciden en lo esencial; la valoración de Hochul es de parte, y las empresas afectadas no han opinado en lo leído.",
+    "dudas": "no se sabe si el Gobierno federal demandará a Nueva York.",
+    "concepto": "La regulación por transparencia",
+    "aprende": "La regulación por transparencia no prohíbe nada: obliga a contar lo que haces y lo que sale mal. La idea es que, si todo el mundo puede ver los riesgos, las empresas tienen más incentivos para reducirlos y el regulador puede reaccionar a tiempo. Es más barata que prohibir, pero depende de que la información sea cierta y completa. Por ejemplo, las aerolíneas deben informar de los incidentes graves, y esa información ha servido para hacer los aviones más seguros.",
+    "formula": "",
+    "min": 3
+   },
+   {
+    "id": "ia-california",
+    "cat": "IA",
+    "kicker": "Leyes",
+    "titulo": "California obliga a etiquetar el contenido hecho con IA y a que los centros de datos paguen sus mejoras de red",
+    "entradilla": "Son dos de las leyes tecnológicas que entran en vigor en EE. UU. con el año; Virginia también carga a los grandes centros de datos la mayoría del coste de la red.",
+    "fuente": "certi.news (recoge a The Verge)",
+    "url": "https://certi.news/es/article/21169",
+    "claves": [
+     "Las grandes plataformas deben etiquetar de forma clara lo creado o retocado con IA.",
+     "Siete leyes obligan a los centros de datos a informar de su agua y su luz y a pagar la red.",
+     "En Virginia, los centros muy grandes pagan al menos el 85 % de los costes de transporte de luz."
+    ],
+    "cuerpo": [
+     "California estrena con el año varias leyes tecnológicas. Dos de ellas, la AB 2713 y la AB 853, obligan a las grandes plataformas y a los generadores de contenido a etiquetar de forma clara lo que se ha creado o modificado con IA. Un paquete de siete leyes exige a los centros de datos informar de cuánta agua y electricidad consumen y pagar las mejoras de la red de transporte eléctrico que necesitan, en lugar de repartirlas entre todos los consumidores. Otra ley obliga a los sistemas operativos de Google y Apple a pedir la edad del usuario y avisar a las aplicaciones, sin escanear la cara ni pedir documentos.",
+     "En Virginia, la comisión que regula las eléctricas creó una tarifa especial: los centros de datos muy grandes deben pagar cada mes al menos el 85 % de los costes de transporte y distribución, aunque consuman menos. Es una respuesta al temor de que la fiebre de la IA suba la luz a las familias."
+    ],
+    "contexto": "Los centros de datos para IA consumen tanta electricidad como pequeñas ciudades, y en varios estados han obligado a ampliar redes. Quién paga esas obras se ha convertido en un debate político.",
+    "importa": "Si los centros de datos pagan su parte, la factura de la luz de los hogares sube menos. Y las etiquetas ayudan a saber si una foto o un vídeo es real.",
+    "fuentes": [
+     {
+      "medio": "certi.news",
+      "url": "https://certi.news/es/article/21169",
+      "tipo": "recoge a The Verge"
+     }
+    ],
+    "contraste": "Un solo origen, que resume un artículo de The Verge; no enlaza los textos legales ni detalla sanciones.",
+    "dudas": "no está claro cómo se comprobará que las etiquetas se ponen bien.",
+    "concepto": "La externalidad",
+    "aprende": "Una externalidad es un coste o un beneficio que una actividad provoca a otros sin que lo pague ni lo cobre quien la hace. La contaminación de una fábrica es el ejemplo clásico: la sufren los vecinos, no el dueño. Si un centro de datos obliga a reforzar la red y esa obra se paga en la factura de todos, está trasladando parte de su coste a los demás. Las leyes de California y Virginia intentan «internalizarlo», es decir, que lo pague quien lo causa.",
+    "formula": "",
+    "min": 2
+   },
+   {
+    "id": "ia-colorado",
+    "cat": "IA",
+    "kicker": "Derechos",
+    "titulo": "Colorado da derecho a pedir una explicación y una revisión humana cuando un algoritmo decide sobre tu empleo o tu seguro",
+    "entradilla": "Además, Nueva York, Colorado y Oregón prohíben que los chatbots simulen emociones humanas o entablen relaciones sentimentales con menores.",
+    "fuente": "certi.news (recoge a The Verge)",
+    "url": "https://certi.news/es/article/21169",
+    "claves": [
+     "La ley SB 26-189 regula los sistemas que deciden sobre empleo, seguros y salud.",
+     "El afectado puede pedir una explicación sencilla en 30 días, corregir datos y una revisión humana.",
+     "Los chatbots deben detectar y prevenir pensamientos suicidas en tres estados."
+    ],
+    "cuerpo": [
+     "Colorado empieza a aplicar la ley SB 26-189, que regula los sistemas automáticos que toman decisiones con impacto en el empleo, los seguros o la salud. Quien se vea afectado puede pedir en 30 días una explicación simplificada de la decisión, corregir los datos erróneos y solicitar que la revise una persona.",
+     "En paralelo, Nueva York, Colorado y Oregón fijan reglas para los chatbots: no pueden simular emociones humanas, engañar a menores con relaciones sentimentales ni animarlos a guardar secretos, y las empresas deben detectar y prevenir pensamientos suicidas. En Nueva York, otra ley que prohíbe los muros de contenido adictivos a menores de 18 años sin consentimiento de los padres entrará en vigor el 25 de enero."
+    ],
+    "contexto": "Cada vez más empresas usan algoritmos para filtrar currículos, fijar primas o aprobar tratamientos. En Europa, la ley de IA y la de protección de datos ya reconocen derechos parecidos.",
+    "importa": "Si un algoritmo te rechaza para un trabajo o te sube el seguro, saber por qué y poder pedir que lo mire una persona cambia mucho las cosas.",
+    "fuentes": [
+     {
+      "medio": "certi.news",
+      "url": "https://certi.news/es/article/21169",
+      "tipo": "recoge a The Verge"
+     }
+    ],
+    "contraste": "Un solo origen, que resume un artículo de The Verge; no enlaza los textos legales.",
+    "dudas": "no se detallan sanciones ni la fecha exacta de aplicación de cada norma.",
+    "concepto": "La rendición de cuentas algorítmica",
+    "aprende": "La rendición de cuentas algorítmica es la idea de que quien usa un algoritmo para decidir sobre personas debe poder explicar y corregir esas decisiones. Un sistema automático puede equivocarse por datos malos o heredar sesgos del pasado sin que nadie lo note. Pedir explicaciones y revisión humana permite detectar esos fallos. Por ejemplo, si un programa descarta currículos de quien estuvo un año sin trabajar por cuidar a un familiar, una persona puede ver que es injusto y corregirlo.",
+    "formula": "",
     "min": 2
    }
   ],
   "practica": {
-   "titulo": "Pide a la IA que te explique qué te cambia en 2027 la nómina o la pensión",
-   "para": "Sirve para entender, con tus números, cómo te afectan la subida de las pensiones, el nuevo salario mínimo o la cotización extra, y ajustar tu presupuesto de enero.",
+   "titulo": "Pide a la IA que te explique una ley nueva separando lo que obliga de lo que solo recomienda",
+   "para": "Sirve para entender una norma que te afecta, como un cambio en tu contrato, una ordenanza de tu ayuntamiento o una ley como la de Nueva York, sin leer decenas de páginas.",
    "pasos": [
-    "Busca en tu última nómina o carta de la pensión el importe bruto y, si lo ves, la base de cotización; no copies tu nombre ni tu DNI.",
-    "Pega en el asistente la lista de cambios de 2027 de una fuente fiable, como el BOE o la noticia de hoy.",
-    "Pídele que calcule la diferencia mes a mes y que te enseñe cada operación.",
-    "Comprueba una de las cuentas tú mismo con la calculadora.",
-    "Pregúntale qué dudas deberías consultar con tu gestoría o con la Seguridad Social."
+    "Consigue el texto oficial de la norma o su resumen en una web pública, como el BOE o el boletín de tu comunidad.",
+    "Pega el texto, o la parte que te interesa, en el asistente.",
+    "Pídele que lo ordene en tres columnas: qué es obligatorio, qué es voluntario y qué plazos o multas hay.",
+    "Pregúntale a quién afecta y a quién no, con ejemplos.",
+    "Comprueba en el texto original dos o tres frases que te cite, para asegurarte de que no se lo inventa."
    ],
-   "prompt": "Te doy unos datos y una lista de cambios que entran en vigor en España el 1 de enero de 2027. Mis datos: [pensión o salario bruto mensual], [número de pagas], [base de cotización si la sé]. Los cambios: [pega aquí la lista]. Calcula cuánto cambia lo que cobro o lo que pago cada mes, con cada operación por separado, y dime qué datos te faltan para estar seguro. No inventes normas que no te haya dado.",
-   "ojo": "la IA puede equivocarse con las cifras o usar normas antiguas: dale tú la lista de cambios, revisa las cuentas y no compartas datos personales."
+   "prompt": "Te voy a pegar el texto de una norma. Ordénalo en tres listas: 1) lo que es obligatorio, con quién está obligado; 2) lo que es voluntario o una recomendación; 3) plazos, multas y fechas de entrada en vigor. Cita entre comillas la frase del texto en la que te basas para cada punto. Si algo no está claro en el texto, dímelo en lugar de suponer. Al final, explícame en cinco líneas a quién afecta y a quién no. Este es el texto:",
+   "ojo": "la IA puede mezclar versiones antiguas de una ley o confundir lo que recomienda con lo que obliga: comprueba siempre las citas en el texto oficial y, si te juegas dinero, consulta a un profesional."
   },
   "funciones": [
    {
     "app": "ChatGPT",
-    "titulo": "GPT-Live-1.2, nueva voz con vídeo en directo",
-    "que": "Es el nuevo modelo de voz por defecto: permite hablar con ChatGPT mientras le enseñas lo que ve la cámara o tu pantalla, y suma 15 voces nuevas, 41 en total en 11 idiomas.",
-    "uso": "Enseñarle un aparato que no sabes configurar o una hoja de cálculo y preguntarle en voz alta mientras lo haces.",
-    "donde": "Desde el 19 de diciembre · iOS y Android · planes Plus, Pro, Business y Enterprise"
+    "titulo": "Recordatorios, alarmas y la casa desde el iPhone",
+    "que": "ChatGPT puede crear recordatorios y alarmas, buscar contactos y manejar los aparatos de Casa del iPhone.",
+    "uso": "Decirle «recuérdame mañana a las 9 llamar al dentista y apaga la luz del salón» sin abrir varias apps.",
+    "donde": "Desde el 17 de diciembre · iPhone · planes Plus y Pro"
    },
    {
     "app": "Gemini",
-    "titulo": "Gemini Live, conversación por voz gratis",
-    "que": "El modo de conversación por voz de Gemini queda disponible gratis en más de 70 idiomas.",
-    "uso": "Practicar un idioma hablando o repasar un tema en voz alta mientras caminas.",
-    "donde": "Desde el 14 de diciembre · Android e iOS · gratis"
+    "titulo": "Gemini puede usar tu Mac por ti, también gratis",
+    "que": "La app de Gemini para Mac empieza a abrir a los usuarios gratuitos el «uso del ordenador»: puede hacer tareas de varios pasos con tus archivos, apps y webs.",
+    "uso": "Pedirle que reúna las facturas de una carpeta en una hoja de cálculo o que rellene un formulario web con datos que ya tienes.",
+    "donde": "Desde el 15 de diciembre · Mac · gratis, en despliegue"
    },
    {
-    "app": "Google Flow",
-    "titulo": "Un agente que monta vídeos de hasta 60 segundos",
-    "que": "En un solo chat, el agente de Flow encadena varias tomas y monta vídeos de hasta un minuto.",
-    "uso": "Hacer un vídeo corto para una presentación o una felicitación sin saber editar.",
-    "donde": "Desde el 15 de diciembre · web de escritorio · acceso anticipado para Google AI Ultra"
+    "app": "Claude",
+    "titulo": "Traducción en directo y escritura rápida en el escritorio",
+    "que": "Claude añade en pruebas la traducción en directo y una función de escritura rápida en su app de escritorio, y amplía los idiomas de voz y dictado.",
+    "uso": "Seguir una videollamada en otro idioma o dictar un correo y que te lo deje redactado.",
+    "donde": "Desde el 17 de diciembre · app de escritorio · en pruebas; planes no indicados"
    },
    {
     "app": "Meta AI (Muse)",
-    "titulo": "Muse Video 2, vídeos con sonido",
-    "que": "Genera clips de hasta 30 segundos con audio sincronizado y mejora la creación de imágenes con Muse Image 2.",
-    "uso": "Crear un vídeo o una imagen a partir de una idea escrita para redes sociales.",
-    "donde": "Desde el 16 de diciembre · app Muse · disponibilidad en España sin confirmar"
+    "titulo": "Muse Network, agentes que se coordinan con tus contactos",
+    "que": "Tu agente Muse puede coordinarse con los de tus contactos de confianza, y los espacios de Muse se pueden compartir.",
+    "uso": "Organizar una cena entre amigos: cada agente consulta la agenda de su dueño y proponen una fecha.",
+    "donde": "Desde el 21 de diciembre · apps de Meta · planes no indicados"
    }
   ],
-  "notaFunciones": "Fuente: blogs oficiales de OpenAI, Google y Meta, recogidos por el registro DeployedByAI; ninguno confirma la disponibilidad en España.",
+  "notaFunciones": "Fuente: registro de novedades de Momentic, que enlaza los anuncios de cada empresa; no indica países, así que ninguna está confirmada en España.",
   "concepto": {
-   "titulo": "Qué es un modelo de pesos abiertos",
-   "texto": "Un modelo de IA es, en el fondo, un enorme archivo de números, los pesos, que guardan lo que aprendió al entrenarse. Si la empresa publica esos pesos, cualquiera puede descargarlo y usarlo en su propio ordenador o servidor, sin enviar los datos a nadie. Se llaman modelos de pesos abiertos, aunque no siempre se publica cómo se entrenaron. Los cerrados, como los de los grandes asistentes, solo se usan a través de la web o la app de la empresa.",
-   "ejemplo": "El Gobierno de India propone a sus funcionarios modelos de pesos abiertos alojados en servidores del Estado, para que los documentos oficiales no salgan del país. Una empresa pequeña puede hacer lo mismo con un modelo abierto instalado en su propio equipo."
+   "titulo": "Qué es un «modelo de frontera»",
+   "texto": "Un modelo de frontera es uno de los modelos de IA más potentes de su momento, los que están en el límite de lo que se sabe hacer. Para entrenarlos hacen falta cantidades enormes de cálculo, y por eso las leyes los definen por esa cifra: más de 10²⁶ operaciones, es decir, un 1 seguido de 26 ceros. Se les pide más control porque, al ser más capaces, también pueden causar daños mayores si fallan o se usan mal. Los modelos pequeños que funcionan en un móvil quedan fuera.",
+   "ejemplo": "La ley de Nueva York que entra en vigor hoy solo afecta a empresas con modelos de frontera y más de 500 millones de dólares de ingresos, como OpenAI, Anthropic o Google. Una startup con un modelo pequeño no tiene que cumplirla."
   }
  }
 }
