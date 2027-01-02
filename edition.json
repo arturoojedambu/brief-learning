@@ -1,10 +1,10 @@
 {
  "fecha": "2027-01-02",
- "actualizado": "2027-01-02T05:29:29Z",
+ "actualizado": "2027-01-02T09:51:48Z",
  "portada": {
   "kicker": "Guerra con Irán",
-  "titulo": "EE. UU. e Israel lanzan una nueva oleada de ataques contra Irán, que responde con misiles contra Israel y el Golfo",
-  "entradilla": "Trump dice que hay «un 50-50» de que el líder supremo haya muerto y que esto «no ha terminado». Las bolsas, cerradas hasta el lunes, aún no lo han reflejado.",
+  "titulo": "Irán prohíbe los petroleros en las terminales del Golfo tras los ataques de EE. UU. e Israel",
+  "entradilla": "Amenaza con atacar las que no obedezcan desde las 14:30 de este sábado. Las bolsas no abren hasta el lunes y aún no lo han reflejado.",
   "noticia": "ormuz"
  },
  "tira": [
@@ -146,24 +146,24 @@
    "id": "ormuz",
    "cat": "Internacional",
    "kicker": "Guerra con Irán",
-   "titulo": "EE. UU. e Israel lanzan una nueva oleada de ataques contra Irán, que responde con misiles contra Israel y el Golfo",
-   "entradilla": "Trump confirmó los ataques la tarde del 1 de enero (hora de EE. UU.) y dice que «no han terminado, ni de lejos». Según funcionarios estadounidenses, uno de los objetivos era el líder supremo, Mojtaba Jameneí, cuyo paradero se desconoce.",
+   "titulo": "Irán prohíbe a los petroleros atracar en las terminales del Golfo y amenaza con atacar las que no obedezcan",
+   "entradilla": "La Guardia Revolucionaria fija el veto desde las 14:30 de este sábado (hora peninsular), tras los ataques de EE. UU. e Israel. Irán ha vuelto a disparar contra países vecinos y el paradero de Mojtaba Jameneí sigue sin confirmarse.",
    "fuente": "CBS News",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "claves": [
-    "Misiles, aviones y drones contra centros nucleares, rampas de misiles, mandos y radares, según EE. UU.",
-    "Trump da un «50-50, quizá 70-30» de que Jameneí y el jefe de la Guardia Revolucionaria hayan muerto.",
-    "Arabia Saudí dice haber interceptado cinco misiles; hay alertas en Emiratos, Catar, Kuwait y Jordania."
+    "El veto alcanza las terminales petroleras del golfo Pérsico y el de Omán; quien no lo cumpla será «objetivo legítimo».",
+    "Dubái informa de un muerto por los restos de una interceptación; la embajada de EE. UU. en Riad ha sido alcanzada.",
+    "Israel confirma que fue a por Jameneí, pero aún evalúa el resultado."
    ],
    "cuerpo": [
-    "EE. UU. e Israel atacaron Irán de forma conjunta la tarde del 1 de enero, hora de Washington, ya de madrugada en Teherán. Trump lo anunció en su red social: dijo que tenía «el deber absoluto de actuar» y acusó a Irán de preparar asesinatos contra él y otras personas, sin mostrar pruebas. Según funcionarios citados por CBS, los golpes alcanzaron instalaciones nucleares, rampas de drones y misiles, centros de mando y radares. El Mando Central confirmó que lanzó una bomba GBU-43, la mayor no nuclear de su arsenal, sobre una isla de Ormuz que usa la Guardia Revolucionaria. Israel dice que atacó mandos militares, rampas de misiles y defensas aéreas, y un alto cargo israelí añadió fábricas de armas nucleares y químicas.",
-    "Trump dijo a The New York Times que hay «un 50-50, quizá un 70-30» de que Mojtaba Jameneí y el jefe de la Guardia Revolucionaria hayan muerto, y que lo sabrá en 24 o 48 horas. A Fox le aseguró que los ataques «no han terminado, ni de lejos», que probablemente golpeará otro posible enclave nuclear y que destruirá centrales eléctricas iraníes si Irán ataca instalaciones de energía del Golfo. La televisión estatal iraní informó de la muerte de Saeed Jalili, representante del líder supremo, y medios iraníes citan la de Alí Bagheri Kani y la de un niño de dos años; nada de eso está verificado.",
-    "Irán respondió con misiles y drones. El Ejército israelí confirmó que interceptaba misiles lanzados desde Irán y la AFP oyó al menos seis explosiones en Jerusalén. Arabia Saudí dijo haber derribado cinco misiles que iban hacia la base de Al Kharj, y hubo alertas o explosiones en Dubái, Bagdad, Catar, Kuwait y Jordania. EE. UU. pidió no viajar a Baréin, Jordania, Catar, Arabia Saudí ni Emiratos. El primer ministro británico, Andy Burnham, pidió contención a Trump, y Riad expresó su «grave preocupación». Trump dará una rueda de prensa este sábado."
+    "La Guardia Revolucionaria iraní ha prohibido a los petroleros atracar en las terminales del golfo Pérsico y el golfo de Omán a partir de las 14:30 de este sábado, hora peninsular, según la televisión estatal iraní citada por Reuters. Advierte de que cualquier terminal que desobedezca será un «objetivo legítimo». Fuentes citadas por Reuters añaden que QatarEnergy ha parado la actividad en los puertos de Ras Laffan y Mesaieed y ha pedido a los barcos que salgan, y que el puerto omaní de Sohar también ha mandado alejarse a los buques.",
+    "Irán siguió atacando durante la mañana. En Dubái, los restos de un misil o dron interceptado mataron a un ciudadano indio e hirieron a varias personas. La embajada de EE. UU. en Riad fue alcanzada por drones y hubo un incendio, y el Ejército iraquí informó de ataques contra la embajada estadounidense en Bagdad y el aeropuerto de Erbil. Arabia Saudí, Baréin y otros países del Golfo han denunciado los ataques. El presidente iraní, Masud Pezeshkian, dijo que la respuesta será «aplastante».",
+    "Israel asegura que más de 200 aviones golpearon cientos de objetivos militares y confirma que el ataque en Mashhad iba contra Mojtaba Jameneí, aunque todavía evalúa el resultado. Trump había dado «un 50-50, quizá un 70-30» de que hubieran muerto el líder supremo y el jefe de la Guardia Revolucionaria. Irán ha comunicado al organismo nuclear de la ONU que fue atacada la instalación de Fordo, sin que se haya detectado más radiación fuera. Trump tiene prevista una rueda de prensa a las 15:00, hora peninsular."
    ],
    "contexto": "EE. UU. e Israel atacaron Irán el 28 de febrero de 2026 y el líder supremo, Alí Jameneí, murió en marzo; le sucedió su hijo Mojtaba. Irán cerró entonces el estrecho de Ormuz, y en diciembre se multiplicaron los ataques a petroleros. El 31 de diciembre Trump decía que no había «nada inminente».",
    "importa": "Es la mayor escalada desde la primavera y llega con las bolsas cerradas hasta el lunes. Si Irán golpea instalaciones de energía del Golfo o Ormuz, el petróleo, la gasolina y la inflación pueden subir en Europa.",
    "hilo": {
-    "cambio": "EE. UU. e Israel pasan de estudiar nuevos ataques a lanzarlos, e Irán responde contra Israel y el Golfo.",
+    "cambio": "Irán extiende la respuesta al petróleo: veta los petroleros en las terminales del Golfo y amenaza con atacarlas.",
     "linea": [
      {
       "cuando": "28 feb 2026",
@@ -184,6 +184,10 @@
      {
       "cuando": "1 ene",
       "texto": "Nueva oleada de ataques de EE. UU. e Israel; Irán lanza misiles contra Israel y el Golfo."
+     },
+     {
+      "cuando": "2 ene",
+      "texto": "La Guardia Revolucionaria prohíbe atracar petroleros en las terminales del Golfo y de Omán."
      }
     ],
     "proximo": [
@@ -209,13 +213,23 @@
      "tipo": "artículo original"
     },
     {
+     "medio": "Dawn (recoge a Reuters)",
+     "url": "https://www.dawn.com/news/2055462/irans-revolutionary-guards-ban-oil-tankers-from-docking-at-gulf-and-gulf-of-oman-terminals",
+     "tipo": "recoge a Reuters"
+    },
+    {
+     "medio": "Iran International",
+     "url": "https://iranintl.com/en/liveblog/202701023937",
+     "tipo": "artículo original"
+    },
+    {
      "medio": "Infobae",
      "url": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
      "tipo": "recoge a AFP"
     }
    ],
-   "contraste": "Dos orígenes distintos (CBS y The Independent), que citan además a la AFP, Axios y medios iraníes; EE. UU., Israel e Irán son partes en guerra y sus cifras no están verificadas.",
-   "dudas": "no se sabe si Mojtaba Jameneí sigue vivo; las muertes que cita la prensa iraní no están comprobadas, y EE. UU. no ha mostrado pruebas del complot ni de las armas químicas que alega.",
+   "contraste": "El veto lo anunció la televisión estatal iraní y lo recogen Reuters e Iran International; la parada de puertos en Catar y Omán solo la cuentan fuentes citadas por Reuters. EE. UU., Israel e Irán son partes en guerra y sus cifras no están verificadas.",
+   "dudas": "no se sabe si Mojtaba Jameneí sigue vivo ni si Irán llegará a atacar alguna terminal; las muertes que cita la prensa iraní no están comprobadas, y EE. UU. no ha mostrado pruebas del complot ni de las armas químicas que alega.",
    "sesgo": "Alcista",
    "lectura": "Cuando abran los mercados el lunes, el crudo y las petroleras podrían subir y las aerolíneas bajar, sobre todo si Irán golpea instalaciones de energía.",
    "activos": "Brent, WTI, Exxon, Repsol, aerolíneas como IAG",
